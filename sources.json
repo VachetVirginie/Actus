@@ -1,0 +1,23 @@
+{
+ "Politique française": [
+  "https://www.franceinfo.fr/politique.rss",
+  "https://www.lemonde.fr/politique/rss_full.xml",
+  "https://www.lefigaro.fr/rss/figaro_politique.xml",
+  "https://www.liberation.fr/arc/outboundfeeds/rss/category/politique/?outputType=xml",
+  "https://www.ouest-france.fr/rss/politique"
+ ],
+ "Géopolitique": [
+  "https://www.franceinfo.fr/monde.rss",
+  "https://www.lemonde.fr/international/rss_full.xml",
+  "https://www.lefigaro.fr/rss/figaro_international.xml",
+  "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "https://www.theguardian.com/world/rss"
+ ],
+ "Tech": [
+  "https://www.numerama.com/feed/",
+  "https://next.ink/feed/",
+  "https://www.lemonde.fr/pixels/rss_full.xml",
+  "https://www.theverge.com/rss/index.xml",
+  "https://hnrss.org/frontpage?points=150"
+ ]
+}

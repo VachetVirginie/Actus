@@ -1,0 +1,39 @@
+# L’essentiel du jour
+
+Un journal quotidien en fiches, dans l’esprit de QG et Petits Mythes : politique française, géopolitique et tech. Python 3.12, JSON et HTML statique ; Gemini rédige uniquement les sujets sélectionnés par le script.
+
+1. Créer un dépôt GitHub indépendant (public avec GitHub Free), y pousser ces fichiers sur la branche `main`.
+2. Dans **Settings → Secrets and variables → Actions**, ajouter le seul secret `GEMINI_API_KEY`, obtenu sur [Google AI Studio](https://aistudio.google.com/). L’accès gratuit dépend du modèle, du pays et des quotas du compte ; sept secondes entre appels ne garantissent pas la disponibilité. La variable facultative `GEMINI_MODEL` remplace `gemini-2.5-flash`.
+3. Dans **Settings → Pages → Source**, choisir **GitHub Actions**. Le workflow publie le contenu de `docs/` et conserve `data/` et `docs/` sur `main`. Ce choix corrige une contrainte du cahier des charges : les [commits avec `GITHUB_TOKEN` ne déclenchent pas une publication depuis une branche](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). Aucun deuxième secret n’est nécessaire.
+4. Dans **Actions → Journal quotidien → Run workflow**, lancer sur `main`, puis consulter l’URL affichée dans le déploiement. Le journal est ensuite lancé à 17 h UTC (18 h à Paris en hiver, 19 h en été), avec les éventuels retards de GitHub. Si GitHub désactive les cron d’un dépôt public inactif, les [réactiver dans Actions](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule).
+
+Le score vaut `3 × nombre de médias distincts + nombre d’articles dans les cinq premières positions des flux`.
+Le tri utilise d’abord le nombre de médias, puis le score ; ainsi un média isolé ne dépasse jamais un sujet repris par plusieurs médias, même avec de nombreux articles.
+Modifier les quinze URL dans `sources.json` pour changer les flux ; `PER_RUBRIQUE = 3` dans `scripts/build.py` règle le nombre maximal de fiches par rubrique.
+
+```python
+# Le LLM ne participe pas à la sélection.
+selection = sorted(groupes, key=lambda g: (g.sources_count, g.score), reverse=True)[:3]
+```
+
+Contrôle des sources à la livraison : quatorze flux sur quinze répondent avec du RSS valide. L’adresse politique Ouest-France configurée renvoie HTTP 404 et est ignorée ; la [page RSS officielle](https://www.ouest-france.fr/services/rss/) propose un flux Monde-France plus large, modifiable dans `sources.json` si souhaité. Les autres flux peuvent aussi devenir indisponibles avec le temps.
+
+La méthode mesure la couverture médiatique, pas une importance universelle ni une vérité : les rédactions peuvent partager les mêmes dépêches. Le regroupement lexical ne traduit pas l’anglais et peut manquer des rapprochements ou en créer d’imparfaits. À données identiques et ordre de flux identique, la sélection est reproductible. Les médias connus sont normalisés par domaine ; pour un nouveau domaine, son nom d’hôte identifie la source.
+
+Les fiches sont datées à Paris. Un jour déjà représenté dans `data/fiches.json` est seulement rendu à nouveau, sans réseau ni clé. En cas de succès partiel, ce comportement conserve l’édition partielle. Aucune actualité fictive n’est livrée ; l’accueil reste vide jusqu’à la première publication. Si aucune fiche ne peut être produite, le workflow échoue explicitement et conserve la mémoire.
+
+Pour travailler localement :
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python scripts/build.py --render-only
+python3 -m http.server 8000 --directory docs
+```
+
+`--render-only` fonctionne aussi sans installer feedparser. La génération complète nécessite `GEMINI_API_KEY` dans l’environnement. Ne jamais placer la clé dans un fichier versionné. Seuls les titres et résumés RSS sélectionnés sont transmis à Gemini ; la neutralité et l’exactitude ne peuvent pas être garanties par le seul prompt. Les liens permettent de vérifier chaque fiche.
+
+Choix d’accessibilité : HTML sémantique, titres hiérarchisés, langue française, lien d’évitement, focus visible, contrastes des thèmes clair/sombre et mise en page sans largeur minimale. Ces dispositions visent les critères [RGAA 3.2, 8.3, 8.6, 9.1, 10.4, 10.7, 10.11 et 12.7](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/), sans constituer un audit de conformité. Les textes et les attributs sont échappés avec `html.escape` ; les URL doivent aussi utiliser HTTP(S).
+
+Références : [Gemini generateContent](https://ai.google.dev/api/generate-content), [déploiement GitHub Pages par workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages), [feedparser](https://pypi.org/project/feedparser/).
