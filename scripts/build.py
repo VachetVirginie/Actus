@@ -240,6 +240,42 @@ def validate_draft(value):
     return value
 
 
+# Remplaçants texte disposant d'un palier gratuit documenté ; aucun modèle choisi par le LLM.
+MODEL_FALLBACKS = ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite")
+
+
+def resolve_model(key, requested, allow_fallback):
+    available = set()
+    page_token = ""
+    for _ in range(10):
+        url = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000"
+        if page_token:
+            url += "&pageToken=" + quote(page_token, safe="")
+        request = Request(url, headers={"x-goog-api-key": key})
+        try:
+            with urlopen(request, timeout=30) as response:
+                result = json.load(response)
+        except HTTPError as error:
+            reason = api_reason(error)
+            status = error.code
+            error.close()
+            raise GeminiHTTPError(status, reason) from None
+        for model in result.get("models", []):
+            if "generateContent" in model.get("supportedGenerationMethods", []):
+                available.add(model.get("name", "").removeprefix("models/"))
+        page_token = result.get("nextPageToken", "")
+        if not page_token:
+            break
+    if requested in available:
+        return requested
+    if allow_fallback:
+        for model in MODEL_FALLBACKS:
+            if model in available:
+                LOG.warning("Modèle par défaut indisponible ; remplacement compatible : %s", model)
+                return model
+    raise DraftError("Modèle Gemini indisponible pour cette clé : configurez GEMINI_MODEL avec un modèle texte accessible.")
+
+
 class Gemini:
     def __init__(self, key: str, model: str):
         self.key = key
@@ -344,7 +380,17 @@ def run(root=ROOT, render_only=False):
         LOG.error("Dépendance manquante : exécutez pip install -r requirements.txt")
         return 1
     feeds = json.loads((root / "sources.json").read_text(encoding="utf-8"))
-    client = Gemini(key, os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash")
+    configured_model = os.environ.get("GEMINI_MODEL", "").strip()
+    try:
+        model = resolve_model(key, configured_model or "gemini-2.5-flash", not configured_model)
+    except (GeminiHTTPError, DraftError) as error:
+        LOG.error("Vérification Gemini : %s", error)
+        return 1
+    except (OSError, ValueError, KeyError, TypeError):
+        LOG.error("Impossible de vérifier les modèles Gemini accessibles ; réessayez plus tard.")
+        return 1
+    LOG.info("Clé acceptée pour la liste des modèles ; modèle utilisé : %s", model)
+    client = Gemini(key, model)
     next_id = max((f["id"] for f in fiches), default=0) + 1
     initial_count = len(fiches)
     now = datetime.now(timezone.utc)

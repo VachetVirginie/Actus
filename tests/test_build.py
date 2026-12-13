@@ -126,7 +126,7 @@ class JournalTests(unittest.TestCase):
             root = Path(directory)
             (root / 'sources.json').write_text(json.dumps({'Tech': ['https://example.org/rss']}))
             articles = [article('a'), article('b', title='Processeur nouvelle puce informatique')]
-            with patch.object(b, 'fetch_articles', return_value=articles), patch.object(b.Gemini, 'write', side_effect=[ValueError('échec simulé'), draft()]):
+            with patch.object(b, 'resolve_model', return_value='gemini-2.5-flash'), patch.object(b, 'fetch_articles', return_value=articles), patch.object(b.Gemini, 'write', side_effect=[ValueError('échec simulé'), draft()]):
                 self.assertEqual(b.run(root), 0)
             stored = json.loads((root / 'data/fiches.json').read_text())
             self.assertEqual(len(stored), 1)
@@ -145,6 +145,15 @@ class JournalTests(unittest.TestCase):
         self.assertIn("API_KEY_INVALID", str(raised.exception))
         self.assertNotIn("local-test-key", str(raised.exception))
         self.assertNotIn("must stay private", str(raised.exception))
+
+    def test_model_selection_uses_accessible_models(self):
+        from io import BytesIO
+        response = {"models": [{"name": "models/gemini-3.5-flash-lite", "supportedGenerationMethods": ["generateContent"]}]}
+        with patch.object(b, "urlopen", return_value=BytesIO(json.dumps(response).encode())):
+            self.assertEqual(b.resolve_model("local-test-key", "gemini-2.5-flash", True), "gemini-3.5-flash-lite")
+        with patch.object(b, "urlopen", return_value=BytesIO(json.dumps(response).encode())):
+            with self.assertRaises(b.DraftError):
+                b.resolve_model("local-test-key", "explicit-model", False)
 
     def test_latest_day_hero(self):
         old, recent = fiche(), fiche()
