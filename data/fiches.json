@@ -149,7 +149,7 @@
   "id": 3,
   "date": "2026-12-13",
   "rubrique": "Politique française",
-  "score": 25,
+  "score": 30,
   "titre": "Les Ecologistes approuvent le ralliement à Jean-Luc Mélenchon",
   "bref": "Les militants des Ecologistes ont approuvé à 67 % un accord de coalition avec La France insoumise pour la présidentielle de 2027. À la suite de ce vote, Marine Tondelier a retiré sa candidature.",
   "points": [
@@ -207,6 +207,41 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/13/presidentielle-2027-en-nouvelle-caledonie-les-independantistes-tournent-la-page-du-parti-socialiste-et-misent-sur-jean-luc-melenchon_6821390_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du PS et misent sur Jean-Luc Mélenchon",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -235,6 +270,20 @@
     "en_tete": true
    },
    {
+    "url": "https://rfi.fr/fr/france/20261213-nouvelle-cal%C3%A9donie-les-ind%C3%A9pendantistes-du-flnks-confirment-soutenir-jean-luc-m%C3%A9lenchon-pour-la-pr%C3%A9sidentielle",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Nouvelle-Calédonie: les indépendantistes du FLNKS confirment soutenir Jean-Luc Mélenchon pour la présidentielle",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-depuis-mayotte-le-combat-%C3%A0-distance-de-marine-le-pen-contre-jean-luc-m%C3%A9lenchon",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Présidentielle en France: depuis Mayotte, le combat à distance de Marine Le Pen contre Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
     "media": "rfi",
     "nom": "RFI",
@@ -244,16 +293,16 @@
   ],
   "couverture": {
    "medias": 6,
-   "articles": 9,
-   "premieres_positions": 7
+   "articles": 16,
+   "premieres_positions": 12
   },
-  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
+  "couverture_actualisee_le": "2026-12-13T20:18:04+01:00"
  },
  {
   "id": 4,
   "date": "2026-12-13",
   "rubrique": "Géopolitique",
-  "score": 7,
+  "score": 9,
   "titre": "Sommet du G20 à Miami : Poutine en visioconférence, Zelensky absent",
   "bref": "Le sommet du G20 démarre lundi en Floride en présence de dirigeants internationaux comme Emmanuel Macron, Donald Trump et Xi Jinping. Vladimir Poutine y participera par visioconférence.",
   "points": [
@@ -283,6 +332,13 @@
   ],
   "reprises": [
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261213-les-dirigeants-du-g20-arrivent-%C3%A0-miami-poutine-attendu-en-visioconf%C3%A9rence",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -298,11 +354,11 @@
    }
   ],
   "couverture": {
-   "medias": 2,
-   "articles": 2,
+   "medias": 3,
+   "articles": 3,
    "premieres_positions": 0
   },
-  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
+  "couverture_actualisee_le": "2026-12-13T20:18:04+01:00"
  },
  {
   "id": 5,
@@ -585,11 +641,11 @@
   "edition": "matin",
   "publie_le": "2026-12-13T12:39:42+01:00",
   "rubrique": "Politique européenne",
-  "score": 26,
+  "score": 28,
   "couverture": {
    "medias": 6,
-   "articles": 15,
-   "premieres_positions": 8
+   "articles": 18,
+   "premieres_positions": 10
   },
   "reprises": [
    {
@@ -625,6 +681,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Serbie : des morts et des centaines de blessés après une déflagration dans une usine d'explosifs",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261213-la-serbie-entre-en-deuil-national-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Serbie entre en deuil national après l'explosion meurtrière",
     "en_tete": false
    },
    {
@@ -674,6 +737,20 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Explosion dans une usine en Serbie : le bilan passe à 13 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/13/serbie-au-lendemain-de-l-explosion-dans-une-usine-la-population-locale-se-mobilise_6821398_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Serbie : au lendemain de l’explosion dans une usine, la population locale se mobilise",
     "en_tete": true
    },
    {
@@ -729,7 +806,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-13T12:42:02+01:00"
+  "couverture_actualisee_le": "2026-12-13T20:18:04+01:00"
  },
  {
   "id": 11,
@@ -881,7 +958,7 @@
   "score": 13,
   "couverture": {
    "medias": 4,
-   "articles": 4,
+   "articles": 5,
    "premieres_positions": 1
   },
   "reprises": [
@@ -904,6 +981,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/13/israel-des-milliers-de-personnes-manifestent-en-reaction-au-nouveau-gouvernement_6821385_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Israël : des milliers de personnes manifestent en réaction au nouveau gouvernement",
     "en_tete": false
    },
    {
@@ -944,7 +1028,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/moyen-orient/20261212-isra%C3%ABl-manifestations-rivales-%C3%A0-tel-aviv-entre-soutiens-d-einsekot-et-de-netanyahu"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-13T20:18:04+01:00"
  },
  {
   "id": 14,
@@ -1066,6 +1151,259 @@
    {
     "nom": "01net",
     "url": "https://www.01net.com/actualites/voiture-electrique-7-ans-voici-autonomie-reelle-confirmee-plus-4-000-proprietaires.html"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "date": "2026-12-13",
+  "edition": "soir",
+  "publie_le": "2026-12-13T20:18:04+01:00",
+  "rubrique": "Politique européenne",
+  "score": 9,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/12/en-allemagne-des-manifestations-dans-plus-de-40-villes-contre-lafd",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "En Allemagne, des manifestations dans plus de 40 villes contre l'AfD",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261213-allemagne-des-manifestations-dans-plus-de-40-villes-contre-l-accession-au-pouvoir-de-l-afd-en-saxe-anhalt",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Allemagne: des manifestations dans plus de 40 villes contre l'accession au pouvoir de l'AfD en Saxe-Anhalt",
+    "en_tete": false
+   }
+  ],
+  "titre": "Manifestations en Allemagne contre l'AfD en Saxe-Anhalt",
+  "bref": "Des dizaines de milliers de manifestants ont défilé le 12 décembre 2026 dans plus de 40 villes en Allemagne. Cette mobilisation fait suite à l'accession du parti d'extrême droite Alternative pour l'Allemagne au pouvoir dans la région de Saxe-Anhalt.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le samedi 12 décembre 2026, des dizaines de milliers de personnes ont manifesté dans des grandes villes allemandes telles que Berlin, Hambourg, Munich, Düsseldorf et Leipzig pour exprimer leur opposition à l'arrivée au pouvoir de l'Alternative pour l'Allemagne en Saxe-Anhalt. Ulrich Siegmund, membre de ce parti d'extrême droite, a été élu à la tête de ce Land le mardi 8 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette accession au pouvoir d'un parti d'extrême droite dans une région, située dans l'ancienne République démocratique allemande, constitue une première depuis la chute du nazisme en 1945. Durant sa campagne, Ulrich Siegmund a notamment promis de multiplier les expulsions d'étrangers, de créer des patrouilles citoyennes en complément de la police, de réduire la place du passé nazi dans les programmes d'histoire et de supprimer le financement de l'audiovisuel public."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 12 décembre 2026, des manifestations ont eu lieu dans plus de 40 villes en Allemagne pour protester contre l'arrivée au pouvoir de l'Alternative pour l'Allemagne en Saxe-Anhalt.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261213-allemagne-des-manifestations-dans-plus-de-40-villes-contre-l-accession-au-pouvoir-de-l-afd-en-saxe-anhalt"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/12/en-allemagne-des-manifestations-dans-plus-de-40-villes-contre-lafd"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "date": "2026-12-13",
+  "edition": "soir",
+  "publie_le": "2026-12-13T20:18:04+01:00",
+  "rubrique": "Géopolitique",
+  "score": 12,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L'archevêque de Paris Laurent Ulrich parmi les sept nouveaux cardinaux du pape",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/monde/20261213-le-pape-l%C3%A9on-xiv-annonce-la-nomination-de-sept-nouveaux-cardinaux-dont-deux-archev%C3%AAques-africains",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Le pape Léon XIV annonce la nomination de sept nouveaux cardinaux, dont deux archevêques africains",
+    "en_tete": false
+   }
+  ],
+  "titre": "Sept nouveaux cardinaux nommés par le pape Léon XIV",
+  "bref": "Le pape Léon XIV a annoncé le 13 décembre 2026 la création de sept nouveaux cardinaux, marquant les premières nominations de son pontificat. Cette décision concerne notamment l'archevêque de Paris, Laurent Ulrich.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le pape Léon XIV a annoncé dimanche 13 décembre 2026 la création de sept nouveaux cardinaux issus de divers continents, incluant les archevêques de Paris en France, de New York aux États-Unis, de Londres au Royaume-Uni, de Saurimo en Angola et d'Addis-Abeba en Éthiopie."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La composition du Collège des cardinaux est suivie avec attention par l'Église catholique car elle constitue l'un des principaux leviers d'influence d'un pontificat. Elle offre également des indications sur les équilibres futurs de l'institution et sur le profil de ceux qui éliront le successeur de Léon XIV."
+   },
+   {
+    "label": "La suite",
+    "texte": "Un consistoire se tiendra du 22 au 25 février 2027 au Vatican pour formaliser ces nominations."
+   }
+  ],
+  "retenir": "Un consistoire se tiendra du 22 au 25 février 2027 au Vatican pour officialiser la nomination des sept nouveaux cardinaux.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "date": "2026-12-13",
+  "edition": "soir",
+  "publie_le": "2026-12-13T20:18:04+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+    "en_tete": true
+   }
+  ],
+  "titre": "L'UE prête à relancer ses relations avec Israël après Gadi Eisenkot",
+  "bref": "L'Union européenne s'est déclarée prête à relancer ses relations avec Israël à la suite de l'investiture du nouveau Premier ministre israélien, Gadi Eisenkot. La présidente de la Commission européenne, Ursula von der Leyen, s'est entretenue à ce sujet avec le dirigeant israélien.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Ursula von der Leyen, présidente de la Commission européenne, l'institution de l'Union européenne chargée de proposer les lois et de veiller aux traités, s'est entretenue le dimanche 13 décembre 2026 avec Gadi Eisenkot, le nouveau Premier ministre israélien. Elle a affirmé que l'Union européenne était prête à relancer les relations avec Israël après son arrivée au pouvoir."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Sous le mandat de Benyamin Nétanyahou, prédécesseur de Gadi Eisenkot, les relations entre les Vingt-Sept pays membres de l'Union européenne et Israël avaient été mises à rude épreuve. Cette tension diplomatique était due à la guerre à Gaza ainsi qu'à la recrudescence des actes de violence commis par les colons en Cisjordanie."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "L'Union européenne s'est déclarée prête le 13 décembre 2026 à relancer ses relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "date": "2026-12-13",
+  "edition": "soir",
+  "publie_le": "2026-12-13T20:18:04+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Gaza : quatre morts, dont une fillette de 7 ans, dans des tirs israéliens",
+    "en_tete": false
+   }
+  ],
+  "titre": "Gaza : Quatre morts, dont une fillette, dans des tirs israéliens",
+  "bref": "Quatre personnes, dont une fillette de sept ans, ont été tuées dans la bande de Gaza par des tirs de l'armée israélienne. Ces violences surviennent peu de temps après l'investiture du gouvernement dirigé par Gadi Eisenkot en Israël.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des tirs israéliens dans la bande de Gaza ont causé la mort de quatre personnes, parmi lesquelles figure une enfant âgée de sept ans."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces événements surviennent quelques jours après l'investiture du gouvernement israélien de Gadi Eisenkot. Celui-ci a succédé à Benyamin Nétanyahou avec pour objectifs affichés d'apaiser les divisions internes et de restaurer l'image internationale d'Israël, affectée par le conflit dans l'enclave palestinienne."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Quatre personnes ont été tuées à Gaza par des tirs israéliens, peu après l'investiture du gouvernement de Gadi Eisenkot.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html"
    }
   ]
  }
