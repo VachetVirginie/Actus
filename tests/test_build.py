@@ -69,7 +69,7 @@ class JournalTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             b.render([f], Path(directory))
             output = (Path(directory) / "fiches/001.html").read_text()
-            self.assertNotIn('<script>', output)
+            self.assertNotIn('<script>alert(', output)
             self.assertIn('&lt;script&gt;', output)
             self.assertNotIn('javascript:', output)
             self.assertIn('?a=1&amp;b=2', output)

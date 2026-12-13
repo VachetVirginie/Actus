@@ -24,6 +24,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Vérifier les invariants
         run: python -m unittest discover -s tests -v
+      - name: Vérifier le JavaScript de l’export
+        run: node --check scripts/tiktok.js
       - name: Produire le journal
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
