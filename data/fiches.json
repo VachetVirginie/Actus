@@ -3,7 +3,7 @@
   "id": 1,
   "date": "2026-12-13",
   "rubrique": "Politique française",
-  "score": 11,
+  "score": 18,
   "titre": "Mort de Jean-Christophe Mitterrand à l'âge de 79 ans",
   "bref": "Jean-Christophe Mitterrand, fils aîné de l'ancien président François Mitterrand et ancien conseiller aux affaires africaines, est décédé à 79 ans. Sa famille a annoncé qu'il est mort samedi 12 décembre à Paris des suites d'une infection fulgurante.",
   "points": [
@@ -34,7 +34,50 @@
     "nom": "Libération",
     "url": "https://www.liberation.fr/politique/mort-a-79-ans-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-20261213_CFTKK7DBKJFPZHJWFAN4L6ZGVA/"
    }
-  ]
+  ],
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4269636-20261213-jean-christophe-mitterrand-fils-aine-ex-president-francois-mitterrand-mort-79-ans?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Jean-Christophe Mitterrand, fils aîné de l’ex-président François Mitterrand, est mort à 79 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans_8327457.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Jean-Christophe Mitterrand, fils aîné de l'ancien président de la République, meurt à 79 ans",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/mort-a-79-ans-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-20261213_CFTKK7DBKJFPZHJWFAN4L6ZGVA",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Mort à 79 ans de Jean-Christophe Mitterrand, le fils aîné de l’ancien président de la République",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261213-fils-a%C3%AEn%C3%A9-et-ancien-conseiller-aux-affaires-africaines-de-fran%C3%A7ois-mitterrand-jean-christophe-mitterrand-est-mort",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort",
+    "en_tete": true
+   }
+  ],
+  "couverture": {
+   "medias": 5,
+   "articles": 5,
+   "premieres_positions": 3
+  },
+  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
  },
  {
   "id": 2,
@@ -71,13 +114,42 @@
     "nom": "Libération",
     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/"
    }
-  ]
+  ],
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/politique/l-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-aura-lieu-jeudi-17-decembre-aux-invalides_8326428.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'hommage national à Ginette Kolinka, rescapée d'Auschwitz, aura lieu jeudi 17 décembre aux Invalides",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/12/l-hommage-national-a-ginette-kolinka-aura-lieu-jeudi-matin_6820672_823449.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron",
+    "en_tete": false
+   }
+  ],
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 0
+  },
+  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
  },
  {
   "id": 3,
   "date": "2026-12-13",
   "rubrique": "Politique française",
-  "score": 9,
+  "score": 25,
   "titre": "Les Ecologistes approuvent le ralliement à Jean-Luc Mélenchon",
   "bref": "Les militants des Ecologistes ont approuvé à 67 % un accord de coalition avec La France insoumise pour la présidentielle de 2027. À la suite de ce vote, Marine Tondelier a retiré sa candidature.",
   "points": [
@@ -104,7 +176,78 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html"
    }
-  ]
+  ],
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : « Je quitte la course… » Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Présidentielle 2027 : les Écologistes choisissent à 67 % de soutenir Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, présidentielle 2027 : Marine Tondelier se dit « extrêmement fière » de l’accord avec LFI et Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "EN DIRECT – Présidentielle 2027 : après le vote des Ecologistes en faveur de l’accord avec les insoumis, Marine Tondelier retire sa candidature",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Présidentielle 2027 : les militants écologistes valident l’alliance avec Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+    "en_tete": true
+   }
+  ],
+  "couverture": {
+   "medias": 6,
+   "articles": 9,
+   "premieres_positions": 7
+  },
+  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
  },
  {
   "id": 4,
@@ -137,13 +280,35 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html"
    }
-  ]
+  ],
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les dirigeants invités au G20 attendus à Miami, Vladimir Poutine participera en visioconférence",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
+    "en_tete": false
+   }
+  ],
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
  },
  {
   "id": 5,
   "date": "2026-12-13",
   "rubrique": "Géopolitique",
-  "score": 7,
+  "score": 10,
   "titre": "Retour de l'indépendantiste Carles Puigdemont en Catalogne",
   "bref": "L'artisan de la proclamation d'indépendance de 2017 est rentré en Catalogne après neuf années passées en Belgique. Il y retrouve un paysage politique et sociologique transformé.",
   "points": [
@@ -170,7 +335,36 @@
     "nom": "Le Figaro",
     "url": "https://www.lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212"
    }
-  ]
+  ],
+  "reprises": [
+   {
+    "url": "https://lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Dans les coulisses du retour de Carles Puigdemont dans une Catalogne qui a changé sans lui",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-en-catalogne-ravive-les-espoirs-du-mouvement-ind%C3%A9pendantiste",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Espagne: le retour de Puigdemont en Catalogne ravive les espoirs du mouvement indépendantiste",
+    "en_tete": false
+   }
+  ],
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
  },
  {
   "id": 6,
@@ -233,5 +427,604 @@
   ],
   "statut": "retiree",
   "motif_retrait": "Sujet issu d’un seul média et de nature personnelle ou éditoriale ; exclu de la ligne éditoriale."
+ },
+ {
+  "id": 8,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
+    "en_tete": true
+   }
+  ],
+  "titre": "Promulgation de la loi sur la « réparation résiliente »",
+  "bref": "Une nouvelle loi introduisant la notion de « réparation résiliente » a été promulguée le 12 décembre 2026. Elle autorise l'utilisation des indemnités d'assurance pour financer des travaux d'adaptation aux risques climatiques en plus de la reconstruction à l'identique après une catastrophe naturelle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le texte législatif permettant la « réparation résiliente » a été promulgué le 12 décembre 2026. Lorsqu'une catastrophe naturelle est reconnue, les assurés peuvent désormais employer leurs indemnités d'assurance non seulement pour remettre les biens en l'état initial, mais aussi pour réaliser des travaux plus onéreux visant à mieux les adapter aux risques climatiques."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles fournis ne précisent pas le contexte politique ou parlementaire de l'adoption de ce texte."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "La loi introduisant la « réparation résiliente » a été promulguée le 12 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Politique européenne",
+  "score": 13,
+  "couverture": {
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/13/serbie-deuil-national-apres-lexplosion-de-lusine-dexplosifs-11-morts",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Serbie : deuil national après l’explosion de l'usine d’explosifs, 11 morts",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Serbie : deuil national de trois jours après l'explosion meurtrière",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Explosion dans une usine en Serbie : le bilan passe à 13 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+    "en_tete": true
+   }
+  ],
+  "titre": "Explosion d'une usine en Serbie : treize morts et deuil national",
+  "bref": "La Serbie observe un deuil national de trois jours à la suite d'une explosion survenue dans une usine d'explosifs située à Baric, près de Belgrade. Le drame a fait au moins 13 morts et près de 1 800 blessés.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une explosion cataclysmique s'est produite dans une usine spécialisée dans la fabrication d'explosifs à usages militaire et civil, située à Baric, près de la capitale serbe Belgrade. L'explosion a pulvérisé des dizaines de maisons et provoqué la mort de 13 personnes selon le bilan actualisé, tandis que près de 1 800 personnes ont été blessées. En réaction, la Serbie entame un deuil national de trois jours, observé du dimanche 13 décembre au mardi 15 décembre 2026. Le président serbe par intérim a également convoqué une réunion du Conseil national de sécurité."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas d'autre contexte historique ou politique que l'événement lui-même et la nature de l'établissement touché."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les causes de l'explosion n'ont pas encore été déterminées avec certitude par les autorités serbes, qui indiquent qu'il est impossible à ce stade d'établir s'il s'agit d'un accident isolé, d'une erreur humaine ou d'un acte de sabotage, cette dernière possibilité n'étant pas exclue par le ministre de la Défense par intérim Bratislav Gašić."
+   }
+  ],
+  "retenir": "La Serbie décrète trois jours de deuil national après une explosion dans une usine d'explosifs près de Belgrade qui a fait 13 morts et près de 1 800 blessés en décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/13/serbie-deuil-national-apres-lexplosion-de-lusine-dexplosifs-11-morts"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Politique européenne",
+  "score": 20,
+  "couverture": {
+   "medias": 5,
+   "articles": 12,
+   "premieres_positions": 5
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261212-ce-que-l-on-sait-d%C3%A9flagration-meurtri%C3%A8re-dans-usine-explosifs-serbie-baric",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ce que l'on sait de la déflagration meurtrière dans une usine d'explosifs en Serbie",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Explosion dans une usine en Serbie : plusieurs morts et près de 1 800 blessés",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-des-centaines-de-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Serbie : des morts et des centaines de blessés après une déflagration dans une usine d'explosifs",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Un nouveau bilan fait état de 13 morts après l'explosion de l'usine près de la capitale serbe",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/replay-jt/france-2/20-heures/l-explosion-devastatrice-d-une-usine-en-serbie-fait-au-moins-11-morts-et-1-700-blesses_8327022.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'explosion dévastatrice d'une usine en Serbie fait au moins 11 morts et 1 700 blessés",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/bombardee-par-l-otan-endeuillee-en-2006-prva-iskra-l-histoire-mouvementee-de-l-usine-d-explosifs-devastee-en-serbie-20261212",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Bombardée par l’Otan, endeuillée en 2006 : l’histoire mouvementée de Prva Iskra, l’usine d’explosifs dévastée en Serbie",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/12/en-serbie-de-puissantes-deflagrations-dans-une-usine-d-explosifs-font-au-moins-11-morts-et-1-600-blesses_6821137_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Serbie, de puissantes déflagrations dans une usine d’explosifs font au moins 11 morts et près de 1 800 blessés",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-13-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Explosion dans une usine en Serbie : le bilan passe à 13 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Serbie: onze morts et 1772 blessés après l'explosion d'une usine indique un nouveau bilan provisoire",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Serbie: après l'explosion de l'usine Prva Iskra, le pays se mobilise pour les sinistrés",
+    "en_tete": true
+   }
+  ],
+  "titre": "Explosion meurtrière dans une usine d'explosifs en Serbie",
+  "bref": "Une série de puissantes déflagrations a ravagé l'usine d'explosifs Prva Iskra à Baric, en Serbie, dans la nuit du vendredi 11 au samedi 12 décembre 2026. Le drame a provoqué l'évacuation de la localité et entraîné un deuil national de trois jours.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans la nuit du vendredi 11 au samedi 12 décembre 2026, de violentes explosions ont détruit l'usine d'explosifs Prva Iskra, située à Baric, à une trentaine de kilomètres au sud-ouest de Belgrade, la capitale de la Serbie. Un bilan provisoire communiqué par les autorités fait état de 11 morts et de nombres de blessés variant selon les sources entre 1 600 et près de 1 800. Les autorités serbes ont ordonné l'évacuation de la population de la localité."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'établissement touché est l'usine Prva Iskra, un site spécialisé dans la production d'explosifs implanté à Baric. Les causes exactes de la catastrophe restent indéterminées, mais le ministre de la Défense du gouvernement sortant, Bratislav Gasic, a déclaré qu'il n'excluait pas la possibilité d'un sabotage. Par ailleurs, l'Union européenne s'est déclarée prête à apporter son aide à la Serbie."
+   },
+   {
+    "label": "La suite",
+    "texte": "Trois jours de deuil national ont été décrétés par les autorités serbes. Les articles ne précisent pas d'autres échéances ou décisions à venir."
+   }
+  ],
+  "retenir": "Un bilan provisoire de 11 morts et près de 1 800 blessés a été établi après l'explosion de l'usine Prva Iskra à Baric en Serbie dans la nuit du 11 au 12 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261212-ce-que-l-on-sait-d%C3%A9flagration-meurtri%C3%A8re-dans-usine-explosifs-serbie-baric"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
+ },
+ {
+  "id": 11,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Politique européenne",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/12/belgique-le-premier-ministre-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Belgique : le Premier ministre Bart De Wever démissionne sur fond de crise budgétaire",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Belgique : le Premier ministre démissionne, faute d'accord sur le budget",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire",
+    "en_tete": false
+   }
+  ],
+  "titre": "Démission du Premier ministre belge Bart De Wever en décembre 2026",
+  "bref": "Le Premier ministre belge Bart De Wever a présenté sa démission le 12 décembre 2026, suite à l'échec des négociations budgétaires au sein de sa coalition. Cette démission a été acceptée par le roi Philippe.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le dirigeant conservateur flamand et Premier ministre Bart De Wever a jeté l'éponge le 12 décembre 2026 après des mois de négociations infructueuses sur le budget. Le roi Philippe de Belgique a accepté cette démission."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Bart De Wever, dirigeant conservateur flamand, faisait face à des divergences profondes au sein de sa coalition concernant l'équilibre entre recettes et dépenses. Il avait déjà présenté une première fois sa démission au roi Philippe au début du mois de novembre 2026, que le souverain avait alors refusée, lui donnant jusqu'à la fin de l'année pour trouver un accord avec ses partenaires."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni les prochaines étapes institutionnelles."
+   }
+  ],
+  "retenir": "Le Premier ministre belge Bart De Wever a démissionné le 12 décembre 2026 après l'échec des négociations sur le budget.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/12/belgique-le-premier-ministre-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Politique française",
+  "score": 14,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4269655-20261213-politique-jamais-fait-vivre-gerard-filoche-ancienne-figure-parti-socialiste-decede?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "« La politique ne l’a jamais fait vivre… » Gérard Filoche, ancienne figure du Parti socialiste, est décédé",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Gérard Filoche, figure du PS puis de la gauche de la gauche, est mort à l'âge de 80 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/mort-de-gerard-filoche-eternel-militant-et-figure-tonitruante-du-parti-socialiste-20261213_VUAEZKZEVVCKHAVL5UOPA67OXU",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Mort de Gérard Filoche, éternel militant et figure tonitruante du Parti socialiste",
+    "en_tete": true
+   }
+  ],
+  "titre": "Mort de Gérard Filoche, figure de la gauche à 80 ans",
+  "bref": "Gérard Filoche, ancien inspecteur du travail et figure de l'aile gauche du Parti socialiste, est mort à l'âge de 80 ans. Sa famille a annoncé sa disparition, survenue le samedi 12 décembre 2026 d'un arrêt cardiaque.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Gérard Filoche est décédé à l'âge de 80 ans des suites d'un arrêt cardiaque. Sa famille a annoncé la nouvelle le 12 décembre 2026. L'homme politique était également un militant syndicaliste de la Confédération générale du travail (CGT), membre fondateur de l'association SOS Racisme et ancien dirigeant de l'aile gauche du Parti socialiste (PS)."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Gérard Filoche avait exercé la profession d'inspecteur du travail. Il avait été exclu du Parti socialiste à la fin de l'année 2017 à la suite de la publication d'un tweet qualifié par certains d'antisémites, avant d'être ultérieurement relaxé par le tribunal. Sa disparition a suscité des réactions, notamment de la part de Jean-Luc Mélenchon qui a salué son engagement révolutionnaire, antifasciste et antiraciste."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites réservées à ses obsèques ou à des hommages institutionnels."
+   }
+  ],
+  "retenir": "Gérard Filoche, ancienne figure du Parti socialiste et inspecteur du travail, est mort le 12 décembre 2026 à l'âge de 80 ans.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/mort-de-gerard-filoche-eternel-militant-et-figure-tonitruante-du-parti-socialiste-20261213_VUAEZKZEVVCKHAVL5UOPA67OXU/"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/moyen-orient/20261212-isra%C3%ABl-manifestations-rivales-%C3%A0-tel-aviv-entre-soutiens-d-einsekot-et-de-netanyahu",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Israël : deux manifestations rivales des soutiens d'Einsekot et de Netanyahu à Tel-Aviv",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/israel/en-israel-deux-manifestations-rivales-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_8327397.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "En Israël, deux manifestations rivales entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Israël: des milliers de partisans de Netanyahu manifestent contre le nouveau gouvernement à Tel-Aviv",
+    "en_tete": false
+   }
+  ],
+  "titre": "Manifestations rivales à Tel-Aviv entre partisans d'Israël",
+  "bref": "Des milliers de personnes ont participé à deux rassemblements rivaux à Tel-Aviv le 12 décembre 2026, opposant les partisans du nouveau Premier ministre Gadi Eisenkot à ceux de son prédécesseur Benyamin Nétanyahou. Ces manifestations témoignent des tensions politiques consécutives à l'investiture de la nouvelle coalition gouvernementale.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 12 décembre 2026 au soir, des milliers de manifestants se sont réunis à Tel-Aviv lors de deux rassemblements distincts. D'un côté, les soutiens du nouveau Premier ministre Gadi Eisenkot se sont rassemblés sur la place des Otages. De l'autre, les partisans de l'ancien Premier ministre Benyamin Nétanyahou se sont réunis rue Kaplan, également appelée carrefour Kaplan, à l'appel de ce dernier qui avait exhorté ses sympathisants à protester contre la nouvelle coalition. La mobilisation des partisans de Benyamin Nétanyahou a entraîné des blocages routiers, des tensions et des affrontements avec la police."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces rassemblements rivaux surviennent quelques jours après l'investiture du gouvernement dirigé par Gadi Eisenkot, qui succède à Benyamin Nétanyahou à la tête du pays. La rue ou carrefour Kaplan constitue un lieu emblématique des mobilisations politiques en Israël."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 12 décembre 2026, des milliers de partisans de Gadi Eisenkot et de Benyamin Nétanyahou ont manifesté simultanément à Tel-Aviv.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/israel/en-israel-deux-manifestations-rivales-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_8327397.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/moyen-orient/20261212-isra%C3%ABl-manifestations-rivales-%C3%A0-tel-aviv-entre-soutiens-d-einsekot-et-de-netanyahu"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261213-le-canada-et-l-inde-scellent-leur-r%C3%A9conciliation-avec-un-accord-de-libre-%C3%A9change",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261213-le-canada-et-l-inde-concluent-un-accord-de-libre-%C3%A9change-pour-doubler-leurs-%C3%A9changes-commerciaux",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Le Canada et l'Inde concluent un accord de libre-échange pour doubler leurs échanges commerciaux",
+    "en_tete": false
+   }
+  ],
+  "titre": "Accord de libre-échange historique entre le Canada et l'Inde",
+  "bref": "Le Canada et l'Inde ont conclu un accord de libre-échange le 12 décembre 2026 afin de normaliser leurs relations diplomatiques et économiques. Cette entente a été officialisée lors de la visite du Premier ministre indien Narendra Modi à Ottawa par les dirigeants des deux pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Premier ministre canadien Mark Carney et son homologue indien Narendra Modi ont annoncé le samedi 12 décembre 2026 la conclusion d'un accord de libre-échange qualifié d'historique. Cette annonce a eu lieu à Ottawa à l'occasion de la première visite bilatérale de Narendra Modi au Canada depuis onze ans."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les relations diplomatiques entre le Canada et l'Inde s'étaient abîmées en 2023 à la suite d'un incident en lien avec la communauté sikhe, très implantée au Canada. L'accord signé le 12 décembre 2026 permet de tourner définitivement la page de cette crise."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'accord a pour objectif de plus que doubler les échanges commerciaux entre le Canada et l'Inde d'ici à 2030, pour atteindre un montant de 70 milliards."
+   }
+  ],
+  "retenir": "Les Premiers ministres Mark Carney et Narendra Modi ont signé le 12 décembre 2026 un accord de libre-échange visant à doubler les échanges commerciaux d'ici 2030.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-le-canada-et-l-inde-scellent-leur-r%C3%A9conciliation-avec-un-accord-de-libre-%C3%A9change"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261213-le-canada-et-l-inde-concluent-un-accord-de-libre-%C3%A9change-pour-doubler-leurs-%C3%A9changes-commerciaux"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "date": "2026-12-13",
+  "edition": "matin",
+  "publie_le": "2026-12-13T12:39:42+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/voiture-electrique-7-ans-voici-autonomie-reelle-confirmee-plus-4-000-proprietaires.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Voiture électrique de 7 ans : voici l’autonomie réelle confirmée par plus de 4 000 propriétaires",
+    "en_tete": false
+   },
+   {
+    "url": "https://frandroid.com/survoltes/3360115_voici-la-meilleure-voiture-electrique-de-lannee-frandroid-awards-2026-avec-navimow",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Voici la meilleure voiture électrique de l’année – Frandroid Awards 2026 avec Navimow",
+    "en_tete": true
+   }
+  ],
+  "titre": "La Volkswagen ID. Polo primée meilleure voiture électrique 2026",
+  "bref": "La Volkswagen ID. Polo a reçu le prix de la meilleure voiture électrique de l'année lors des Frandroid Awards 2026. Cette distinction récompense le modèle parmi les véhicules testés par la publication spécialisée.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le modèle Volkswagen ID. Polo a été désigné meilleure voiture électrique de l'année à l'occasion des Frandroid Awards 2026, organisés en partenariat avec Navimow."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas le contexte détaillé de cette attribution, si ce n'est qu'elle s'inscrit dans le cadre des tests et classements annuels de véhicules électriques réalisés par le site spécialisé Frandroid."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites données à cette distinction."
+   }
+  ],
+  "retenir": "La Volkswagen ID. Polo a été désignée meilleure voiture électrique de l'année lors des Frandroid Awards 2026.",
+  "sources": [
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/survoltes/3360115_voici-la-meilleure-voiture-electrique-de-lannee-frandroid-awards-2026-avec-navimow"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/voiture-electrique-7-ans-voici-autonomie-reelle-confirmee-plus-4-000-proprietaires.html"
+   }
+  ]
  }
 ]
