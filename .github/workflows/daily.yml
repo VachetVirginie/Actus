@@ -1,8 +1,14 @@
 name: Journal quotidien
 on:
   schedule:
-    - cron: '0 17 * * *'
+    - cron: '0 8,18 * * *'
+      timezone: Europe/Paris
   workflow_dispatch:
+    inputs:
+      render_only:
+        description: Régénérer seulement le site, sans collecte ni Gemini
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -30,7 +36,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python scripts/build.py
+          RENDER_ONLY: ${{ inputs.render_only }}
+        run: |
+          if [ "$RENDER_ONLY" = "true" ]; then
+            python scripts/build.py --render-only
+          else
+            python scripts/build.py
+          fi
       - name: Enregistrer la mémoire et le site
         run: |
           git config user.name 'journal-bot'

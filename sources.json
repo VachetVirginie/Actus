@@ -4,20 +4,46 @@
   "https://www.lemonde.fr/politique/rss_full.xml",
   "https://www.lefigaro.fr/rss/figaro_politique.xml",
   "https://www.liberation.fr/arc/outboundfeeds/rss/category/politique/?outputType=xml",
-  "https://www.ouest-france.fr/rss/politique"
+  "https://www.france24.com/fr/france/rss",
+  "https://www.rfi.fr/fr/france/rss",
+  "https://www.20minutes.fr/feeds/rss-politique.xml"
  ],
  "Géopolitique": [
   "https://www.franceinfo.fr/monde.rss",
   "https://www.lemonde.fr/international/rss_full.xml",
   "https://www.lefigaro.fr/rss/figaro_international.xml",
   "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "https://www.theguardian.com/world/rss"
+  "https://www.theguardian.com/world/rss",
+  "https://www.france24.com/fr/rss",
+  "https://www.rfi.fr/fr/rss",
+  "https://www.aljazeera.com/xml/rss/all.xml",
+  "https://www.courrierinternational.com/feed/all/rss.xml"
  ],
  "Tech": [
   "https://www.numerama.com/feed/",
   "https://next.ink/feed/",
   "https://www.lemonde.fr/pixels/rss_full.xml",
   "https://www.theverge.com/rss/index.xml",
-  "https://hnrss.org/frontpage?points=150"
+  "https://hnrss.org/frontpage?points=150",
+  "https://www.frandroid.com/feed",
+  "https://www.01net.com/actualites/feed/",
+  "https://www.zdnet.fr/feeds/rss/actualites/",
+  "https://feeds.arstechnica.com/arstechnica/index",
+  "https://feeds.bbci.co.uk/news/technology/rss.xml"
+ ],
+ "Écologie": [
+  "https://www.lemonde.fr/planete/rss_full.xml",
+  "https://www.franceinfo.fr/environnement.rss",
+  "https://reporterre.net/spip.php?page=backend",
+  "https://vert.eco/feed",
+  "https://www.rfi.fr/fr/environnement/rss"
+ ],
+ "Politique européenne": [
+  "https://www.france24.com/fr/europe/rss",
+  "https://www.rfi.fr/fr/europe/rss",
+  "https://www.lemonde.fr/europe/rss_full.xml",
+  "https://www.euractiv.fr/feed/",
+  "https://www.politico.eu/feed/",
+  "https://fr.euronews.com/rss?level=theme&name=europe"
  ]
 }

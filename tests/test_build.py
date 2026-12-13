@@ -50,15 +50,15 @@ class JournalTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True), patch.object(b, "urlopen", side_effect=AssertionError("réseau interdit")):
             self.assertEqual(b.run(Path(directory)), 1)
 
-    def test_today_is_offline_and_idempotent(self):
+    def test_render_only_is_offline_and_idempotent(self):
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True), patch.object(b, "urlopen", side_effect=AssertionError("réseau interdit")):
             root = Path(directory)
             b.save(root / "data/fiches.json", [fiche()])
             before = (root / "data/fiches.json").read_bytes()
-            self.assertEqual(b.run(root), 0)
+            self.assertEqual(b.run(root, render_only=True), 0)
             self.assertTrue((root / "docs/fiches/001.html").exists())
             first = (root / "docs/index.html").read_bytes()
-            self.assertEqual(b.run(root), 0)
+            self.assertEqual(b.run(root, render_only=True), 0)
             self.assertEqual(before, (root / "data/fiches.json").read_bytes())
             self.assertEqual(first, (root / "docs/index.html").read_bytes())
 
@@ -132,7 +132,7 @@ class JournalTests(unittest.TestCase):
             self.assertEqual(len(stored), 1)
             self.assertEqual(stored[0]['id'], 1)
             with patch.object(b.Gemini, 'write', side_effect=AssertionError('API interdite')):
-                self.assertEqual(b.run(root), 0)
+                self.assertEqual(b.run(root, render_only=True), 0)
 
     def test_http_diagnostic_never_exposes_body_or_key(self):
         from io import BytesIO
@@ -205,6 +205,75 @@ class JournalTests(unittest.TestCase):
             self.assertNotIn('Ancien sujet sans intérêt', home)
             self.assertIn('retirée de la sélection', detail)
             self.assertNotIn('data-export-tiktok', detail)
+
+    def test_morning_evening_additions_are_merged_without_rewriting(self):
+        class Clock(datetime):
+            current = datetime(2026, 12, 13, 8, tzinfo=ZoneInfo('Europe/Paris'))
+            @classmethod
+            def now(cls, tz=None):
+                return cls.current.astimezone(tz) if tz else cls.current.replace(tzinfo=None)
+        morning = [article('a'), article('b')]
+        evening = morning + [article('c', title='Cyberattaque banque données clients'), article('d', title='Cyberattaque banque données clients')]
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {'GEMINI_API_KEY': 'local-test-key'}), patch.object(b, 'datetime', Clock):
+            root = Path(directory)
+            (root / 'sources.json').write_text(json.dumps({'Tech': ['https://example.org/rss']}))
+            with patch.object(b, 'resolve_model', return_value='gemini-2.5-flash') as resolve, patch.object(b.Gemini, 'write', side_effect=lambda group: draft()) as write:
+                with patch.object(b, 'fetch_articles', return_value=morning):
+                    self.assertEqual(b.run(root), 0)
+                Clock.current = Clock.current.replace(hour=18)
+                with patch.object(b, 'fetch_articles', return_value=evening):
+                    self.assertEqual(b.run(root), 0)
+                stored = json.loads((root / 'data/fiches.json').read_text())
+                self.assertEqual([f['id'] for f in stored], [1, 2])
+                self.assertEqual([f['edition'] for f in stored], ['matin', 'soir'])
+                before = (root / 'data/fiches.json').read_bytes()
+                with patch.object(b, 'fetch_articles', return_value=evening):
+                    self.assertEqual(b.run(root), 0)
+                self.assertEqual(before, (root / 'data/fiches.json').read_bytes())
+                expanded = evening + [article('e')]
+                with patch.object(b, 'fetch_articles', return_value=expanded):
+                    self.assertEqual(b.run(root), 0)
+                stored = json.loads((root / 'data/fiches.json').read_text())
+                self.assertEqual(stored[0]['couverture']['medias'], 3)
+                self.assertEqual(stored[0]['score'], 12)
+                self.assertEqual(stored[0]['bref'], draft()['bref'])
+                self.assertEqual(write.call_count, 2)
+                self.assertEqual(resolve.call_count, 2)
+
+    def test_no_new_topic_does_not_consume_gemini(self):
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {'GEMINI_API_KEY': 'local-test-key'}):
+            root = Path(directory)
+            (root / 'sources.json').write_text(json.dumps({'Tech': ['https://example.org/rss']}))
+            with patch.object(b, 'fetch_articles', return_value=[article('a')]), patch.object(b, 'resolve_model', side_effect=AssertionError('Gemini interdit')):
+                self.assertEqual(b.run(root), 0)
+            self.assertTrue((root / 'docs/index.html').exists())
+
+    def test_rerun_does_not_fill_lower_ranked_topics(self):
+        headlines = ['Budget parlement adoption décision', 'Cyberattaque banque données clients', 'Satellite spatial mission européenne', 'Vaccination recherche épidémie scientifique']
+        articles = [article(str(n) + media, title=title) for n, title in enumerate(headlines) for media in ('a', 'b')]
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {'GEMINI_API_KEY': 'local-test-key'}):
+            root = Path(directory)
+            (root / 'sources.json').write_text(json.dumps({'Tech': ['https://example.org/rss']}))
+            with patch.object(b, 'fetch_articles', return_value=articles), patch.object(b, 'resolve_model', return_value='gemini-2.5-flash'), patch.object(b.Gemini, 'write', side_effect=lambda group: draft()) as write:
+                self.assertEqual(b.run(root), 0)
+                self.assertEqual(b.run(root), 0)
+            self.assertEqual(write.call_count, 3)
+            self.assertEqual(len(json.loads((root / 'data/fiches.json').read_text())), 3)
+
+    def test_tracking_links_are_one_observation(self):
+        a, other = article('a'), article('a')
+        other.lien += '?utm_source=newsletter#suivi'
+        self.assertEqual(len(b.cluster([a, other])[0].articles), 1)
+        self.assertEqual(b.canonical_url('https://www.example.org/article?id=12&utm_campaign=test#top'), 'https://example.org/article?id=12')
+
+    def test_new_rubriques_are_visible_even_when_empty(self):
+        with tempfile.TemporaryDirectory() as directory:
+            b.render([], Path(directory))
+            home = (Path(directory) / 'index.html').read_text()
+            self.assertIn('Écologie', home)
+            self.assertIn('Politique européenne', home)
+            self.assertTrue((Path(directory) / 'rubriques/ecologie.html').exists())
+            self.assertTrue((Path(directory) / 'rubriques/politique-europeenne.html').exists())
 
     def test_latest_day_hero(self):
         old, recent = fiche(), fiche()
