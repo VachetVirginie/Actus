@@ -244,7 +244,7 @@ def validate_draft(value):
 MODEL_FALLBACKS = ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite")
 
 
-def resolve_model(key, requested, allow_fallback):
+def resolve_model(key, requested, allow_fallback, excluded=()):
     available = set()
     page_token = ""
     for _ in range(10):
@@ -266,6 +266,7 @@ def resolve_model(key, requested, allow_fallback):
         page_token = result.get("nextPageToken", "")
         if not page_token:
             break
+    available.difference_update(excluded)
     if requested in available:
         return requested
     if allow_fallback:
@@ -277,7 +278,10 @@ def resolve_model(key, requested, allow_fallback):
 
 
 class Gemini:
-    def __init__(self, key: str, model: str):
+    def __init__(self, key: str, model: str, allow_fallback=False):
+        self.allow_fallback = allow_fallback
+        self.model = model
+        self.rejected_models = set()
         self.key = key
         self.url = "https://generativelanguage.googleapis.com/v1beta/models/" + quote(model, safe="-._") + ":generateContent"
         self.last_call = None
@@ -305,6 +309,13 @@ class Gemini:
                 status = error.code
                 reason = api_reason(error)
                 error.close()
+                if status == 404 and self.allow_fallback and attempt < 3:
+                    self.rejected_models.add(self.model)
+                    replacement = resolve_model(self.key, self.model, True, self.rejected_models)
+                    LOG.warning("Génération indisponible sur %s ; nouvelle tentative sur %s", self.model, replacement)
+                    self.model = replacement
+                    self.url = "https://generativelanguage.googleapis.com/v1beta/models/" + quote(replacement, safe="-._") + ":generateContent"
+                    continue
                 if status not in (429, 500, 503) or attempt == 3:
                     raise GeminiHTTPError(status, reason) from None
                 LOG.warning("Gemini HTTP %d : nouvelle tentative dans %d s", status, 15 * (attempt + 1))
@@ -390,7 +401,7 @@ def run(root=ROOT, render_only=False):
         LOG.error("Impossible de vérifier les modèles Gemini accessibles ; réessayez plus tard.")
         return 1
     LOG.info("Clé acceptée pour la liste des modèles ; modèle utilisé : %s", model)
-    client = Gemini(key, model)
+    client = Gemini(key, model, allow_fallback=not configured_model)
     next_id = max((f["id"] for f in fiches), default=0) + 1
     initial_count = len(fiches)
     now = datetime.now(timezone.utc)

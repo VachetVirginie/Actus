@@ -155,6 +155,21 @@ class JournalTests(unittest.TestCase):
             with self.assertRaises(b.DraftError):
                 b.resolve_model("local-test-key", "explicit-model", False)
 
+    def test_generation_404_falls_back_without_repeating_retired_model(self):
+        from io import BytesIO
+        response = {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": json.dumps(draft())}]}}]}
+        requests = []
+        def fetch(request, **kwargs):
+            requests.append(request.full_url)
+            if len(requests) == 1:
+                raise HTTPError(request.full_url, 404, "retired", {}, BytesIO(b'{"error":{"status":"NOT_FOUND"}}'))
+            return BytesIO(json.dumps(response).encode())
+        with patch.object(b, "urlopen", side_effect=fetch), patch.object(b, "resolve_model", return_value="gemini-2.5-flash-lite") as resolve, patch.object(b.time, "sleep"):
+            client = b.Gemini("local-test-key", "gemini-2.5-flash", allow_fallback=True)
+            self.assertEqual(client.write(b.Group([article("a")], set()))["titre"], "Édition de test")
+        self.assertIn("gemini-2.5-flash-lite:generateContent", requests[-1])
+        self.assertEqual(resolve.call_args.args[-1], {"gemini-2.5-flash"})
+
     def test_latest_day_hero(self):
         old, recent = fiche(), fiche()
         old.update(id=1, date="2020-01-01", score=999, titre="Ancienne une")
