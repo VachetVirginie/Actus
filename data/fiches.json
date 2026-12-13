@@ -308,7 +308,7 @@
   "id": 5,
   "date": "2026-12-13",
   "rubrique": "Géopolitique",
-  "score": 10,
+  "score": 13,
   "titre": "Retour de l'indépendantiste Carles Puigdemont en Catalogne",
   "bref": "L'artisan de la proclamation d'indépendance de 2017 est rentré en Catalogne après neuf années passées en Belgique. Il y retrouve un paysage politique et sociologique transformé.",
   "points": [
@@ -338,6 +338,13 @@
   ],
   "reprises": [
    {
+    "url": "https://france24.com/fr/europe/20261212-apr%C3%A8s-neuf-ans-exil-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-espagne",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "De retour en Espagne, Carles Puigdemont appelle à relancer le mouvement séparatiste catalan",
+    "en_tete": false
+   },
+   {
     "url": "https://lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212",
     "media": "lefigaro",
     "nom": "Le Figaro",
@@ -352,19 +359,33 @@
     "en_tete": false
    },
    {
+    "url": "https://rfi.fr/fr/europe/20261212-espagne-apr%C3%A8s-neuf-ans-d-exil-l-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-%C3%A0-barcelone",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Espagne: après neuf ans d'exil, l'indépendantiste catalan Carles Puigdemont de retour à Barcelone",
+    "en_tete": false
+   },
+   {
     "url": "https://rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-en-catalogne-ravive-les-espoirs-du-mouvement-ind%C3%A9pendantiste",
     "media": "rfi",
     "nom": "RFI",
     "titre": "Espagne: le retour de Puigdemont en Catalogne ravive les espoirs du mouvement indépendantiste",
     "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261212-retour-de-carles-puigdemont-en-espagne-il-veut-relancer-le-projet-de-l-ind%C3%A9pendance-en-catalogne",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Retour de Carles Puigdemont en Espagne: «Il veut relancer le projet de l'indépendance en Catalogne»",
+    "en_tete": false
    }
   ],
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 4,
+   "articles": 6,
    "premieres_positions": 1
   },
-  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
+  "couverture_actualisee_le": "2026-12-13T12:42:02+01:00"
  },
  {
   "id": 6,
@@ -564,13 +585,20 @@
   "edition": "matin",
   "publie_le": "2026-12-13T12:39:42+01:00",
   "rubrique": "Politique européenne",
-  "score": 20,
+  "score": 26,
   "couverture": {
-   "medias": 5,
-   "articles": 12,
-   "premieres_positions": 5
+   "medias": 6,
+   "articles": 15,
+   "premieres_positions": 8
   },
   "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/13/serbie-deuil-national-apres-lexplosion-de-lusine-dexplosifs-11-morts",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Serbie : deuil national après l’explosion de l'usine d’explosifs, 11 morts",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/europe/20261212-ce-que-l-on-sait-d%C3%A9flagration-meurtri%C3%A8re-dans-usine-explosifs-serbie-baric",
     "media": "france24",
@@ -586,11 +614,25 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national",
+    "en_tete": true
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-des-centaines-de-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs",
     "media": "france24",
     "nom": "France 24",
     "titre": "Serbie : des morts et des centaines de blessés après une déflagration dans une usine d'explosifs",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Serbie : deuil national de trois jours après l'explosion meurtrière",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html",
@@ -687,7 +729,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-13T12:39:42+01:00"
+  "couverture_actualisee_le": "2026-12-13T12:42:02+01:00"
  },
  {
   "id": 11,
