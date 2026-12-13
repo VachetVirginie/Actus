@@ -1,5 +1,7 @@
 # L’essentiel du jour
 
+[Lire le journal en ligne](https://vachetvirginie.github.io/Actus/)
+
 Un journal quotidien en fiches : politique française, géopolitique et tech. Python 3.12, JSON et HTML statique ; Gemini rédige uniquement les sujets sélectionnés par le script.
 
 1. Créer un dépôt GitHub indépendant (public avec GitHub Free), y pousser ces fichiers sur la branche `main`.
@@ -36,8 +38,8 @@ python3 -m http.server 8000 --directory docs
 
 `--render-only` fonctionne aussi sans installer feedparser. La génération complète nécessite `GEMINI_API_KEY` dans l’environnement. Ne jamais placer la clé dans un fichier versionné. Seuls les titres et résumés RSS sélectionnés sont transmis à Gemini ; la neutralité et l’exactitude ne peuvent pas être garanties par le seul prompt. Les liens permettent de vérifier chaque fiche.
 
-Identité visuelle : **LE — L’Essentiel**, sigle géométrique SVG original, vert pétrole `#075b50`, ivoire et chartreuse. La grille d’accueil s’étend jusqu’à 1 200 px et la lecture des fiches reste limitée à 720 px ; les deux vues sont adaptées au mobile. CSS et SVG sont intégrés aux pages, sans requête vers une police ou une image externe. Le mode sombre suit les préférences système.
+Identité visuelle : **LE — L’Essentiel**, sigle géométrique SVG original, vert pétrole `#075b50`, ivoire et chartreuse. La grille d’accueil s’étend jusqu’à 1 200 px et la lecture des fiches reste limitée à 720 px ; les deux vues sont adaptées au mobile. CSS et SVG sont intégrés aux pages, sans requête vers une police ou une image externe. Le thème reste clair, y compris si le système utilise le mode sombre.
 
-Choix d’accessibilité : HTML sémantique, titres hiérarchisés, langue française, lien d’évitement, focus visible, contrastes des thèmes clair/sombre et mise en page sans largeur minimale. Ces dispositions visent les critères [RGAA 3.2, 8.3, 8.6, 9.1, 10.4, 10.7, 10.11 et 12.7](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/), sans constituer un audit de conformité. Les textes et les attributs sont échappés avec `html.escape` ; les URL doivent aussi utiliser HTTP(S).
+Choix d’accessibilité : HTML sémantique, titres hiérarchisés, langue française, lien d’évitement, focus visible, contrastes du thème clair et mise en page sans largeur minimale. Ces dispositions visent les critères [RGAA 3.2, 8.3, 8.6, 9.1, 10.4, 10.7, 10.11 et 12.7](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/), sans constituer un audit de conformité. Les textes et les attributs sont échappés avec `html.escape` ; les URL doivent aussi utiliser HTTP(S).
 
 Références : [Gemini generateContent](https://ai.google.dev/api/generate-content), [déploiement GitHub Pages par workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages), [feedparser](https://pypi.org/project/feedparser/).
