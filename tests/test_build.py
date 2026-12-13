@@ -134,6 +134,18 @@ class JournalTests(unittest.TestCase):
             with patch.object(b.Gemini, 'write', side_effect=AssertionError('API interdite')):
                 self.assertEqual(b.run(root), 0)
 
+    def test_http_diagnostic_never_exposes_body_or_key(self):
+        from io import BytesIO
+        body = {"error": {"message": "local-test-key must stay private", "status": "INVALID_ARGUMENT", "details": [{"reason": "API_KEY_INVALID"}]}}
+        error = HTTPError("https://example.org", 400, "bad request", {}, BytesIO(json.dumps(body).encode()))
+        with patch.object(b, "urlopen", side_effect=error):
+            with self.assertRaises(b.GeminiHTTPError) as raised:
+                b.Gemini("local-test-key", "gemini-2.5-flash").write(b.Group([article("a")], set()))
+        self.assertIn("HTTP 400", str(raised.exception))
+        self.assertIn("API_KEY_INVALID", str(raised.exception))
+        self.assertNotIn("local-test-key", str(raised.exception))
+        self.assertNotIn("must stay private", str(raised.exception))
+
     def test_latest_day_hero(self):
         old, recent = fiche(), fiche()
         old.update(id=1, date="2020-01-01", score=999, titre="Ancienne une")

@@ -196,21 +196,47 @@ Réponds uniquement par un objet JSON avec exactement ces clés :
 """
 
 
+class DraftError(ValueError):
+    """Diagnostic local dont le texte ne contient aucune donnée distante."""
+
+
+class GeminiHTTPError(ValueError):
+    def __init__(self, status, reason=""):
+        self.status = status
+        super().__init__(f"Gemini HTTP {status}" + (f" ({reason})" if reason else ""))
+
+
+def api_reason(error):
+    # Ne jamais afficher le message distant : il peut reprendre des identifiants.
+    allowed = {"API_KEY_INVALID", "API_KEY_SERVICE_BLOCKED", "API_KEY_HTTP_REFERRER_BLOCKED",
+               "API_KEY_IP_ADDRESS_BLOCKED", "SERVICE_DISABLED", "BILLING_DISABLED",
+               "CONSUMER_INVALID", "ACCESS_TOKEN_TYPE_UNSUPPORTED", "INVALID_ARGUMENT",
+               "FAILED_PRECONDITION", "UNAUTHENTICATED", "PERMISSION_DENIED",
+               "NOT_FOUND", "RESOURCE_EXHAUSTED", "INTERNAL", "UNAVAILABLE"}
+    try:
+        body = json.loads(error.read(65536)).get("error", {})
+        reasons = [d.get("reason") for d in body.get("details", []) if isinstance(d, dict)]
+        reasons.append(body.get("status"))
+        return ", ".join(dict.fromkeys(r for r in reasons if isinstance(r, str) and r in allowed))
+    except (ValueError, TypeError, AttributeError, OSError):
+        return ""
+
+
 def validate_draft(value):
     if not isinstance(value, dict) or set(value) != {"titre", "bref", "points", "retenir"}:
-        raise ValueError("structure JSON inattendue")
+        raise DraftError("structure JSON inattendue")
     for key in ("titre", "bref", "retenir"):
         if not isinstance(value[key], str) or not value[key].strip():
-            raise ValueError("texte manquant")
+            raise DraftError("texte manquant")
         value[key] = value[key].strip()
     if len(value["titre"]) > 70:
-        raise ValueError("titre supérieur à 70 caractères")
+        raise DraftError("titre supérieur à 70 caractères")
     points = value["points"]
     if not isinstance(points, list) or len(points) != 3:
-        raise ValueError("trois points requis")
+        raise DraftError("trois points requis")
     for point, label in zip(points, ("Les faits", "Le contexte", "La suite")):
         if not isinstance(point, dict) or set(point) != {"label", "texte"} or point["label"] != label or not isinstance(point["texte"], str) or not point["texte"].strip():
-            raise ValueError("point invalide")
+            raise DraftError("point invalide")
     return value
 
 
@@ -233,17 +259,18 @@ class Gemini:
                     result = json.load(response)
                 candidate = result["candidates"][0]
                 if candidate.get("finishReason") != "STOP":
-                    raise ValueError("réponse interrompue")
+                    raise DraftError("réponse interrompue")
                 content = "".join(p.get("text", "") for p in candidate["content"]["parts"] if not p.get("thought"))
                 start, end = content.find("{"), content.rfind("}")
                 if start < 0 or end < start:
-                    raise ValueError("JSON absent")
+                    raise DraftError("JSON absent")
                 return validate_draft(json.loads(content[start:end + 1]))
             except HTTPError as error:
                 status = error.code
+                reason = api_reason(error)
                 error.close()
                 if status not in (429, 500, 503) or attempt == 3:
-                    raise ValueError(f"Gemini HTTP {status}") from None
+                    raise GeminiHTTPError(status, reason) from None
                 LOG.warning("Gemini HTTP %d : nouvelle tentative dans %d s", status, 15 * (attempt + 1))
                 time.sleep(15 * (attempt + 1))
             finally:
@@ -326,6 +353,15 @@ def run(root=ROOT, render_only=False):
         for group in cluster(articles)[:PER_RUBRIQUE]:
             try:
                 draft = client.write(group)
+            except GeminiHTTPError as error:
+                LOG.warning("Fiche ignorée (%s) : %s", rubrique, error)
+                if error.status in (400, 401, 403, 404):
+                    LOG.error("Configuration Gemini refusée : vérifiez la clé, les autorisations et GEMINI_MODEL. Aucun nouvel appel ne sera effectué.")
+                    return 1
+                continue
+            except DraftError as error:
+                LOG.warning("Fiche ignorée (%s) : %s", rubrique, error)
+                continue
             except (ValueError, KeyError, IndexError, TypeError, OSError) as error:
                 # Ne pas journaliser les réponses ni les exceptions contenant des données distantes.
                 LOG.warning("Fiche ignorée (%s) : %s", rubrique, type(error).__name__)
