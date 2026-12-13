@@ -199,7 +199,9 @@
     "nom": "Numerama",
     "url": "https://www.numerama.com/pop-culture/2399283-pourquoi-je-vais-recommencer-gta-6-depuis-le-debut.html"
    }
-  ]
+  ],
+  "statut": "retiree",
+  "motif_retrait": "Sujet issu d’un seul média et de nature personnelle ou éditoriale ; exclu de la ligne éditoriale."
  },
  {
   "id": 7,
@@ -228,6 +230,8 @@
     "nom": "Numerama",
     "url": "https://www.numerama.com/vroom/2398253-la-meilleure-voiture-electrique-nest-pas-toujours-la-derniere-sortie.html"
    }
-  ]
+  ],
+  "statut": "retiree",
+  "motif_retrait": "Sujet issu d’un seul média et de nature personnelle ou éditoriale ; exclu de la ligne éditoriale."
  }
 ]

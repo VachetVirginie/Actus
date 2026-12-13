@@ -125,7 +125,7 @@ class JournalTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {'GEMINI_API_KEY': 'local-test-key'}):
             root = Path(directory)
             (root / 'sources.json').write_text(json.dumps({'Tech': ['https://example.org/rss']}))
-            articles = [article('a'), article('b', title='Processeur nouvelle puce informatique')]
+            articles = [article('a'), article('b'), article('c', title='Processeur nouvelle puce informatique'), article('d', title='Processeur nouvelle puce informatique')]
             with patch.object(b, 'resolve_model', return_value='gemini-2.5-flash'), patch.object(b, 'fetch_articles', return_value=articles), patch.object(b.Gemini, 'write', side_effect=[ValueError('échec simulé'), draft()]):
                 self.assertEqual(b.run(root), 0)
             stored = json.loads((root / 'data/fiches.json').read_text())
@@ -183,6 +183,28 @@ class JournalTests(unittest.TestCase):
         result = b.short_title("La décision du parlement sur le budget " * 3)
         self.assertTrue(result.endswith("…"))
         self.assertTrue(("La décision du parlement sur le budget " * 3).startswith(result[:-1] + " "))
+
+    def test_selection_rejects_solo_opinion_and_shopping(self):
+        solid = [article('a'), article('b')]
+        solo = [article('c', title='Un joueur recommence son jeu favori')]
+        opinion = article('d', title='Édito : le budget parlement adoption décision')
+        shopping = article('e', title='La meilleure voiture électrique du marché')
+        groups = b.select_groups(solid + solo + [opinion, shopping], 'Tech')
+        self.assertEqual(len(groups), 1)
+        self.assertEqual(groups[0].sources_count, 2)
+        self.assertNotIn(opinion, groups[0].articles)
+        self.assertEqual(b.select_groups(solo, 'Tech'), [])
+
+    def test_retired_fiche_keeps_url_but_not_archive(self):
+        retired = fiche()
+        retired.update(statut='retiree', titre='Ancien sujet sans intérêt')
+        with tempfile.TemporaryDirectory() as directory:
+            b.render([retired], Path(directory))
+            home = (Path(directory) / 'index.html').read_text()
+            detail = (Path(directory) / 'fiches/001.html').read_text()
+            self.assertNotIn('Ancien sujet sans intérêt', home)
+            self.assertIn('retirée de la sélection', detail)
+            self.assertNotIn('data-export-tiktok', detail)
 
     def test_latest_day_hero(self):
         old, recent = fiche(), fiche()

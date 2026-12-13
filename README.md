@@ -10,21 +10,21 @@ Un journal quotidien en fiches : politique française, géopolitique et tech. Py
 4. Dans **Actions → Journal quotidien → Run workflow**, lancer sur `main`, puis consulter l’URL affichée dans le déploiement. Le journal est ensuite lancé à 17 h UTC (18 h à Paris en hiver, 19 h en été), avec les éventuels retards de GitHub. Si GitHub désactive les cron d’un dépôt public inactif, les [réactiver dans Actions](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule).
 
 Le score vaut `3 × nombre de médias distincts + nombre d’articles dans les cinq premières positions des flux`.
-Le tri utilise d’abord le nombre de médias, puis le score ; ainsi un média isolé ne dépasse jamais un sujet repris par plusieurs médias, même avec de nombreux articles.
+Un sujet doit être repris par au moins **deux médias distincts** (`MIN_MEDIA = 2`). Les formats explicitement repérés comme éditos, opinions, tribunes, bons plans, tests produits et recommandations personnelles sont exclus avant regroupement. Le tri utilise ensuite le nombre de médias, puis le score ; trois fiches par rubrique constituent un maximum, jamais un quota à remplir.
 Modifier les quinze URL dans `sources.json` pour changer les flux ; `PER_RUBRIQUE = 3` dans `scripts/build.py` règle le nombre maximal de fiches par rubrique.
 
 ```python
 # Le LLM ne participe pas à la sélection.
-selection = sorted(groupes, key=lambda g: (g.sources_count, g.score), reverse=True)[:3]
+selection = [g for g in groupes_tries if g.sources_count >= MIN_MEDIA][:PER_RUBRIQUE]
 ```
 
 Contrôle des sources à la livraison : quatorze flux sur quinze répondent avec du RSS valide. L’adresse politique Ouest-France configurée renvoie HTTP 404 et est ignorée ; la [page RSS officielle](https://www.ouest-france.fr/services/rss/) propose un flux Monde-France plus large, modifiable dans `sources.json` si souhaité. Les autres flux peuvent aussi devenir indisponibles avec le temps.
 
-La méthode mesure la couverture médiatique, pas une importance universelle ni une vérité : les rédactions peuvent partager les mêmes dépêches. Le regroupement lexical ne traduit pas l’anglais et peut manquer des rapprochements ou en créer d’imparfaits. À données identiques et ordre de flux identique, la sélection est reproductible. Les médias connus sont normalisés par domaine ; pour un nouveau domaine, son nom d’hôte identifie la source.
+La méthode mesure la couverture médiatique, pas une importance universelle ni une vérité : les rédactions peuvent partager les mêmes dépêches. Le regroupement lexical ne traduit pas l’anglais et peut manquer des rapprochements ou en créer d’imparfaits. À données identiques et ordre de flux identique, la sélection est reproductible. Les exclusions par URL et intitulé sont des heuristiques explicites : elles ne détectent pas tous les formats éditoriaux ni tous les événements importants. Le nombre de médias et le score sont affichés pour rendre la sélection vérifiable ; ils mesurent la reprise observée, pas la valeur historique d’un sujet. Les médias connus sont normalisés par domaine ; pour un nouveau domaine, son nom d’hôte identifie la source.
 
 Les titres visent 55 à 65 caractères. Si un titre dépasse 70 caractères, le script le raccourcit au dernier mot complet avec `…`, sans supprimer la fiche ni modifier son résumé. Un mot unique dépassant la limite est coupé à 69 caractères avec `…`.
 
-Les fiches sont datées à Paris. Un jour déjà représenté dans `data/fiches.json` est seulement rendu à nouveau, sans réseau ni clé. En cas de succès partiel, ce comportement conserve l’édition partielle. Aucune actualité fictive n’est livrée ; l’accueil reste vide jusqu’à la première publication. Si aucune fiche ne peut être produite, le workflow échoue explicitement et conserve la mémoire.
+Les fiches sont datées à Paris. Un jour déjà représenté dans `data/fiches.json` est seulement rendu à nouveau, sans réseau ni clé. En cas de succès partiel, ce comportement conserve l’édition partielle. Les fiches retirées restent dans la mémoire avec leur statut et leur motif ; leur URL explique le retrait et elles ne figurent plus dans les archives. Leurs identifiants ne sont pas réutilisés. Si aucune fiche ne peut être produite, le workflow échoue explicitement et conserve la mémoire.
 
 Pour travailler localement :
 
