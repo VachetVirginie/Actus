@@ -1,6 +1,6 @@
 # L’essentiel du jour
 
-Un journal quotidien en fiches, dans l’esprit de QG et Petits Mythes : politique française, géopolitique et tech. Python 3.12, JSON et HTML statique ; Gemini rédige uniquement les sujets sélectionnés par le script.
+Un journal quotidien en fiches : politique française, géopolitique et tech. Python 3.12, JSON et HTML statique ; Gemini rédige uniquement les sujets sélectionnés par le script.
 
 1. Créer un dépôt GitHub indépendant (public avec GitHub Free), y pousser ces fichiers sur la branche `main`.
 2. Dans **Settings → Secrets and variables → Actions**, ajouter le seul secret `GEMINI_API_KEY`, obtenu sur [Google AI Studio](https://aistudio.google.com/). L’accès gratuit dépend du modèle, du pays et des quotas du compte ; sept secondes entre appels ne garantissent pas la disponibilité. La variable facultative `GEMINI_MODEL` impose un modèle. Sans cette variable, le script vérifie les modèles accessibles à la clé : il utilise `gemini-2.5-flash` si disponible, sinon le premier remplaçant accessible parmi `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite` et `gemini-2.5-flash-lite`. La liste est déterministe et n’est jamais choisie par le LLM. Si un modèle reste listé mais renvoie 404 à la génération, le script essaie le prochain remplaçant accessible, sans retenter le modèle refusé. Cette vérification ne teste pas le quota de génération. Voir les [dépréciations Gemini](https://ai.google.dev/gemini-api/docs/deprecations).
