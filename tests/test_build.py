@@ -79,7 +79,7 @@ class JournalTests(unittest.TestCase):
     def test_invalid_draft_rejected(self):
         self.assertEqual(b.validate_draft(draft())["titre"], "Édition de test")
         value = draft()
-        value["titre"] = "x" * 71
+        value["points"] = []
         with self.assertRaises(ValueError):
             b.validate_draft(value)
 
@@ -169,6 +169,20 @@ class JournalTests(unittest.TestCase):
             self.assertEqual(client.write(b.Group([article("a")], set()))["titre"], "Édition de test")
         self.assertIn("gemini-2.5-flash-lite:generateContent", requests[-1])
         self.assertEqual(resolve.call_args.args[-1], {"gemini-2.5-flash"})
+
+    def test_title_limit_keeps_fiche_and_full_summary(self):
+        for title in ["La décision du parlement sur le budget " * 3, "é" * 70, "x" * 71, "e\u0301" * 70, "Budget " + "a" * 62 + " suite"]:
+            with self.subTest(title=title):
+                value = draft()
+                value["titre"] = title
+                result = b.validate_draft(value)
+                self.assertLessEqual(len(result["titre"]), 70)
+                self.assertTrue(result["titre"])
+                self.assertEqual(result["bref"], draft()["bref"])
+        self.assertEqual(b.short_title("é" * 70), "é" * 70)
+        result = b.short_title("La décision du parlement sur le budget " * 3)
+        self.assertTrue(result.endswith("…"))
+        self.assertTrue(("La décision du parlement sur le budget " * 3).startswith(result[:-1] + " "))
 
     def test_latest_day_hero(self):
         old, recent = fiche(), fiche()

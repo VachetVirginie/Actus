@@ -20,6 +20,8 @@ Contrôle des sources à la livraison : quatorze flux sur quinze répondent avec
 
 La méthode mesure la couverture médiatique, pas une importance universelle ni une vérité : les rédactions peuvent partager les mêmes dépêches. Le regroupement lexical ne traduit pas l’anglais et peut manquer des rapprochements ou en créer d’imparfaits. À données identiques et ordre de flux identique, la sélection est reproductible. Les médias connus sont normalisés par domaine ; pour un nouveau domaine, son nom d’hôte identifie la source.
 
+Les titres visent 55 à 65 caractères. Si un titre dépasse 70 caractères, le script le raccourcit au dernier mot complet avec `…`, sans supprimer la fiche ni modifier son résumé. Un mot unique dépassant la limite est coupé à 69 caractères avec `…`.
+
 Les fiches sont datées à Paris. Un jour déjà représenté dans `data/fiches.json` est seulement rendu à nouveau, sans réseau ni clé. En cas de succès partiel, ce comportement conserve l’édition partielle. Aucune actualité fictive n’est livrée ; l’accueil reste vide jusqu’à la première publication. Si aucune fiche ne peut être produite, le workflow échoue explicitement et conserve la mémoire.
 
 Pour travailler localement :

@@ -11,6 +11,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
@@ -22,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 PER_RUBRIQUE = 3
+TITLE_MAX = 70
 MAX_BYTES = 5_000_000
 STOPWORDS = set("""avec pour dans cette cela ceux elles leurs nous vous mais plus moins entre après avant selon comme aussi dont sans sous sur les des une aux est sont être était ont qui que quoi quand quel quelle quels quelles tout tous toutes fait faits avoir peut deux trois très lors vers depuis alors encore the and with from that this have has been were will into over after before their they says said about than more also what when where which your our its not for are was how why news world france french nouveau nouvelle nouvelles new latest politique international says dire dit être fait faire contre parmi parce ainsi aujourd hui""".split())
 LOG = logging.getLogger("journal")
@@ -188,6 +190,7 @@ aucun adjectif partisan. Ton neutre et factuel. Si les médias divergent, attrib
 chaque version (« selon ... »). En politique, décris qui a dit ou fait quoi, quelle décision,
 quel vote, sans commentaire. S'il manque du contexte ou une suite, indique que les articles
 ne le précisent pas. Ne choisis aucun sujet, ne modifie aucun score.
+Pour le titre, vise 55 à 65 caractères, espaces et ponctuation compris, et place le fait principal au début.
 Réponds uniquement par un objet JSON avec exactement ces clés :
 {"titre":"70 caractères maximum", "bref":"Deux phrases sur le fait principal.",
 "points":[{"label":"Les faits","texte":"..."},{"label":"Le contexte","texte":"..."},
@@ -222,6 +225,19 @@ def api_reason(error):
         return ""
 
 
+def short_title(title: str) -> str:
+    title = unicodedata.normalize("NFC", " ".join(title.split()))
+    if len(title) <= TITLE_MAX:
+        return title
+    prefix = title[:TITLE_MAX - 1]
+    if title[TITLE_MAX - 1].isspace():
+        return prefix.rstrip(" ,;:-") + "…"
+    boundary = prefix.rfind(" ")
+    if boundary > 0:
+        prefix = prefix[:boundary]
+    return prefix.rstrip(" ,;:-") + "…"
+
+
 def validate_draft(value):
     if not isinstance(value, dict) or set(value) != {"titre", "bref", "points", "retenir"}:
         raise DraftError("structure JSON inattendue")
@@ -229,8 +245,10 @@ def validate_draft(value):
         if not isinstance(value[key], str) or not value[key].strip():
             raise DraftError("texte manquant")
         value[key] = value[key].strip()
-    if len(value["titre"]) > 70:
-        raise DraftError("titre supérieur à 70 caractères")
+    original_title = value["titre"]
+    value["titre"] = short_title(original_title)
+    if len(unicodedata.normalize("NFC", " ".join(original_title.split()))) > TITLE_MAX:
+        LOG.info("Titre raccourci à une frontière de mot pour respecter %d caractères", TITLE_MAX)
     points = value["points"]
     if not isinstance(points, list) or len(points) != 3:
         raise DraftError("trois points requis")
