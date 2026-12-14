@@ -149,7 +149,7 @@
   "id": 3,
   "date": "2026-12-13",
   "rubrique": "Politique française",
-  "score": 30,
+  "score": 33,
   "titre": "Les Ecologistes approuvent le ralliement à Jean-Luc Mélenchon",
   "bref": "Les militants des Ecologistes ont approuvé à 67 % un accord de coalition avec La France insoumise pour la présidentielle de 2027. À la suite de ce vote, Marine Tondelier a retiré sa candidature.",
   "points": [
@@ -183,6 +183,13 @@
     "media": "20minutes",
     "nom": "20 Minutes",
     "titre": "Présidentielle 2027 : « Je quitte la course… » Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
+    "url": "https://20minutes.fr/politique/4269740-20261214-presidentielle-2027-nunez-va-consulter-formations-politiques-dates-scrutin?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Nuñez va consulter les formations politiques sur les dates du scrutin",
     "en_tete": true
    },
    {
@@ -256,6 +263,13 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-jean-luc-melenchon-en-martinique-david-lisnard-a-lyon-retrouvez-les-dernieres-informations-de-la-campagne_6821351_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon en Martinique, David Lisnard à Lyon… Retrouvez les dernières informations de la campagne",
+    "en_tete": true
+   },
+   {
     "url": "https://liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM",
     "media": "liberation",
     "nom": "Libération",
@@ -289,14 +303,21 @@
     "nom": "RFI",
     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-en-meeting-en-martinique-jean-luc-m%C3%A9lenchon-charge-son-rival-david-lisnard",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Présidentielle en France: en meeting en Martinique, Jean-Luc Mélenchon charge son rival David Lisnard",
+    "en_tete": true
    }
   ],
   "couverture": {
    "medias": 6,
-   "articles": 16,
-   "premieres_positions": 12
+   "articles": 19,
+   "premieres_positions": 15
   },
-  "couverture_actualisee_le": "2026-12-13T20:18:04+01:00"
+  "couverture_actualisee_le": "2026-12-14T07:59:50+01:00"
  },
  {
   "id": 4,
@@ -1227,11 +1248,11 @@
   "edition": "soir",
   "publie_le": "2026-12-13T20:18:04+01:00",
   "rubrique": "Géopolitique",
-  "score": 12,
+  "score": 13,
   "couverture": {
    "medias": 4,
    "articles": 4,
-   "premieres_positions": 0
+   "premieres_positions": 1
   },
   "reprises": [
    {
@@ -1239,7 +1260,7 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "L'archevêque de Paris Laurent Ulrich parmi les sept nouveaux cardinaux du pape",
-    "en_tete": false
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html",
@@ -1293,7 +1314,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-14T07:59:50+01:00"
  },
  {
   "id": 18,
@@ -1404,6 +1426,207 @@
    {
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "date": "2026-12-14",
+  "edition": "matin",
+  "publie_le": "2026-12-14T07:59:50+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "🔴 Un séisme de magnitude 5,8 fait au moins 61 morts dans le nord-ouest de la Chine",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Un séisme de magnitude 5,8 fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+    "en_tete": false
+   }
+  ],
+  "titre": "Séisme de magnitude 5,8 en Chine : 61 morts et cent blessés",
+  "bref": "Un séisme de magnitude 5,8 s'est produit dans le nord-ouest de la Chine, entraînant la mort de 61 personnes et faisant une centaine de blessés. Le président chinois Xi Jinping a ordonné que tout soit mis en œuvre pour secourir les victimes.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un tremblement de terre d'une magnitude de 5,8 a frappé la province du Gansu, située dans le nord-ouest de la Chine, tôt le lundi 14 décembre 2026. Le bilan fait état de 61 morts et d'une centaine de blessés."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le président de la République populaire de Chine, Xi Jinping, a donné l'ordre de mobiliser tous les moyens nécessaires pour porter secours aux personnes affectées par cette catastrophe dans cette région du nord-ouest du pays."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les opérations de recherche et de secours sur place sont pratiquement terminées, selon l'agence officielle Chine Nouvelle."
+   }
+  ],
+  "retenir": "Un séisme de magnitude 5,8 survenu le 14 décembre 2026 dans la province du Gansu a fait 61 morts et une centaine de blessés.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "date": "2026-12-14",
+  "edition": "matin",
+  "publie_le": "2026-12-14T07:59:50+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Earthquake in northwest China kills at least 61",
+    "en_tete": false
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/c6p9d30727jro?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+    "en_tete": false
+   }
+  ],
+  "titre": "Séisme en Chine : au moins 61 morts en province de Gansu",
+  "bref": "Un tremblement de terre d'une magnitude de 5,4 a frappé le nord-ouest de la Chine, faisant au moins 61 morts et environ 90 blessés. Des équipes de secours recherchent des dizaines de personnes piégées sous les décombres dans des conditions climatiques hivernales.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un séisme de magnitude 5,4 s'est produit le lundi 14 décembre 2026 dans le nord-ouest de la Chine, touchant particulièrement la province de Gansu. Le bilan provisoire établi par les autorités locales et les médias d'État fait état d'au moins 61 morts (59 dans la province de Gansu et deux autres dans la région voisine de Ningxia) ainsi que d'environ 90 blessés. Des dizaines de bâtiments et de maisons se sont effondrés, et des équipes de secours composées de dizaines de travailleurs ont été déployées pour fouiller les décombres malgré la neige et les températures glaciales ou inférieures à zéro."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas le contexte historique ou géologique de la région au-delà de la localisation du séisme dans le nord-ouest de la Chine, entre la province de Gansu et la région autonome Hui de Ningxia."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des opérations de secours, les décisions ou les échéances à venir."
+   }
+  ],
+  "retenir": "Un séisme de magnitude 5,4 a causé la mort d'au moins 61 personnes dans le nord-ouest de la Chine le 14 décembre 2026.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "date": "2026-12-14",
+  "edition": "matin",
+  "publie_le": "2026-12-14T07:59:50+01:00",
+  "rubrique": "Géopolitique",
+  "score": 9,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+    "en_tete": false
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/cwj3kdx61ln8o?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "en_tete": false
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+    "en_tete": false
+   }
+  ],
+  "titre": "Paul Martin, ancien Premier ministre canadien, décède à 88 ans",
+  "bref": "Paul Martin, qui fut le 21e Premier ministre du Canada de 2003 à 2006, est décédé à l'âge de 88 ans. Il était notamment reconnu comme l'un des principaux artisans de la création du Groupe des Vingt, le G20.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'ancien dirigeant canadien et membre du Parti libéral est mort à l'âge de 88 ans. Le Premier ministre en fonction Mark Carney a salué son dévouement envers son pays et son héritage de service public."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Paul Martin a exercé les fonctions de Premier ministre du Canada de 2003 à 2006. Il a également été qualifié de force motrice et d'architecte derrière la création du sommet international des dirigeants du G20, en plus d'avoir contribué à redresser les finances du Canada lors d'une crise budgétaire passée."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Paul Martin est décédé le 14 décembre 2026 à l'âge de 88 ans.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
    }
   ]
  }
