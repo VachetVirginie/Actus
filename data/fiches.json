@@ -200,6 +200,13 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -233,6 +240,13 @@
     "nom": "France Info",
     "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/melenchon/melenchon-lisnard-le-duel-est-lance_8328729.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Mélenchon/Lisnard : le duel est lancé",
+    "en_tete": false
    },
    {
     "url": "https://lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
@@ -314,10 +328,10 @@
   ],
   "couverture": {
    "medias": 6,
-   "articles": 19,
+   "articles": 21,
    "premieres_positions": 15
   },
-  "couverture_actualisee_le": "2026-12-14T07:59:50+01:00"
+  "couverture_actualisee_le": "2026-12-15T04:30:16+01:00"
  },
  {
   "id": 4,
@@ -665,7 +679,7 @@
   "score": 28,
   "couverture": {
    "medias": 6,
-   "articles": 18,
+   "articles": 21,
    "premieres_positions": 10
   },
   "reprises": [
@@ -717,6 +731,20 @@
     "nom": "France 24",
     "titre": "Serbie : deuil national de trois jours après l'explosion meurtrière",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261214-la-serbie-toujours-sous-le-choc-apr%C3%A8s-l-explosion-meurtri%C3%A8re-d-une-usine-%C3%A0-baric",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Serbie toujours sous le choc après l'explosion meurtrière d'une usine à Baric",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/il-ne-reste-plus-rien-a-baric-en-serbie-les-equipes-de-france-televisions-au-plus-pres-du-chaos_8329299.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "VIDEO. \"Il ne reste plus rien à Barič\" : en Serbie, au plus près du chaos après l'explosion de l'usine d'explosifs",
+    "en_tete": false
    },
    {
     "url": "https://franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html",
@@ -794,6 +822,13 @@
     "nom": "RFI",
     "titre": "Serbie: après l'explosion de l'usine Prva Iskra, le pays se mobilise pour les sinistrés",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261214-explosion-d-une-usine-d-explosifs-en-serbie-%C3%A0-baric-les-habitants-essaient-de-sauver-ce-qu-ils-peuvent",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Explosion d'une usine d'explosifs en Serbie: à Baric, les habitants essaient de sauver ce qu'ils peuvent",
+    "en_tete": false
    }
   ],
   "titre": "Explosion meurtrière dans une usine d'explosifs en Serbie",
@@ -827,7 +862,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-13T20:18:04+01:00"
+  "couverture_actualisee_le": "2026-12-15T04:30:16+01:00"
  },
  {
   "id": 11,
@@ -1502,11 +1537,11 @@
   "edition": "matin",
   "publie_le": "2026-12-14T07:59:50+01:00",
   "rubrique": "Géopolitique",
-  "score": 10,
+  "score": 17,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 1
+   "medias": 5,
+   "articles": 6,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -1524,10 +1559,31 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/environnement/catastrophes-naturelles/seismes/au-moins-62-morts-dans-un-seisme-en-chine_8329308.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au moins 62 morts dans un séisme en Chine",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/environnement/catastrophes-naturelles/un-seisme-en-chine-fait-au-moins-61-m0rts-et-plus-de-120-blesses_8328477.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Un séisme en Chine fait au moins 61 m0rts et plus de 120 blessés",
+    "en_tete": false
+   },
+   {
     "url": "https://theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
     "media": "guardian",
     "nom": "The Guardian",
     "titre": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Un séisme de magnitude 5,8 fait 62 morts et une centaine de blessés dans le nord-ouest de la Chine",
     "en_tete": false
    }
   ],
@@ -1561,7 +1617,8 @@
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-15T04:30:16+01:00"
  },
  {
   "id": 22,
@@ -1627,6 +1684,822 @@
    {
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Écologie",
+  "score": 20,
+  "couverture": {
+   "medias": 5,
+   "articles": 9,
+   "premieres_positions": 5
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/bresil-mort-de-raoni-celebre-cacique-defenseur-des-peuples-d-amazonie_295452",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Mort de Raoni, célèbre cacique défenseur des peuples d’Amazonie",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Raoni: la mort du gardien de l'Amazonie",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/am%C3%A9riques/20261214-raoni-l-embl%C3%A9matique-chef-indig%C3%A8ne-br%C3%A9silien-est-d%C3%A9c%C3%A9d%C3%A9",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le chef Raoni, fervent défenseur de l'Amazonie au Brésil, est décédé",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le cacique Raoni, célèbre défenseur de l'Amazonie et des peuples autochtones, est mort à l'âge de 94 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/ameriques/amazonie/mort-de-raoni-emblematique-defenseur-de-l-amazonie_8329368.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Mort de Raoni, emblématique défenseur de l'Amazonie",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/ameriques/amazonie/raoni-le-visage-de-l-amazonie-est-decede_8329422.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Raoni, le visage de l'Amazonie, est décédé",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/bresil/raoni-metuktire-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-94-ans_8329296.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Raoni Metuktire, défenseur de l'Amazonie et des peuples autochtones, est mort à 94 ans",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
+    "en_tete": false
+   },
+   {
+    "url": "https://reporterre.net/Raoni-Metuktire-voix-de-l-Amazonie-est-mort",
+    "media": "reporterre",
+    "nom": "Reporterre",
+    "titre": "Raoni Metuktire, voix de l'Amazonie, est mort",
+    "en_tete": true
+   }
+  ],
+  "titre": "Mort de Raoni, grand défenseur de l'Amazonie à 94 ans",
+  "bref": "Le cacique Raoni Metuktire, leader indigène brésilien et défenseur de la forêt amazonienne, est mort le 14 décembre 2026 à l'âge de 94 ans. Il a consacré sa vie à la lutte contre la déforestation et pour la défense des droits des peuples autochtones.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le chef du peuple Kayapo, Raoni Metuktire, est décédé le 14 décembre 2026. Reconnaissable à son grand plateau labial, il était une figure mondiale de la lutte pour la préservation de l'Amazonie et la protection des terres indigènes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Raoni Metuktire était le visage et la voix de l'Amazonie, ayant mené de longue date des actions de sensibilisation à travers le monde face aux menaces pesant sur les peuples autochtones et leur environnement au Brésil."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le cacique Raoni Metuktire est mort le 14 décembre 2026 à l'âge de 94 ans.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/mort-de-raoni-emblematique-defenseur-de-l-amazonie_8329368.html#xtor=RSS-3-%5Benvironnement%5D"
+   },
+   {
+    "nom": "Reporterre",
+    "url": "https://reporterre.net/Raoni-Metuktire-voix-de-l-Amazonie-est-mort"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-15T04:30:16+01:00"
+ },
+ {
+  "id": 24,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Politique européenne",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/14/le-royaume-uni-accuse-la-russie-detre-a-lorigine-dune-cyberattaque-contre-son-secteur-ener",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Le Royaume-Uni accuse la Russie d'être à l'origine d'une cyberattaque contre son secteur énergétique",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261214-royaume-uni-accuse-russie-cyberattaque-contre-secteur-%C3%A9nerg%C3%A9tique-juin",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque contre son secteur énergétique en juin",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261214-royaume-uni-londres-accuse-moscou-d-une-cyberattaque-en-juin-dernier",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Royaume-Uni : Londres accuse Moscou d'une cyberattaque en juin dernier",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/14/le-royaume-uni-accuse-la-russie-d-une-cyberattaque-inedite-contre-son-secteur-energetique-menee-en-juin_6821554_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le Royaume-Uni accuse la Russie d’une cyberattaque inédite contre son secteur énergétique, menée en juin",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261214-le-royaume-uni-accuse-la-russie-d-une-cyberattaque-ayant-vis%C3%A9-son-secteur-%C3%A9nerg%C3%A9tique-en-juin",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque ayant visé son secteur énergétique en juin",
+    "en_tete": false
+   }
+  ],
+  "titre": "Cyberattaque russe contre l'énergie britannique en juin 2026",
+  "bref": "Le Royaume-Uni accuse la Russie d'avoir mené une cyberattaque contre son secteur énergétique en juin 2026. L'attaque a eu un impact limité et n'a pas menacé l'approvisionnement du pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le gouvernement britannique a accusé la Russie d'être à l'origine d'une cyberattaque survenue en juin 2026 et ciblant ses infrastructures énergétiques. Le Premier ministre britannique Andy Burnham a indiqué que son pays était « presque certain » de l'implication de Moscou. En réponse, Londres a annoncé des sanctions visant une unité du FSB (les services de sécurité russes). Le Kremlin a qualifié ces accusations d'« infondées »."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Il s'agit de la première cyberattaque d'origine étatique menée par la Russie contre les infrastructures énergétiques du Royaume-Uni. L'impact de l'opération a été jugé limité par les autorités britanniques, qui soulignent toutefois une intention hostile manifeste."
+   },
+   {
+    "label": "La suite",
+    "texte": "Londres anticipe que cette attaque pourrait en appeler d'autres plus intenses au cours de l'année 2027. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "Le Royaume-Uni a annoncé le 14 décembre 2026 des sanctions contre une unité du FSB à la suite d'une cyberattaque russe menée en juin 2026 contre son secteur énergétique.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-royaume-uni-londres-accuse-moscou-d-une-cyberattaque-en-juin-dernier"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261214-le-royaume-uni-accuse-la-russie-d-une-cyberattaque-ayant-vis%C3%A9-son-secteur-%C3%A9nerg%C3%A9tique-en-juin"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/14/le-royaume-uni-accuse-la-russie-d-une-cyberattaque-inedite-contre-son-secteur-energetique-menee-en-juin_6821554_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Politique européenne",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://rapporteur.com/fr/news/lue-impose-des-sanctions-a-liran-suite-aux-cyberattaques-contre-des-supermarches",
+    "media": "euractiv.fr",
+    "nom": "Rapporteur FR",
+    "titre": "L’UE impose des sanctions à l’Iran suite aux cyberattaques contre des supermarchés",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261214-ue-sanctionne-iran-apr%C3%A8s-cyberattaques-contre-r%C3%A9frig%C3%A9rateurs-france",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L'UE sanctionne l'Iran après les cyberattaques contre des réfrigérateurs en France",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/14/l-ue-impose-des-sanctions-a-l-iran-en-reponse-aux-cyberattaques-ayant-vise-des-refrigerateurs-en-france_6821568_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "L’UE impose des sanctions à l’Iran en réponse aux cyberattaques ayant visé des réfrigérateurs en France",
+    "en_tete": false
+   }
+  ],
+  "titre": "Sanctions de l'UE contre l'Iran suite à des cyberattaques",
+  "bref": "L'Union européenne a imposé le 14 décembre 2026 des sanctions contre trois individus et une entité en Iran. Cette décision fait suite à une vague de cyberattaques ayant visé des systèmes de réfrigération de la grande distribution et des supermarchés, notamment en France.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'Union européenne a décidé de sanctionner trois personnes ainsi qu'une entité en Iran, identifiée selon certaines sources comme une unité des Gardiens de la Révolution iraniens. Ces mesures réagissent à des cyberattaques dirigées contre des systèmes de réfrigération de supermarchés."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces sanctions interviennent moins de deux mois après les attaques informatiques ayant touché la grande distribution, en particulier en France. Jean-Noël Barrot, ministre des Affaires étrangères, a publiquement salué cette décision européenne."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni les détails des mesures concrètes composant ces sanctions."
+   }
+  ],
+  "retenir": "Le 14 décembre 2026, l'Union européenne a sanctionné trois individus et une entité en Iran à la suite de cyberattaques contre des supermarchés en France.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261214-ue-sanctionne-iran-apr%C3%A8s-cyberattaques-contre-r%C3%A9frig%C3%A9rateurs-france"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/14/l-ue-impose-des-sanctions-a-l-iran-en-reponse-aux-cyberattaques-ayant-vise-des-refrigerateurs-en-france_6821568_3210.html"
+   },
+   {
+    "nom": "Rapporteur FR",
+    "url": "https://www.rapporteur.com/fr/news/lue-impose-des-sanctions-a-liran-suite-aux-cyberattaques-contre-des-supermarches/"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261214-la-russie-annonce-neuf-jours-de-tr%C3%AAves-en-ukraine-pendant-les-f%C3%AAtes",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Russie annonce neuf jours de trêve en Ukraine pendant les fêtes",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
+    "en_tete": true
+   }
+  ],
+  "titre": "Trêve de neuf jours en Ukraine confirmée par la Russie",
+  "bref": "La Russie et l'Ukraine ont confirmé l'instauration de trois cessez-le-feu durant les fêtes de fin d'année. Cette trêve de neuf jours s'étend autour de Noël, du jour de l'An et du Noël orthodoxe russe.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Kremlin a confirmé l'instauration de trois cessez-le-feu en Ukraine pour les fêtes, couvrant Noël, le jour de l'An et le Noël orthodoxe russe, soit une trêve totale de neuf jours. L'Ukraine et la Russie ont toutes deux confirmé le 14 décembre 2026 que leurs forces allaient observer ces trêves, qui font suite aux annonces faites par Donald Trump la semaine précédente."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette décision intervient alors que les frappes russes en Ukraine s'étaient intensifiées pour devenir quasiment quotidiennes, provoquant de nombreuses victimes civiles."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Neuf jours de trêve au total sont prévus en Ukraine autour de Noël, du jour de l'An et du Noël orthodoxe russe.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261214-la-russie-annonce-neuf-jours-de-tr%C3%AAves-en-ukraine-pendant-les-f%C3%AAtes"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Politique française",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
+    "en_tete": true
+   }
+  ],
+  "titre": "Marine Tondelier exhorte Jean-Luc Mélenchon sur l'antisémitisme",
+  "bref": "Marine Tondelier a déclaré le 14 décembre 2026 que Jean-Luc Mélenchon n'a plus le droit à l'erreur concernant l'antisémitisme. Cette prise de position intervient après un vote des adhérents des Écologistes en faveur d'une coalition pour l'élection présidentielle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 14 décembre 2026, Marine Tondelier, secrétaire nationale du parti Les Écologistes, a publiquement demandé à Jean-Luc Mélenchon, leader de La France insoumise, d'employer des « mots forts, justes et sincères » face à l'antisémitisme. Jean-Luc Mélenchon a répondu à cette interpellation en déclarant que « l'erreur est humaine »."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette déclaration survient au lendemain d'un large vote des adhérents du parti Les Écologistes validant un accord de coalition avec le mouvement La France insoumise pour l'élection présidentielle de 2027. Marine Tondelier cherche ainsi à maintenir sa ligne politique et à répondre aux critiques face à son ralliement."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de cet événement."
+   }
+  ],
+  "retenir": "Le 14 décembre 2026, Marine Tondelier a demandé à Jean-Luc Mélenchon des mots forts contre l'antisémitisme dans le cadre de leur alliance pour la présidentielle 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Politique française",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/assemblee_nationale/4270003-20261214-budget-2027-gouvernement-lecornu-resiste-quatre-motions-censure-supplementaires-49-3-enchainent-aussi?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Budget 2027 : Le gouvernement Lecornu résiste à quatre motions de censure supplémentaires, les 49.3 s’enchaînent aussi",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Budget 2027 : l’Assemblée nationale valide une forte hausse des impôts",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/14/budget-a-l-assemblee-nationale-la-routine-du-49-3-et-des-motions-de-censure-de-la-gauche_6821590_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Budget : à l’Assemblée nationale, la routine du 49.3 et des motions de censure de la gauche",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/budget-2027-les-quatre-motions-de-censure-de-la-gauche-echouent-a-faire-tomber-le-gouvernement-20261214_SXBGC7YFAJC3NDCTK2TUXOIETY",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Budget 2027 : les quatre motions de censure de la gauche échouent à faire tomber le gouvernement",
+    "en_tete": false
+   }
+  ],
+  "titre": "Budget 2027 : l'Assemblée rejette les motions de censure",
+  "bref": "L'Assemblée nationale française a rejeté, le lundi 14 décembre 2026, quatre motions de censure déposées par la gauche contre le gouvernement du Premier ministre Sébastien Lecornu. Ce dernier a de nouveau eu recours à l'article 49.3 de la Constitution pour faire avancer les projets de budgets de l'État et de la Sécurité sociale pour 2027.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le lundi 14 décembre 2026, les députés ont rejeté quatre motions de censure déposées par les partis de gauche (socialistes, insoumis, communistes et écologistes) visant à renverser le gouvernement de Sébastien Lecornu. Le Rassemblement national n'a pas voté ces motions. Le Premier ministre a ensuite engagé la responsabilité de son gouvernement par deux fois en utilisant l'article 49.3 sur les volets dépenses des budgets de l'État et de la Sécurité sociale pour l'année 2027."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces votes interviennent dans le cadre de l'examen des projets de budgets pour 2027 à l'Assemblée nationale française. Les prélèvements obligatoires prévus dans la copie finale doivent atteindre leur niveau le plus élevé depuis 2022."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le budget de la France pour 2027 devrait être définitivement adopté le vendredi 18 décembre 2026, grâce au soutien du Rassemblement national selon Le Monde."
+   }
+  ],
+  "retenir": "Le budget de la France pour 2027 devrait être adopté le vendredi 18 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/budget-2027-les-quatre-motions-de-censure-de-la-gauche-echouent-a-faire-tomber-le-gouvernement-20261214_SXBGC7YFAJC3NDCTK2TUXOIETY/"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270003-20261214-budget-2027-gouvernement-lecornu-resiste-quatre-motions-censure-supplementaires-49-3-enchainent-aussi?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Politique française",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Présidentielle 2027 : le candidat de droite libérale David Lisnard, cible LFI",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/david-lisnard/david-lisnard-n-est-pas-d-extreme-droite-remi-godeau-directeur-de-la-redaction-de-l-opinion_8329365.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"David Lisnard n'est pas d'extrême droite\" : Rémi Godeau, directeur de la rédaction de L'Opinion",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/david-lisnard-le-candidat-extreme-limite-20261214_KD7U4NS3EBDPDBEUX57A2VRAVI",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "David Lisnard, le candidat extrême limite",
+    "en_tete": false
+   }
+  ],
+  "titre": "David Lisnard cible La France insoumise et suscite des débats",
+  "bref": "Le maire de Cannes et candidat de la droite libérale David Lisnard a mis en cause les « néofascistes » de La France insoumise le 13 décembre 2026 à Lyon, provoquant une réponse de Jean-Luc Mélenchon et des discussions sur son positionnement politique. Cet épisode s'inscrit dans la course à l'élection présidentielle de 2027.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 13 décembre 2026, David Lisnard, maire de Cannes et candidat de la droite libérale à l'élection présidentielle de 2027, s'est exprimé devant 15 000 personnes à Lyon. Il y a fustigé les « néofascistes » de La France insoumise (LFI) et ciblé Jean-Luc Mélenchon. Ce dernier a répondu depuis la Martinique en accusant le maire de Cannes de vouloir « tout détruire autour de lui ». Par ailleurs, le 14 décembre 2026 dans l'émission « C Ce Soir », Rémi Godeau, directeur de la rédaction du quotidien L'Opinion, a affirmé que David Lisnard « n'est pas d'extrême droite », tandis que le journal Libération a qualifié le maire de Cannes de « candidat extrême limite » en s'interrogeant sur sa position face aux extrêmes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "David Lisnard est le maire de Cannes et se positionne comme un candidat de la droite libérale en vue de l'élection présidentielle française prévue en 2027. La France insoumise (LFI) est un parti politique français dont l'une des figures majeures est Jean-Luc Mélenchon."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le 13 décembre 2026, le candidat de la droite libérale David Lisnard a réuni 15 000 personnes à Lyon dans le cadre de la campagne présidentielle de 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-n-est-pas-d-extreme-droite-remi-godeau-directeur-de-la-redaction-de-l-opinion_8329365.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/david-lisnard-le-candidat-extreme-limite-20261214_KD7U4NS3EBDPDBEUX57A2VRAVI/"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/en-israel-le-gouvernement-du-nouveau-premier-ministre-approuve-une-commission-d-enquete-independante-sur-les-attentats-terroristes-du-7-octobre_8329254.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "En Israël, le gouvernement Eisenkot approuve une commission d'enquête indépendante sur les attentats terroristes du 7-Octobre",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/en-israel-gadi-eisenkot-approuve-une-commission-d-enquete-sur-les-massacres-du-7-octobre-20261214",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "En Israël, Gadi Eisenkot approuve une commission d’enquête sur les massacres du 7 Octobre",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261214-isra%C3%ABl-le-gouvernement-approuve-une-commission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Israël: le gouvernement approuve une commission d'enquête indépendante sur le 7-Octobre",
+    "en_tete": false
+   }
+  ],
+  "titre": "Israël : une commission d'enquête sur le 7-Octobre approuvée",
+  "bref": "Le 14 décembre 2026, le gouvernement israélien dirigé par le Premier ministre Gadi Eisenkot a approuvé à l'unanimité la création d'une commission d'enquête indépendante sur les attentats du 7 octobre 2023. Cette démarche fait suite à une attente de trois ans de la part des familles et contraste avec l'opposition constante de l'ancien Premier ministre Benyamin Netanyahou.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le gouvernement du Premier ministre israélien Gadi Eisenkot a approuvé le 14 décembre 2026 la création d'une commission d'enquête indépendante. Ses travaux examineront les défaillances sécuritaires ayant précédé l'attaque du Hamas du 7 octobre 2023, les choix de Benyamin Netanyahou et de plusieurs ministres, ainsi que la gestion des négociations pour la libération de 251 otages, dont 43 ne sont pas revenus vivants."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les attentats du 7 octobre 2023 et les massacres perpétrés par le Hamas ont entraîné une prise d'otages massive sur le territoire israélien. L'ancien Premier ministre Benyamin Netanyahou s'était toujours opposé à la mise en place d'une telle enquête d'État durant son mandat."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas le calendrier détaillé des travaux de la commission d'enquête."
+   }
+  ],
+  "retenir": "Le gouvernement israélien a approuvé à l'unanimité la création d'une commission d'enquête indépendante sur le 7-Octobre le 14 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/proche-orient/attaques-du-7-octobre/en-israel-le-gouvernement-du-nouveau-premier-ministre-approuve-une-commission-d-enquete-independante-sur-les-attentats-terroristes-du-7-octobre_8329254.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html"
+   },
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-approuve-une-commission-d-enquete-sur-les-massacres-du-7-octobre-20261214"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques",
+    "en_tete": true
+   }
+  ],
+  "titre": "Venezuela : grâce de 1 200 personnes par Delcy Rodriguez",
+  "bref": "La présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé la grâce de 1 200 personnes poursuivies ou condamnées, incluant des prisonniers politiques et des militaires. Cette mesure intervient près d'un an après la capture de l'ancien dirigeant Nicolas Maduro.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Delcy Rodriguez a annoncé lundi 14 décembre 2026 la grâce de 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique. Environ 300 d'entre elles étaient en prison, tandis que les autres faisaient l'objet de mesures de liberté surveillée. La liste nominative des personnes bénéficiant de cette mesure n'a pas été communiquée par les autorités."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette décision survient près d'un an après la capture de Nicolas Maduro. Delcy Rodriguez exerce les fonctions de présidente par intérim du Venezuela."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "La présidente par intérim du Venezuela, Delcy Rodriguez, a gracié 1 200 personnes le lundi 14 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/culture-tech/intelligence-artificielle/openai-chatgpt/3364957_apres-operator-et-chatgpt-agent-openai-degaine-skydive-pour-commander-son-ordinateur-a-la-voix",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "OpenAI veut enterrer votre clavier et votre souris avec ChatGPT Skydive",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "en_tete": true
+   }
+  ],
+  "titre": "OpenAI dévoile Skydive pour piloter les ordinateurs Mac",
+  "bref": "L'entreprise OpenAI a dévoilé Skydive, un nouveau mode pour l'application de bureau ChatGPT sur les ordinateurs Mac. Cette technologie permet à l'intelligence artificielle de contrôler l'ordinateur afin d'effectuer des tâches à la voix et en temps réel.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'entreprise OpenAI a annoncé le déploiement d'une mise à niveau de l'application de bureau ChatGPT pour macOS, baptisée Skydive. Fonctionnant avec le modèle GPT-6.1 Terra, cet outil est conçu pour cliquer à travers les applications et exécuter des actions plus rapidement qu'un être humain. L'outil est réservé aux abonnements les plus coûteux, proposés à partir de 100 dollars par mois, et n'est pas accessible aux abonnés Pro européens selon Frandroid."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas le contexte détaillé de cette sortie, hormis le fait qu'elle s'appuie sur le nouveau modèle d'intelligence artificielle GPT-6.1 Terra d'OpenAI et cible l'application macOS de ChatGPT."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ou les échéances à venir."
+   }
+  ],
+  "retenir": "Skydive est disponible à partir de 100 dollars par mois pour les abonnements les plus coûteux, mais est indisponible pour les abonnés Pro européens.",
+  "sources": [
+   {
+    "nom": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/openai-chatgpt/3364957_apres-operator-et-chatgpt-agent-openai-degaine-skydive-pour-commander-son-ordinateur-a-la-voix"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/instagram-whatsapp-et-facebook-ont-plante-ce-matin-ce-que-lon-sait-de-la-panne-de-meta.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Instagram, WhatsApp et Facebook ont planté ce matin, ce que l’on sait de la panne de Meta",
+    "en_tete": false
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/ckedq7xpxql7o?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "en_tete": true
+   }
+  ],
+  "titre": "Panne mondiale des applications Meta : Instagram, WhatsApp et Face",
+  "bref": "Les applications Instagram, WhatsApp et Facebook, appartenant au groupe Meta, ont subi une panne mondiale le 14 décembre 2026. Des milliers d'utilisateurs ont rencontré des difficultés pour y accéder, avant que le groupe ne résolve l'incident.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 14 décembre 2026 au petit matin, des milliers d'utilisateurs en France et dans le monde ont signalé des difficultés d'accès aux applications Instagram, WhatsApp et Facebook, éditées par le groupe Meta. Un porte-parole de Meta a par la suite présenté des excuses aux utilisateurs et affirmé que les problèmes avaient été résolus le plus rapidement possible."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas le contexte technique ou l'origine détaillée de cet incident affectant les infrastructures du groupe technologique Meta."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites données à cet événement, si ce n'est que les signalements d'utilisateurs ont reculé après la résolution de la panne par les équipes du groupe."
+   }
+  ],
+  "retenir": "Le 14 décembre 2026, une panne mondiale a affecté les applications du groupe Meta, incluant Instagram, WhatsApp et Facebook.",
+  "sources": [
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/instagram-whatsapp-et-facebook-ont-plante-ce-matin-ce-que-lon-sait-de-la-panne-de-meta.html"
+   },
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "date": "2026-12-15",
+  "edition": "matin",
+  "publie_le": "2026-12-15T04:30:16+01:00",
+  "rubrique": "Tech",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+    "media": "arstechnica",
+    "nom": "Ars Technica",
+    "titre": "The free Gemini Agent begins rolling out in Gemini app today",
+    "en_tete": false
+   },
+   {
+    "url": "https://gemini.google/overview/agent",
+    "media": "gemini.google",
+    "nom": "gemini.google",
+    "titre": "Gemini Agent",
+    "en_tete": false
+   }
+  ],
+  "titre": "Gemini Agent gratuit déployé par Google dans son application",
+  "bref": "Google déploie l'agent conversationnel Gemini Agent dans son application sous une forme gratuite. Cet outil fonctionne à travers une conversation continue sur mobile, web, macOS et Windows.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le déploiement gratuit de Gemini Agent dans l'application Gemini commence le 14 décembre 2026. L'outil s'exécute au sein d'un chat unique et continu accessible sur les plateformes mobiles, le web, ainsi que sur les systèmes d'exploitation macOS et Windows."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Google développe l'application et les technologies associées à Gemini pour proposer des assistants conversationnels multiplateformes. Les articles fournis ne précisent pas de contexte historique ou technique supplémentaire."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas la suite des événements, les prochaines échéances ou les effets futurs de ce déploiement."
+   }
+  ],
+  "retenir": "Le déploiement gratuit de Gemini Agent a débuté le 14 décembre 2026 dans l'application Gemini sur mobile, web, macOS et Windows.",
+  "sources": [
+   {
+    "nom": "gemini.google",
+    "url": "https://gemini.google/overview/agent/"
+   },
+   {
+    "nom": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
    }
   ]
  }
