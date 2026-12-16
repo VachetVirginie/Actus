@@ -2502,5 +2502,899 @@
     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
    }
   ]
+ },
+ {
+  "id": 35,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
+    "en_tete": true
+   },
+   {
+    "url": "https://vert.eco/sante-environnement/pesticides-dans-leau-potable-comment-letat-francais-pousse-a-linaction",
+    "media": "vert",
+    "nom": "Vert",
+    "titre": "Pesticides dans l’eau potable : comment l’État français «pousse à l’inaction»",
+    "en_tete": true
+   }
+  ],
+  "titre": "Pesticides dans l'eau : une eau non conforme pour 40 % des Français",
+  "bref": "Près de 40 % des Français ont reçu en 2025 une eau potable non conforme en raison de la présence de pesticides. L'association Générations futures accuse l'État de minorer l'ampleur de ce phénomène dans un rapport publié en décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Près de 40 % des habitants en France ont été alimentés en 2025 par une eau non conforme si l'on réintègre des polluants dispensés du seuil réglementaire au terme d'expertises controversées. Selon un rapport de l'association Générations futures publié en décembre 2026, l'État français pousse à l'inaction, minore l'ampleur de la contamination et tarde à protéger les populations exposées."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les pouvoirs publics ont normalisé peu à peu la pollution de l'eau potable par l'intégration ou la dispense de certains polluants vis-à-vis des seuils réglementaires, au terme d'expertises controversées, touchant des millions de personnes en France."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme selon les données sur les pesticides.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html"
+   },
+   {
+    "nom": "Vert",
+    "url": "https://vert.eco/sante-environnement/pesticides-dans-leau-potable-comment-letat-francais-pousse-a-linaction/"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Les émissions carbonées des 50 sites industriels les plus polluants de France diminuent, surtout en raison du déclin de l’activité",
+    "en_tete": true
+   },
+   {
+    "url": "https://reporterre.net/Les-emissions-de-carbone-des-50-sites-industriels-les-plus-polluants-de-France-diminuent-a-cause-d-une-baisse-d-activite",
+    "media": "reporterre",
+    "nom": "Reporterre",
+    "titre": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
+    "en_tete": true
+   }
+  ],
+  "titre": "Baisse des émissions des sites industriels polluants en France",
+  "bref": "Les émissions de gaz à effet de serre des cinquante sites industriels les plus polluants de France ont diminué en 2025. Cette baisse est principalement attribuée à un déclin de l'activité industrielle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les émissions de gaz à effet de serre du secteur industriel ont diminué de 5,2 % en 2025 en France, selon un rapport du Réseau Action Climat publié le 15 décembre 2026. Cette organisation non gouvernementale suit chaque année les rejets des cinquante sites industriels les plus émetteurs du pays pour combler l'absence d'un observatoire public."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'industrie constitue le troisième secteur le plus émetteur de carbone en France. La publication de ce rapport intervient alors que des négociations sur la décarbonation de l'industrie patinent à Bruxelles."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Une diminution de 5,2 % des émissions de gaz à effet de serre a été enregistrée en 2025 pour les cinquante sites industriels les plus polluants de France, selon un rapport du Réseau Action Climat publié le 15 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html"
+   },
+   {
+    "nom": "Reporterre",
+    "url": "https://reporterre.net/Les-emissions-de-carbone-des-50-sites-industriels-les-plus-polluants-de-France-diminuent-a-cause-d-une-baisse-d-activite"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Politique européenne",
+  "score": 12,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261215-en-allemagne-l-extr%C3%AAme-droite-lance-son-offensive-pour-la-remigration-en-saxe-anhalt",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Allemagne, l'extrême droite lance son offensive pour la \"remigration\" en Saxe-Anhalt",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "A peine arrivé au pouvoir en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce la création d'un service chargé de la \"remigration\"",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/15/en-saxe-anhalt-l-extreme-droite-annonce-la-creation-d-un-service-de-la-remigration_6821827_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "L’AfD annonce la création d’un service chargé de la « remigration » dans le Land de Saxe-Anhalt, une semaine après son arrivée au pouvoir",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261215-allemagne-l-extr%C3%AAme-droite-cr%C3%A9e-un-service-charg%C3%A9-de-la-remigration-en-saxe-anhalt",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Allemagne: l'extrême droite crée un service chargé de la «remigration» en Saxe-Anhalt",
+    "en_tete": false
+   }
+  ],
+  "titre": "Création d'un service de remigration en Saxe-Anhalt par l'AfD",
+  "bref": "Le nouveau ministre-président de la région allemande de Saxe-Anhalt, issu du parti d'extrême droite Alternative pour l'Allemagne, a annoncé la création immédiate d'un service chargé de la « remigration ». Il prévoit également l'instauration d'une obligation de travail pour les demandeurs d'asile et l'accélération des expulsons.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Ulrich Siegmund, chef de file régional du parti d'extrême droite Alternative pour l'Allemagne et nouveau ministre-président de la région de Saxe-Anhalt, a annoncé le 15 décembre 2026 la création immédiate d'un service ou d'une cellule de coordination chargé de la « remigration ». Il a également annoncé l'instauration d'une obligation de travail pour les demandeurs d'asile et l'accélération de l'expulsion des personnes soumises à une obligation de quitter le territoire."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette annonce intervient une semaine après l'arrivée au pouvoir de l'extrême droite dans cette région, marquée par l'élection d'un extrémiste de droite à la tête du Land le 8 décembre 2026. C'est la première fois depuis la fondation de l'Allemagne fédérale après la Seconde Guerre mondiale qu'une région allemande est dirigée par un représentant de l'extrême droite."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le 15 décembre 2026, le nouveau ministre-président AfD de Saxe-Anhalt, Ulrich Siegmund, a créé un service chargé de la « remigration ».",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261215-en-allemagne-l-extr%C3%AAme-droite-lance-son-offensive-pour-la-remigration-en-saxe-anhalt"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261215-allemagne-l-extr%C3%AAme-droite-cr%C3%A9e-un-service-charg%C3%A9-de-la-remigration-en-saxe-anhalt"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/15/en-saxe-anhalt-l-extreme-droite-annonce-la-creation-d-un-service-de-la-remigration_6821827_3210.html"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-16T03:52:37+01:00"
+ },
+ {
+  "id": 38,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261215-l-explosion-de-l-usine-en-serbie-une-menace-sur-les-munitions-pour-ukraine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L’explosion de l’usine en Serbie, une menace sur les munitions pour l'Ukraine ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/15/en-serbie-apres-l-explosion-le-patron-de-l-usine-de-baric-denonce-les-failles-de-securite-du-site_6821829_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Serbie, après l’explosion de l’usine de Baric, le directeur dénonce les failles de sécurité du site",
+    "en_tete": false
+   }
+  ],
+  "titre": "Explosion de l'usine d'explosifs Prva Iskra en Serbie",
+  "bref": "Une explosion survenue dans la nuit de vendredi à samedi dans l'usine d'explosifs Prva Iskra à Barič, en Serbie, a causé la mort de 13 personnes et la destruction quasi totale du site. Cette tragédie menace l'approvisionnement en explosifs essentiels à la production européenne de munitions destinées à l'Ukraine.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un accident dans l'usine d'explosifs Prva Iskra, située à Barič en Serbie, a provoqué une explosion détruisant quasi totalement le site industriel et entraînant la mort de 13 personnes. Le directeur du site a dénoncé des failles de sécurité, tandis que les autorités serbes s'interrogent sur une éventuelle implication de la Russie, l'usine approvisionnant indirectement Kiev en munitions."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette usine constitue l'un des rares fabricants d'explosifs nécessaires à la production de munitions, dont la demande a fortement augmenté depuis le début de la guerre en Ukraine."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Treize personnes ont péri dans l'explosion de l'usine d'explosifs Prva Iskra en Serbie, privant l'Europe de l'un de ses rares fabricants pour les munitions ukrainiennes.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261215-l-explosion-de-l-usine-en-serbie-une-menace-sur-les-munitions-pour-ukraine"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/15/en-serbie-apres-l-explosion-le-patron-de-l-usine-de-baric-denonce-les-failles-de-securite-du-site_6821829_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Politique européenne",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261215-voitures-autonomes-l-ue-ouvre-la-voie-au-syst%C3%A8me-de-conduite-assist%C3%A9e-de-tesla",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Voitures autonomes : l'UE ouvre la voie au système de conduite assistée de Tesla",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/economie/automobile/l-union-europeenne-autorise-tesla-a-deployer-son-systeme-de-conduite-assistee_8330328.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'Union européenne donne son feu vert à Tesla pour déployer son système de conduite assistée",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027",
+    "en_tete": false
+   }
+  ],
+  "titre": "Voitures autonomes : l'UE autorise la conduite Tesla",
+  "bref": "L'Union européenne a ouvert la voie au déploiement du système de conduite assistée de l'entreprise Tesla, après un vote favorable d'une majorité des États membres le mardi 15 décembre 2026. La France avait annoncé son intention de voter en faveur de ce système.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le comité technique des véhicules à moteur a validé, le mardi 15 décembre 2026, le système de conduite assistée de l'entreprise Tesla, fondée par Elon Musk. Ce dispositif nécessite toutefois que le conducteur reste vigilant. Le groupe attend désormais l'autorisation officielle de la Commission européenne pour activer son logiciel dans les véhicules compatibles situés dans les pays de l'Union européenne où la fonctionnalité n'est pas encore active."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Tesla cherchait à déployer son système de conduite assistée au sein de l'Union européenne, un marché soumis à des réglementations strictes concernant l'homologation des technologies automobiles."
+   },
+   {
+    "label": "La suite",
+    "texte": "La décision doit être officiellement publiée en janvier 2027, date à laquelle Tesla pourra activer la fonctionnalité dans les pays concernés, notamment en France."
+   }
+  ],
+  "retenir": "Le comité technique des véhicules à moteur a validé le système de conduite assistée de Tesla le 15 décembre 2026, en vue d'une publication en janvier 2027.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261215-voitures-autonomes-l-ue-ouvre-la-voie-au-syst%C3%A8me-de-conduite-assist%C3%A9e-de-tesla"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-16T03:52:37+01:00"
+ },
+ {
+  "id": 40,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Politique française",
+  "score": 19,
+  "couverture": {
+   "medias": 5,
+   "articles": 8,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage à Ginette Kolinka : sa famille refuse la présence du RN",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Le RN impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/le-rn-simpose-malgre-tout-a-la-ceremonie-en-lhonneur-de-ginette-kolinka-la-famille-pouvait-decliner-un-hommage-national-20261215_ECRBKIO3SRDNRNW6QLGUQJ225Y",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Le RN s’impose malgré tout à la cérémonie en l’honneur de Ginette Kolinka : «La famille pouvait décliner un hommage national»",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Hommage national à Ginette Kolinka: le RN maintient sa participation malgré l'opposition de la famille",
+    "en_tete": true
+   }
+  ],
+  "titre": "Hommage national à Ginette Kolinka : le RN maintient sa présence",
+  "bref": "Le Rassemblement national (RN) maintient sa participation à l'hommage national rendu à Ginette Kolinka, malgré l'opposition formelle de la famille de la défunte. La cérémonie doit se dérouler le jeudi 17 décembre 2026 aux Invalides à Paris.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Ginette Kolinka, rescapée du camp d'extermination d'Auschwitz-Birkenau et passeuse de mémoire, est décédée à l'âge de 101 ans. Sa famille s'oppose publiquement à la présence de représentants du Rassemblement national à la cérémonie d'hommage national, affirmant que la défunte de son vivant ne voulait pas entendre parler de l'extrême droite, et envisage de ne pas y assister si le parti y participe. En réponse, Marine Le Pen a défendu la présence du RN, estimant qu'un hommage national ne pouvait exclure une partie de la nation, et a suggéré à la famille de refuser l'hommage national si cela les dérangeait. Depuis le sommet du G20 à Miami, le président de la République Emmanuel Macron a appelé le RN mardi 15 décembre 2026 à tirer les conclusions de cette opposition familiale."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'événement intervient après le décès, survenu en décembre 2026, de Ginette Kolinka, l'une des dernières rescapées françaises d'Auschwitz-Birkenau. Ce désaccord marque un précédent où la formation politique passe outre la volonté des proches pour assister à une cérémonie officielle."
+   },
+   {
+    "label": "La suite",
+    "texte": "Une cérémonie d'hommage national doit être présidée par le chef de l'État le jeudi 17 décembre 2026 aux Invalides, à Paris."
+   }
+  ],
+  "retenir": "Un hommage national est organisé le jeudi 17 décembre 2026 aux Invalides pour Ginette Kolinka, décédée à 101 ans.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-16T03:52:37+01:00"
+ },
+ {
+  "id": 41,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Politique française",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Hommage national à Ginette Kolinka : Le RN justifie sa présence et répond à la famille qui ne veut pas le voir",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage national à Ginette Kolinka : \"Sur le plan moral, on est heurté\", par la présence du RN, estime Violette Spillebout",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/idees/article/2026/12/15/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-serait-une-profanation-de-sa-memoire_6821885_3232.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "« La présence du RN à l’hommage à Ginette Kolinka serait une profanation de sa mémoire »",
+    "en_tete": false
+   }
+  ],
+  "titre": "Polémique sur la présence du RN à l'hommage de Ginette Kolinka",
+  "bref": "La décision du parti politique Rassemblement national d'assister à l'hommage national rendu à la survivante d'Auschwitz-Birkenau Ginette Kolinka suscite des critiques de la part de sa famille, de personnalités politiques et de chercheurs. Le Rassemblement national justifie quant à lui sa participation à cet événement.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Marine Le Pen a affirmé que le parti politique Rassemblement national serait présent à l'hommage national rendu à Ginette Kolinka, rescapée du camp d'extermination d'Auschwitz-Birkenau. La famille de la défunte a fait part de son refus d'y voir l'extrême droite. Cette présence a également été qualifiée de \"profanation\" par les chercheurs Tal Bruttmann et Jonas Pardo dans une tribune au journal Le Monde, tandis que la députée Ensemble pour la République Violette Spillebout a estimé qu'elle heurtait le plan moral, face au député Rassemblement national Gaëtan Dussausaye."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ginette Kolinka était une survivante du camp d'extermination d'Auschwitz-Birkenau, figure de la mémoire de la Shoah."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'hommage national de la République à Ginette Kolinka est prévu le jeudi 17 décembre 2026."
+   }
+  ],
+  "retenir": "L'hommage national à Ginette Kolinka est prévu le 17 décembre 2026 dans un contexte de polémique sur la participation du Rassemblement national.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/idees/article/2026/12/15/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-serait-une-profanation-de-sa-memoire_6821885_3232.html"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Politique française",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/video/2026/12/15/presidentielle-2027-notre-analyse-du-premier-meeting-de-campagne-de-david-lisnard_6821842_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "VIDEO Présidentielle 2027 : notre analyse du premier meeting de campagne de David Lisnard",
+    "en_tete": false
+   }
+  ],
+  "titre": "David Lisnard se met en réserve de l'AMF pour la campagne",
+  "bref": "David Lisnard, candidat à l'élection présidentielle de 2027 et dirigeant politique, s'est mis en retrait de l'Association des maires de France le 15 décembre 2026. Cette décision intervient alors qu'il a tenu son premier meeting de campagne le 13 décembre 2026 à Lyon devant 15 000 personnes sous étiquette Nouvelle Énergie.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le bureau de l'Association des maires de France a entériné le 15 décembre 2026 la mise en réserve de David Lisnard. Ses opposants réclamaient cette mise en retrait pendant la campagne électorale pour l'élection présidentielle de 2027 afin d'éviter tout mélange des genres. Par ailleurs, il avait réuni 15 000 personnes à Lyon le 13 décembre 2026 lors de son premier meeting de campagne pour son mouvement Nouvelle Énergie."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'élection présidentielle française est fixée à l'année 2027. L'Association des maires de France est une organisation regroupant les édiles du pays, et David Lisnard y occupait des fonctions dirigeantes tout en préparant sa candidature."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 15 décembre 2026, David Lisnard s'est mis en réserve de l'Association des maires de France en vue de l'élection présidentielle de 2027.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html"
+   },
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine « veut conclure un accord » mais pas Volodymyr Zelensky, selon Donald Trump",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "EN DIRECT: Trump estime que Poutine «veut un accord» pour mettre fin à la guerre en Ukraine, contrairement à Zelensky",
+    "en_tete": true
+   }
+  ],
+  "titre": "Déclarations de Donald Trump sur l'Ukraine et fin du sommet du G20",
+  "bref": "Le président américain Donald Trump a affirmé le 15 décembre 2026 que son homologue russe Vladimir Poutine voulait conclure un accord pour la guerre en Ukraine, contrairement au président ukrainien Volodymyr Zelensky. Par ailleurs, sept personnes ont péri dans une attaque de missiles balistiques à Kiev.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Lors d'une conférence de presse de clôture du sommet du G20 à Doral en Floride le 15 décembre 2026, Donald Trump a déclaré que Vladimir Poutine souhaitait un accord pour mettre fin au conflit, rejetant la responsabilité de l'absence de compromis sur Volodymyr Zelensky. Il a également estimé que le président ukrainien, dont le mandat a expiré en 2024, devait organiser sans délai une élection présidentielle. En parallèle, une attaque de missiles balistiques sur la capitale ukrainienne Kiev a causé la mort de sept personnes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces propos interviennent lors du sommet du G20 organisé par Donald Trump à Doral, près de Miami, en Floride, qui s'est achevé le mardi 15 décembre 2026. La déclaration finale de ce sommet ne mentionne pas la guerre en Ukraine. Le Brésil a été le seul pays à refuser de signer le document, en raison de l'absence des questions climatiques, tandis que le président américain a revendiqué 625 milliards de dollars d'investissements à l'issue de l'événement."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le sommet du G20 s'est achevé le 15 décembre 2026 sur une déclaration finale ne mentionnant pas la guerre en Ukraine.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-r%C3%A9ussit-son-retour-sur-les-rings-deux-ans-apr%C3%A8s-la-pol%C3%A9mique",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Boxe : Imane Khelif réussit son retour sur les rings deux ans après la polémique",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
+    "en_tete": true
+   }
+  ],
+  "titre": "Imane Khelif réussit ses débuts professionnels en battant Elsa Hemat",
+  "bref": "La boxeuse algérienne Imane Khelif a remporté son premier combat professionnel face à la Française Elsa Hemat le 15 décembre 2026 à Paris. Elle s'est imposée par arrêt de l'arbitre lors de la sixième et dernière reprise devant un millier de spectateurs.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 15 décembre 2026, lors de la soirée intitulée « She's Back » organisée à la Maison de la Mutualité à Paris, la championne olympique algérienne des moins de 66 kilogrammes Imane Khelif a affronté la Française Elsa Hemat pour ses débuts dans la boxe professionnelle. Imane Khelif a remporté le combat par arrêt de l'arbitre à la sixième reprise, à moins d'une minute de la fin, une décision contestée par son adversaire."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce combat constitue le retour à la compétition d'Imane Khelif plus de deux ans après son sacre aux Jeux olympiques de Paris en 2024. Son parcours olympique avait alors été marqué par une longue période loin des rings et par une campagne de désinformation concernant son genre."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de sa carrière professionnelle."
+   }
+  ],
+  "retenir": "Le 15 décembre 2026, Imane Khelif a remporté ses débuts professionnels par arrêt de l'arbitre à la sixième reprise face à Elsa Hemat à Paris.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-r%C3%A9ussit-son-retour-sur-les-rings-deux-ans-apr%C3%A8s-la-pol%C3%A9mique"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
+    "en_tete": true
+   }
+  ],
+  "titre": "Sommet du G20 en Floride : la déclaration finale omet l'Ukraine",
+  "bref": "Le sommet du G20 organisé sous l'égide des États-Unis près de Miami s'est achevé le 15 décembre 2026 par l'adoption de la Déclaration de Doral. Le texte final ne contient aucune mention de la guerre en Ukraine, malgré les discussions sur le sujet.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le sommet du G20 s'est terminé sans un mot sur l'Ukraine dans sa déclaration finale, signée par la quasi-totalité des pays membres. La Russie a salué le refus des États-Unis face aux tentatives européennes d'inclure des passages politisés ou axés sur l'Ukraine dans le document."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le sommet du G20 était organisé par Donald Trump près de Miami, aux États-Unis, et a abouti à la publication de la Déclaration de Doral."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "La Déclaration de Doral, adoptée le 15 décembre 2026 lors du G20 près de Miami, ne mentionne pas la guerre en Ukraine.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Tech",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/15/publicite-en-ligne-meta-sanctionne-en-france-a-hauteur-de-275-millions-d-euros_6821824_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Publicité en ligne : Meta sanctionné en France à hauteur de 275 millions d’euros",
+    "en_tete": false
+   },
+   {
+    "url": "https://next.ink/brief-article/publicite-meta-ecope-dune-amende-de-275-millions-deuros-pour-pratiques-abusives",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Publicité : Meta écope d’une amende de 275 millions d’euros pour pratiques abusives",
+    "en_tete": false
+   },
+   {
+    "url": "https://zdnet.fr/actualites/meta-275-millions-deuros-damende-pour-avoir-tenu-un-concurrent-a-lecart-510232.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "Publicité en ligne : Meta écope de 275 millions d'euros d'amende en France",
+    "en_tete": true
+   }
+  ],
+  "titre": "Meta condamné à 275 millions d'euros par l'Autorité de la concurr",
+  "bref": "L'Autorité de la concurrence française a prononcé une amende de 275 millions d'euros à l'encontre de Meta pour pratiques abusives et abus de position dominante sur le marché de la publicité en ligne. La sanction a été annoncée le 15 décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'Autorité française de la concurrence reproche au groupe Meta d'avoir imposé des conditions d'accès inéquitables à ses partenariats de vérification publicitaire. Meta est également jugé coupable d'avoir refusé de manière discriminatoire d'intégrer la société française Adloox à ces services."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette sanction financière est prise dans le cadre de la procédure au fond ouverte par l'institution en 2022 concernant la place laissée aux vérificateurs publicitaires tiers sur le marché de la publicité en ligne."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'Autorité de la concurrence doit publier prochainement le texte intégral de sa décision. Les articles ne précisent pas d'autres suites."
+   }
+  ],
+  "retenir": "Meta écope d'une amende de 275 millions d'euros prononcée le 15 décembre 2026 par l'Autorité de la concurrence.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/publicite-meta-ecope-dune-amende-de-275-millions-deuros-pour-pratiques-abusives/"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/15/publicite-en-ligne-meta-sanctionne-en-france-a-hauteur-de-275-millions-d-euros_6821824_4408996.html"
+   },
+   {
+    "nom": "ZDNet",
+    "url": "https://www.zdnet.fr/actualites/meta-275-millions-deuros-damende-pour-avoir-tenu-un-concurrent-a-lecart-510232.htm#xtor=RSS-1"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ [MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement",
+    "en_tete": true
+   },
+   {
+    "url": "https://zdnet.fr/actualites/fumee-blanche-au-parlement-le-projet-de-loi-resilience-enfin-vote-510228.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "Fumée blanche au Parlement : le projet de loi Résilience enfin voté !",
+    "en_tete": true
+   }
+  ],
+  "titre": "Adoption définitive du projet de loi Résilience et cybersécurité",
+  "bref": "Le Parlement français a définitivement adopté le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité. Ce vote fait suite à l'approbation du texte par le Sénat le 15 décembre 2026, après un passage par l'Assemblée nationale.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le projet de loi « Résilience des infrastructures critiques et renforcement de la cybersécurité » a achevé son parcours parlementaire le 15 décembre 2026. Le Sénat a voté ce jour-là la version du texte issue de la commission mixte paritaire, suivant l'Assemblée nationale qui avait donné son feu vert la veille."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce texte législatif s'inscrit dans le cadre de la mise en œuvre des directives européennes en matière de cybersécurité, notamment la directive NIS2 (Network and Information Security 2), visant à élever le niveau de sécurité des réseaux et des systèmes d'information au sein de l'Union européenne."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas les prochaines échéances de promulgation ou d'application du texte."
+   }
+  ],
+  "retenir": "Le projet de loi Résilience et cybersécurité a été définitivement adopté par le Parlement le 15 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/"
+   },
+   {
+    "nom": "ZDNet",
+    "url": "https://www.zdnet.fr/actualites/fumee-blanche-au-parlement-le-projet-de-loi-resilience-enfin-vote-510228.htm#xtor=RSS-1"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "date": "2026-12-16",
+  "edition": "matin",
+  "publie_le": "2026-12-16T03:52:37+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/survoltes/3365741_apres-la-microlino-voici-la-microverdi-un-micro-suv-electrique-transformiste-accessible-des-14-ans-a-moins-de-15-000-e",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Après la Microlino, voici la Microverdi : un micro-SUV électrique transformiste, accessible dès 14 ans à moins de 15 000 €",
+    "en_tete": false
+   },
+   {
+    "url": "https://numerama.com/vroom/2402411-le-constructeur-de-la-microlino-sattaque-au-micro-suv-electrique-voici-son-nouveau-modele.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Le constructeur de la Microlino s’attaque au micro-SUV électrique : voici son nouveau modèle",
+    "en_tete": true
+   }
+  ],
+  "titre": "Microverdi : le constructeur suisse dévoile un micro-SUV",
+  "bref": "La société suisse Micro a présenté le 15 décembre 2026 son nouveau modèle électrique, la Microverdi, présentée comme un micro-SUV transformiste. Ce véhicule s'adresse notamment à un public jeune en étant accessible dès 14 ans à un prix inférieur à 15 000 euros.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le constructeur suisse Micro, connu pour sa micro-citadine rétro nommée Microlino, a officialisé le 15 décembre 2026 un nouveau véhicule électrique baptisé Microverdi. Ce modèle adopte un format de quadricycle qualifié de micro-SUV, doté d'une carrosserie modulable conçue pour offrir davantage de polyvalence que la précédente Microlino. Le véhicule est annoncé à un tarif de moins de 15 000 euros et accessible dès l'âge de 14 ans."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'entreprise Micro élargit sa gamme de véhicules électriques avec ce deuxième modèle après le succès de la Microlino, en investissant le marché des quadricycles modulables et accessibles sans permis classique complet."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la date exacte de commercialisation ni le calendrier de livraison, indiquant simplement qu'il faudra être patient."
+   }
+  ],
+  "retenir": "La Microverdi est un micro-SUV électrique modulable présenté en décembre 2026 par l'entreprise suisse Micro, vendu à moins de 15 000 € et accessible dès 14 ans.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/vroom/2402411-le-constructeur-de-la-microlino-sattaque-au-micro-suv-electrique-voici-son-nouveau-modele.html"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/survoltes/3365741_apres-la-microlino-voici-la-microverdi-un-micro-suv-electrique-transformiste-accessible-des-14-ans-a-moins-de-15-000-e"
+   }
+  ]
  }
 ]
