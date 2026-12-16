@@ -2624,7 +2624,7 @@
   "score": 12,
   "couverture": {
    "medias": 4,
-   "articles": 4,
+   "articles": 5,
    "premieres_positions": 0
   },
   "reprises": [
@@ -2647,6 +2647,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "L’AfD annonce la création d’un service chargé de la « remigration » dans le Land de Saxe-Anhalt, une semaine après son arrivée au pouvoir",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/16/la-region-centre-val-de-loire-suspend-ses-relations-avec-la-saxe-anhalt-apres-l-arrivee-au-pouvoir-de-l-extreme-droite_6822162_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "La Région Centre-Val de Loire suspend ses relations avec la Saxe-Anhalt après l’arrivée au pouvoir de l’extrême droite",
     "en_tete": false
    },
    {
@@ -2688,7 +2695,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/15/en-saxe-anhalt-l-extreme-droite-annonce-la-creation-d-un-service-de-la-remigration_6821827_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-16T03:52:37+01:00"
+  "couverture_actualisee_le": "2026-12-16T18:51:54+01:00"
  },
  {
   "id": 38,
@@ -2816,18 +2823,32 @@
   "edition": "matin",
   "publie_le": "2026-12-16T03:52:37+01:00",
   "rubrique": "Politique française",
-  "score": 19,
+  "score": 26,
   "couverture": {
-   "medias": 5,
-   "articles": 8,
-   "premieres_positions": 4
+   "medias": 7,
+   "articles": 13,
+   "premieres_positions": 5
   },
   "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4270359-20261216-hommage-ginette-kolinka-macron-appelle-rn-decence?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Hommage à Ginette Kolinka : Macron appelle le RN à la « décence »",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
     "media": "france24",
     "nom": "France 24",
     "titre": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage à Ginette Kolinka : le RN qui clame son droit d'être représenté, est mis sous pression",
     "en_tete": true
    },
    {
@@ -2838,11 +2859,25 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage national à Ginette Kolinka : Emmanuel Macron appelle le RN à \"l'esprit de décence\"",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-l-appel-d-emmanuel-macron-au-rassemblement-national_8331567.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage national à Ginette Kolinka : l'appel d'Emmanuel Macron au Rassemblement national",
+    "en_tete": false
    },
    {
     "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html",
@@ -2857,6 +2892,13 @@
     "nom": "Le Figaro",
     "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
     "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/16/hommage-national-a-ginette-kolinka-le-grand-rabbin-de-france-appelle-le-rn-qui-maintient-sa-presence-a-faire-un-pas-de-retrait_6822170_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Hommage national à Ginette Kolinka : le grand rabbin de France appelle le RN, qui maintient sa présence, à faire « un pas de retrait »",
+    "en_tete": false
    },
    {
     "url": "https://liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI",
@@ -2911,7 +2953,7 @@
     "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/"
    }
   ],
-  "couverture_actualisee_le": "2026-12-16T03:52:37+01:00"
+  "couverture_actualisee_le": "2026-12-16T18:51:54+01:00"
  },
  {
   "id": 41,
@@ -2919,11 +2961,11 @@
   "edition": "matin",
   "publie_le": "2026-12-16T03:52:37+01:00",
   "rubrique": "Politique française",
-  "score": 10,
+  "score": 26,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 1
+   "medias": 7,
+   "articles": 16,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -2934,6 +2976,48 @@
     "en_tete": true
    },
    {
+    "url": "https://courrierinternational.com/article/vu-de-l-etranger-hommage-national-a-ginette-kolinka-le-rn-s-obstine-et-cela-tourne-a-l-indignite_295947",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Hommage national à Ginette Kolinka : le RN s’obstine, et “cela tourne à l’indignité”",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Présence du RN à l'hommage national à Ginette Kolinka : \"Indécence\"",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-le-rn-pr%C3%A9sent-malgr%C3%A9-l-opposition-de-sa-famille",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage à Ginette Kolinka : le RN présent malgré l'opposition de sa famille",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-radio/l-edito-politique/edito-l-instrumentalisation-jugee-indecente-de-l-hommage-national-a-ginette-kolinka-par-marine-le-pen_8310312.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "EDITO. L'instrumentalisation jugée \"indécente\" de l'hommage national à Ginette Kolinka par Marine Le Pen",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -2941,11 +3025,60 @@
     "en_tete": false
    },
    {
+    "url": "https://lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/idees/article/2026/12/15/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-serait-une-profanation-de-sa-memoire_6821885_3232.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "« La présence du RN à l’hommage à Ginette Kolinka serait une profanation de sa mémoire »",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/idees/article/2026/12/16/hommage-national-a-ginette-kolinka-le-rn-parti-de-la-memoire-outragee_6822175_3232.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Hommage national à Ginette Kolinka : le RN, parti de l’outrage à la mémoire",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Hommage à Ginette Kolinka : l’insistance du RN provoque l’indignation et le malaise",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Le RN impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/obseques-de-ginette-kolinka-le-rn-sinvite-aux-invalides-contre-la-volonte-de-la-famille-20261215_F2ILYT7K5ZAXXDXQNVXLEMBDTU",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Obsèques de Ginette Kolinka : le RN s’invite aux Invalides contre la volonté de la famille",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "EN DIRECT – Hommage à Ginette Kolinka : la famille maintient sa présence, malgré la venue du RN",
+    "en_tete": true
    }
   ],
   "titre": "Polémique sur la présence du RN à l'hommage de Ginette Kolinka",
@@ -2978,7 +3111,8 @@
     "nom": "20 Minutes",
     "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir?at_medium=display&at_campaign=149"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-16T18:51:54+01:00"
  },
  {
   "id": 42,
@@ -3049,13 +3183,27 @@
   "edition": "matin",
   "publie_le": "2026-12-16T03:52:37+01:00",
   "rubrique": "Géopolitique",
-  "score": 8,
+  "score": 15,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 3
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-sommet-du-g20-poutine-souhaite-un-accord-zelensky-je-ne-pense-pas-d%C3%A9clare-trump",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Sommet du G20 : \"Poutine souhaite un accord, Zelensky je ne pense pas\" déclare Trump",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/g20/au-g20-donald-trump-estime-que-vladimir-poutine-veut-un-accord-mais-doute-de-volodymyr-zelensky_8331474.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au G20, Donald Trump estime que Vladimir Poutine \"veut un accord\", mais doute de Volodymyr Zelensky",
+    "en_tete": false
+   },
    {
     "url": "https://lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html",
     "media": "lemonde",
@@ -3097,7 +3245,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-16T18:51:54+01:00"
  },
  {
   "id": 44,
@@ -3394,6 +3543,684 @@
    {
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/survoltes/3365741_apres-la-microlino-voici-la-microverdi-un-micro-suv-electrique-transformiste-accessible-des-14-ans-a-moins-de-15-000-e"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "« Une procédure bâillon » : Valérie Murat condamnée en appel à une amende de 125 000 euros pour avoir alerté sur les pesticides dans les vins de Bordeaux",
+    "en_tete": true
+   },
+   {
+    "url": "https://reporterre.net/Un-acharnement-incroyable-Valerie-Murat-condamnee-en-appel-pour-avoir-alerte-sur-les",
+    "media": "reporterre",
+    "nom": "Reporterre",
+    "titre": "« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le vin",
+    "en_tete": false
+   }
+  ],
+  "titre": "Valérie Murat condamnée en appel à 125 000 euros d'amende",
+  "bref": "Valérie Murat, porte-parole de l'association Alerte aux toxiques, a été condamnée en appel à une amende de 125 000 euros par la cour d'appel de Bordeaux le 15 décembre 2026 pour « dénigrement » de la filière viticole. Cette décision fait suite à ses alertes concernant la présence de pesticides dans des vins labellisés de Bordeaux.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 15 décembre 2026, la cour d'appel de Bordeaux a jugé que Valérie Murat, porte-parole de l'association Alerte aux toxiques, avait « dénigré » la filière viticole bordelaise. Elle a été condamnée à une amende de 125 000 euros, confirmant ainsi sa condamnation précédente."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Valérie Murat et son association Alerte aux toxiques avaient publiquement alerté sur la présence de résidus de pesticides dans des vins labellisés produits dans la région de Bordeaux, en Gironde."
+   },
+   {
+    "label": "La suite",
+    "texte": "Valérie Murat envisage de se pourvoir en cassation contre cette décision de la cour d'appel de Bordeaux."
+   }
+  ],
+  "retenir": "Valérie Murat a été condamnée le 15 décembre 2026 à une amende de 125 000 euros par la cour d'appel de Bordeaux pour avoir dénigré la filière viticole.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html"
+   },
+   {
+    "nom": "Reporterre",
+    "url": "https://reporterre.net/Un-acharnement-incroyable-Valerie-Murat-condamnee-en-appel-pour-avoir-alerte-sur-les"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Politique européenne",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/16/le-militant-dextreme-droite-tommy-robinson-condamne-a-une-peine-de-prison-avec-sursis",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Le militant d'extrême droite Tommy Robinson condamné à une peine de prison avec sursis",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261216-royaume-uni-la-figure-de-l-extr%C3%AAme-droite-britannique-tommy-robinson-condamn%C3%A9e-%C3%A0-un-an-de-prison-avec-sursis",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Royaume-Uni: la figure de l’extrême droite britannique Tommy Robinson condamnée à un an de prison avec sursis",
+    "en_tete": true
+   }
+  ],
+  "titre": "Tommy Robinson condamné à un an de sursis pour harcèlement",
+  "bref": "Le militant d'extrême droite britannique Tommy Robinson a été condamné le 16 décembre 2026 à Londres à un an de prison avec sursis. Il a été reconnu coupable du harcèlement de deux journalistes qu'il avait menacés sur les réseaux sociaux.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Stephen Yaxley-Lennon, connu sous le pseudonyme de Tommy Robinson, a reconnu avoir engagé des détectives privés pour retrouver les adresses personnelles de deux journalistes du journal Daily Mail, avant de les menacer sur les réseaux sociaux. Le tribunal de Londres a prononcé à son encontre une peine d'un an de prison avec sursis le 16 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Tommy Robinson est présenté comme l'un des militants d'extrême droite et anti-immigration les plus influents en Europe. Il avait notamment été identifié comme l'une des sources des émeutes islamophobes qui avaient secoué le Royaume-Uni en août 2024."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des procédures judiciaires."
+   }
+  ],
+  "retenir": "Tommy Robinson a été condamné le 16 décembre 2026 à un an de prison avec sursis pour le harcèlement de deux journalistes.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261216-royaume-uni-la-figure-de-l-extr%C3%AAme-droite-britannique-tommy-robinson-condamn%C3%A9e-%C3%A0-un-an-de-prison-avec-sursis"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/16/le-militant-dextreme-droite-tommy-robinson-condamne-a-une-peine-de-prison-avec-sursis"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Politique européenne",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://rapporteur.com/fr/news/modi-a-bruxelles-le-prix-dun-accord-commercial-ue-inde",
+    "media": "euractiv.fr",
+    "nom": "Rapporteur FR",
+    "titre": "Modi à Bruxelles : Le prix d’un accord commercial UE-Inde",
+    "en_tete": false
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/16/modi-a-bruxelles-pour-signer-un-accord-de-libre-echange-ue-inde-juge-gagnant-gagnant",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Modi à Bruxelles pour signer un accord de libre-échange UE-Inde",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261216-le-premier-ministre-indien-narendra-modi-se-rend-%C3%A0-bruxelles-pour-signer-l-accord-de-libre-%C3%A9change-inde-ue",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Le Premier ministre indien Narendra Modi se rend à Bruxelles pour signer l'accord de libre-échange Inde-UE",
+    "en_tete": false
+   }
+  ],
+  "titre": "Signature de l'accord de libre-échange entre l'Inde et l'UE",
+  "bref": "Le Premier ministre indien Narendra Modi se rend à Bruxelles le 16 décembre 2026 pour signer l'accord de libre-échange avec l'Union européenne. Ce traité commercial est présenté par l'Union européenne comme le plus important accord jamais conclu.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Premier ministre indien Narendra Modi entame le 16 décembre 2026 une visite officielle de deux jours à Bruxelles pour signer un accord de libre-échange avec l'Union européenne. L'Union européenne présente ce texte comme le plus important accord commercial de son histoire, tandis que le député Harsh Vardhan Shringla qualifie l'événement de situation gagnant-gagnant pour les deux parties."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cet accord de libre-échange a été arrêté en janvier 2026 après vingt années de négociations. L'Union européenne a consenti à d'importantes concessions pour parvenir à sa conclusion."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le traité prévoit la suppression ou la réduction progressive de droits de douane. Les articles ne précisent pas les échéances exactes de cette mise en œuvre."
+   }
+  ],
+  "retenir": "L'accord de libre-échange entre l'Inde et l'Union européenne a été signé à Bruxelles le 16 décembre 2026 après vingt ans de négociations.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261216-le-premier-ministre-indien-narendra-modi-se-rend-%C3%A0-bruxelles-pour-signer-l-accord-de-libre-%C3%A9change-inde-ue"
+   },
+   {
+    "nom": "Rapporteur FR",
+    "url": "https://www.rapporteur.com/fr/news/modi-a-bruxelles-le-prix-dun-accord-commercial-ue-inde/"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/16/modi-a-bruxelles-pour-signer-un-accord-de-libre-echange-ue-inde-juge-gagnant-gagnant"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261216-l-ue-trouve-un-accord-sur-les-quotas-de-p%C3%AAche-pour-2027-avec-une-diminution-de-la-sole",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "L'UE trouve un accord sur les quotas de pêche pour 2027, avec une diminution de la sole",
+    "en_tete": true
+   }
+  ],
+  "titre": "Quotas de pêche 2027 dans l'UE : accord avec une baisse de la sole",
+  "bref": "Les pays de l'Union européenne ont conclu un accord sur les quotas de pêche pour l'année 2027, prévoyant une diminution des captures de soles dans le golfe de Gascogne. Cet accord fait suite à des négociations âpres menées entre les États membres.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans la nuit du mardi 15 au mercredi 16 décembre 2026, les pays de l'Union européenne (les Vingt-Sept) ont trouvé un accord sur les quotas de pêche pour 2027. Le compromis valide une baisse du taux de capture des soles dans le golfe de Gascogne, fixée à un niveau inférieur à la proposition initiale de Bruxelles. Par ailleurs, la question des quotas pour les sardines reste en suspens selon Le Monde."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'Union européenne fixe chaque année des quotas de pêche et des taux de capture pour ses États membres, négociés entre les gouvernements nationaux et la Commission européenne (souvent désignée par Bruxelles) afin de réguler l'exploitation des stocks halieutiques."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les autres échéances ou les détails complets de la mise en œuvre de ces quotas pour l'année 2027."
+   }
+  ],
+  "retenir": "Les pays de l'Union européenne ont trouvé un accord dans la nuit du 15 au 16 décembre 2026 concernant les quotas de pêche pour 2027.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261216-l-ue-trouve-un-accord-sur-les-quotas-de-p%C3%AAche-pour-2027-avec-une-diminution-de-la-sole"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/podcasts/en-campagne-avec/20261216-%C3%A9pisode-5-david-lisnard",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Épisode 5: David Lisnard",
+    "en_tete": true
+   }
+  ],
+  "titre": "David Lisnard officialise sa mise en réserve de l'AMF",
+  "bref": "Le maire de Cannes David Lisnard a officialisé sa mise en réserve de la présidence de l'Association des maires de France à compter du 15 janvier 2027. Cette décision vise à lui permettre de se consacrer pleinement à sa campagne pour l'élection présidentielle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 15 décembre 2026, David Lisnard a officialisé sa mise en réserve de l'Association des maires de France (AMF) à compter du 15 janvier 2027. Une collégialité paritaire de quatre élus a été désignée pour assurer l'intérim lors d'une réunion du bureau politique."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "David Lisnard exerce les fonctions de maire de Cannes et s'est hissé parmi les favoris de l'élection présidentielle aux côtés de Marine Le Pen et de Jean-Luc Mélenchon."
+   },
+   {
+    "label": "La suite",
+    "texte": "La mise en réserve de David Lisnard à l'Association des maires de France prendra effet le 15 janvier 2027, avec une collégialité paritaire de quatre élus pour assurer l'intérim."
+   }
+  ],
+  "retenir": "David Lisnard se met en réserve de l'AMF le 15 janvier 2027 pour mener sa campagne présidentielle.",
+  "sources": [
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261216-%C3%A9pisode-5-david-lisnard"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Deux casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Syrie: deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+    "en_tete": true
+   }
+  ],
+  "titre": "Deux casques bleus tués en Syrie par une frappe israélienne",
+  "bref": "Deux casques bleus de l'Organisation des Nations unies ont péri le 16 décembre 2026 dans le sud de la Syrie, touchés par un tir accidentel de l'armée israélienne. Douze autres membres du personnel ont également été blessés lors de cet événement.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 16 décembre 2026, un tir accidentel des forces armées israéliennes a atteint une installation de l'Organisation des Nations unies située dans le sud de la Syrie. L'attaque a causé la mort de deux casques bleus originaires du Népal et a blessé douze autres personnes, selon un bilan confirmé par le chef des Nations unies. Le premier ministre israélien, Gadi Eisenkot, a exprimé ses profonds regrets à la suite de l'incident."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le gouvernement syrien a condamné ce tir d'obus avec la plus grande fermeté, le qualifiant de violation flagrante du droit international. De son côté, le dirigeant israélien a réaffirmé l'engagement d'Israël à garantir la sûreté et la sécurité du personnel de l'Organisation des Nations unies."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cet événement."
+   }
+  ],
+  "retenir": "Deux casques bleus népalais ont été tués le 16 décembre 2026 dans le sud de la Syrie par un tir accidentel de l'armée israélienne.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
+    "en_tete": false
+   },
+   {
+    "url": "https://aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+    "en_tete": true
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/c6j9mkke711no?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+    "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+    "en_tete": false
+   }
+  ],
+  "titre": "Deux Casques bleus tués en Syrie par des tirs israéliens",
+  "bref": "Deux Casques bleus népalais ont été tués et dix autres employés de l'Organisation des Nations unies blessés par un tir d'artillerie israélien dans le sud de la Syrie. L'armée israélienne a qualifié cette frappe d'involontaire, intervenue lors d'opérations militaires dans cette zone occupée.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un obus d'artillerie a frappé un poste des Nations unies dans le sud de la Syrie, tuant deux Casques bleus de nationalité népalaise et blessant dix autres membres du personnel onusien. L'Organisation des Nations unies a confirmé ces décès et blessures, tandis que le gouvernement syrien a condamné une agression flagrante contre ce site."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les faits se sont déroulés le 16 décembre 2026 lors d'opérations militaires menées par l'armée israélienne dans le sud de la Syrie, un territoire occupé par Israël. Le secrétaire général des Nations unies, António Guterres, a réagi à cet événement, et le Premier ministre israélien a ordonné l'ouverture d'une enquête."
+   },
+   {
+    "label": "La suite",
+    "texte": "Une enquête a été ordonnée par le Premier ministre israélien pour faire la lumière sur les circonstances de ce tir. L'Organisation des Nations unies mène également ses propres investigations."
+   }
+  ],
+  "retenir": "Deux Casques bleus ont été tués le 16 décembre 2026 par un tir d'artillerie israélien qualifié d'involontaire sur un site onusien dans le sud de la Syrie.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre en Ukraine : Emmanuel Macron répond à Donald Trump",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "« S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump",
+    "en_tete": false
+   }
+  ],
+  "titre": "Emmanuel Macron défend l'Ukraine face à Donald Trump",
+  "bref": "Le président français Emmanuel Macron a affirmé le 16 décembre 2026 que l'Ukraine voulait la paix. Cette déclaration répond aux critiques du président américain Donald Trump formulées lors du G20.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 16 décembre 2026, lors d'une conférence de presse conjointe à Paris avec le président ukrainien Volodymyr Zelensky, le président français Emmanuel Macron a déclaré : « S’il y a un pays qui veut la paix, c’est l’Ukraine ». Cette intervention répondait aux propos de Donald Trump, lequel avait affirmé la veille que Vladimir Poutine souhaitait conclure un accord mais que Volodymyr Zelensky ne le voulait pas."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les déclarations de Donald Trump ont été tenues lors du sommet du G20, auquel Volodymyr Zelensky n'était pas associé. Le président ukrainien s'est ensuite rendu à Paris le 16 décembre 2026 pour s'entretenir avec Emmanuel Macron et faire le point sur un projet ukraino-européen visant à développer un intercepteur de missiles balistiques et de drones russes."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 16 décembre 2026, Emmanuel Macron a affirmé depuis Paris que l'Ukraine souhaitait la paix, en réponse aux accusations du président américain Donald Trump.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+    "media": "arstechnica",
+    "nom": "Ars Technica",
+    "titre": "Google will pay $1B FTC settlement, let kids opt out of AI in schools",
+    "en_tete": true
+   },
+   {
+    "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+    "media": "reuters.com",
+    "nom": "www.reuters.com",
+    "titre": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "en_tete": true
+   }
+  ],
+  "titre": "Google paie 1 milliard de dollars pour régler un litige avec la FTC",
+  "bref": "L'entreprise technologique Google a conclu un accord amiable avec la Federal Trade Commission, l'agence américaine de protection des consommateurs. Cet accord prévoit le versement d'une somme d'un milliard de dollars et permet aux écoles ainsi qu'aux enfants de refuser le mode d'intelligence artificielle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Google a accepté de verser un milliard de dollars dans le cadre d'un règlement avec la Federal Trade Commission (FTC). L'accord permet également aux écoles et aux enfants de refuser le mode d'intelligence artificielle dans le cadre scolaire, répondant ainsi aux demandes des parents concernant la recherche par intelligence artificielle dans les établissements d'enseignement."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Federal Trade Commission est l'agence indépendante du gouvernement américain chargée de l'application du droit de la concurrence et de la protection des consommateurs. Les articles ne précisent pas d'autre contexte historique ou réglementaire détaillé concernant cette affaire."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements, les échéances ou les modalités d'application de cet accord."
+   }
+  ],
+  "retenir": "Google verse un milliard de dollars à la suite d'un accord avec la FTC permettant aux écoles de refuser l'intelligence artificielle.",
+  "sources": [
+   {
+    "nom": "www.reuters.com",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+   },
+   {
+    "nom": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/marques/apple/3367701_micron-accusait-apple-de-faire-grimper-les-prix-il-lui-vend-85-milliards-de-memoire-en-2028",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Micron accusait Apple de faire grimper les prix, il lui vend 8,5 milliards de mémoire en 2028",
+    "en_tete": false
+   },
+   {
+    "url": "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Apple s’offre pour 8,5 milliards de dollars de mémoire « made in USA »",
+    "en_tete": true
+   }
+  ],
+  "titre": "Apple s'associe à Micron pour 8,5 milliards de dollars",
+  "bref": "L'entreprise américaine Apple a conclu un accord d'environ 8,5 milliards de dollars avec le fabricant de semi-conducteurs Micron pour s'approvisionner en mémoire informatique produite aux États-Unis. Cette mémoire est destinée à équiper les modems 5G conçus par la marque.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'accord porte sur l'achat de mémoire LPDDR5X destinée aux modems 5G de la marque Apple. Cette production constituera la première fabrication de ce type de mémoire aux États-Unis."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette entente intervient alors que les constructeurs font face à une crise de la mémoire et que d'autres acteurs du secteur, comme Samsung, développent leurs capacités de production de semi-conducteurs au Texas."
+   },
+   {
+    "label": "La suite",
+    "texte": "La production de cette mémoire débutera en 2028 dans l'État de Virginie."
+   }
+  ],
+  "retenir": "Apple s'engage à acheter pour 8,5 milliards de dollars de mémoire produite aux États-Unis par Micron à partir de 2028.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa/"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/marques/apple/3367701_micron-accusait-apple-de-faire-grimper-les-prix-il-lui-vend-85-milliards-de-memoire-en-2028"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "date": "2026-12-16",
+  "edition": "soir",
+  "publie_le": "2026-12-16T18:51:54+01:00",
+  "rubrique": "Tech",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Frustré, un chercheur publie les détails d’une faille iOS qu’Apple n’a pas corrigée",
+    "en_tete": false
+   },
+   {
+    "url": "https://numerama.com/cyberguerre/2402861-excede-par-le-silence-dapple-un-chercheur-lache-hotd0g-dans-la-nature-une-faille-dios-que-personne-na-encore-corrigee.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Excédé par le silence d’Apple, un chercheur lâche « hotd0g » dans la nature, une faille d’iOS que personne n’a encore corrigée",
+    "en_tete": false
+   }
+  ],
+  "titre": "Publication publique d'une faille de sécurité d'iOS par un chercheur",
+  "bref": "Un chercheur en sécurité a publié en ligne le code d'exploitation d'une faille non corrigée affectant le système d'exploitation mobile iOS d'Apple. Cette divulgation intervient après plusieurs mois d'attente suite au signalement de la vulnérabilité, en raison de l'absence de réaction de l'entreprise.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 11 décembre 2026, un chercheur en sécurité connu sous le pseudonyme lostfnm et identifié comme Simon a rendu public les détails et le code d'exploitation d'une faille d'iOS, baptisée « hotd0g ». Cette vulnérabilité permettrait à une application piégée de lire et de modifier les fichiers des autres applications installées sur un téléphone mobile."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le chercheur a agi par frustration face au silence et à la lenteur d'Apple, entreprise technologique américaine qui conçoit le système d'exploitation mobile iOS, qu'il critique également pour son programme de récompenses de bugs et son manque d'informations après les signalements."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements concernant un éventuel correctif de la part d'Apple."
+   }
+  ],
+  "retenir": "Le chercheur lostfnm a publié le 11 décembre 2026 les détails de la faille iOS baptisée « hotd0g » après des mois de silence d'Apple.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/cyberguerre/2402861-excede-par-le-silence-dapple-un-chercheur-lache-hotd0g-dans-la-nature-une-faille-dios-que-personne-na-encore-corrigee.html"
+   },
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/"
    }
   ]
  }
