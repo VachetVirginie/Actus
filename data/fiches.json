@@ -2961,11 +2961,11 @@
   "edition": "matin",
   "publie_le": "2026-12-16T03:52:37+01:00",
   "rubrique": "Politique française",
-  "score": 26,
+  "score": 32,
   "couverture": {
-   "medias": 7,
-   "articles": 16,
-   "premieres_positions": 5
+   "medias": 8,
+   "articles": 20,
+   "premieres_positions": 8
   },
   "reprises": [
    {
@@ -2976,10 +2976,24 @@
     "en_tete": true
    },
    {
+    "url": "https://20minutes.fr/politique/4270419-20261216-hommage-ginette-kolinka-toute-place-pourquoi-rn-maintient-presence-ceremonie?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Hommage à Ginette Kolinka : « On a toute notre place… » Pourquoi le RN maintient sa présence à la cérémonie",
+    "en_tete": false
+   },
+   {
     "url": "https://courrierinternational.com/article/vu-de-l-etranger-hommage-national-a-ginette-kolinka-le-rn-s-obstine-et-cela-tourne-a-l-indignite_295947",
     "media": "courrierinternational",
     "nom": "Courrier international",
     "titre": "Hommage national à Ginette Kolinka : le RN s’obstine, et “cela tourne à l’indignité”",
+    "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/17/hommage-a-ginette-kolinka-le-rn-passe-outre-la-demande-de-sa-famille",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Hommage à Ginette Kolinka : le RN passe outre la demande de sa famille",
     "en_tete": true
    },
    {
@@ -3032,6 +3046,13 @@
     "en_tete": true
    },
    {
+    "url": "https://lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/idees/article/2026/12/15/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-serait-une-profanation-de-sa-memoire_6821885_3232.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -3051,6 +3072,13 @@
     "nom": "Le Monde",
     "titre": "Hommage à Ginette Kolinka : l’insistance du RN provoque l’indignation et le malaise",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/video/2026/12/17/hommage-national-a-ginette-kolinka-les-personnalites-presentes-a-la-ceremonie_6822539_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Hommage national à Ginette Kolinka : des personnalités politiques, dont des élus RN, étaient présentes aux Invalides",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
@@ -3112,7 +3140,7 @@
     "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir?at_medium=display&at_campaign=149"
    }
   ],
-  "couverture_actualisee_le": "2026-12-16T18:51:54+01:00"
+  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
  },
  {
   "id": 42,
@@ -3924,7 +3952,7 @@
   "score": 11,
   "couverture": {
    "medias": 3,
-   "articles": 4,
+   "articles": 5,
    "premieres_positions": 2
   },
   "reprises": [
@@ -3933,6 +3961,13 @@
     "media": "aljazeera",
     "nom": "Al Jazeera",
     "titre": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
+    "en_tete": false
+   },
+   {
+    "url": "https://aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
     "en_tete": false
    },
    {
@@ -3987,7 +4022,8 @@
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
  },
  {
   "id": 56,
@@ -3995,18 +4031,32 @@
   "edition": "soir",
   "publie_le": "2026-12-16T18:51:54+01:00",
   "rubrique": "Géopolitique",
-  "score": 10,
+  "score": 13,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 4,
+   "articles": 5,
    "premieres_positions": 1
   },
   "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/16/sil-y-a-un-pays-qui-veut-la-paix-cest-lukraine-emmanuel-macron-repond-a-donald-trump",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\" : Emmanuel Macron répond à Donald Trump",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump",
     "media": "france24",
     "nom": "France 24",
     "titre": "Guerre en Ukraine : Emmanuel Macron répond à Donald Trump",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-r%C3%A9pond-macron-%C3%A0-trump",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "REPLAY - \"S'il il y a un pays qui veut la paix, c'est l'Ukraine\", répond Macron à Trump",
     "en_tete": false
    },
    {
@@ -4054,7 +4104,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
  },
  {
   "id": 57,
@@ -4174,13 +4225,20 @@
   "edition": "soir",
   "publie_le": "2026-12-16T18:51:54+01:00",
   "rubrique": "Tech",
-  "score": 6,
+  "score": 9,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
+   "medias": 3,
+   "articles": 3,
    "premieres_positions": 0
   },
   "reprises": [
+   {
+    "url": "https://01net.com/actualites/remonte-contre-apple-ce-chercheur-devoile-une-faille-ios-sans-attendre-le-correctif.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Remonté contre Apple, ce chercheur dévoile une faille iOS sans attendre le correctif",
+    "en_tete": false
+   },
    {
     "url": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee",
     "media": "next",
@@ -4221,6 +4279,698 @@
    {
     "nom": "Next.ink",
     "url": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
+ },
+ {
+  "id": 60,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre hybride : l'arme de Moscou ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/podcasts/accents-d-europe/20261216-roumanie-portugal-deux-exemples-de-r%C3%A9ponse-%C3%A0-la-guerre-hybride",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Roumanie, Portugal : deux exemples de réponse à la guerre hybride",
+    "en_tete": false
+   }
+  ],
+  "titre": "Multiplication des attaques hybrides russes en Europe",
+  "bref": "Les opérations attribuées à la Russie se multiplient en Europe sous forme de cyberattaques, de sabotages et de désinformation. Plusieurs pays européens renforcent leurs mesures de protection face à ces menaces.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Royaume-Uni et la Pologne accusent le Centre 16 du FSB, le service fédéral de sécurité de la Fédération de Russie, de cibler leurs infrastructures énergétiques. En Estonie, une opération menée contre une entreprise de défense a été déjouée. Par ailleurs, des actions de manipulation électorale et des menaces pesant sur les câbles sous-marins ont été constatées."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces événements s'inscrivent dans un cadre de guerre hybride où les États européens font face à des actions non déclarées de sabotage et de désinformation. En réponse, certains pays développent des initiatives spécifiques, à l'instar de la Roumanie où des citoyens lancent un programme d'immunisation contre les fausses informations, ou du Portugal qui mise sur l'utilisation d'un porte-drones de dernière génération pour surveiller les fonds de l'océan Atlantique."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le Royaume-Uni et la Pologne accusent le Centre 16 du FSB russe de cibler leurs infrastructures énergétiques.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/podcasts/accents-d-europe/20261216-roumanie-portugal-deux-exemples-de-r%C3%A9ponse-%C3%A0-la-guerre-hybride"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/questions-directes/20261216-qu-est-ce-que-le-projet-freyja",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Qu'est-ce que le projet \"Freyja\" ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
+    "en_tete": false
+   }
+  ],
+  "titre": "Projet Freyja : nouveau système antibalistique européen en Ukraine",
+  "bref": "L'Ukraine et des partenaires européens développent le système antibalistique Freyja pour intercepter les missiles russes. Ce projet a été au centre des discussions entre Emmanuel Macron et Volodymyr Zelensky le 16 décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'Ukraine et ses partenaires européens développent le nouveau système antibalistique baptisé « Freyja », présenté comme une alternative au système américain Patriot. Le projet a fait l'objet de discussions au sein de la « coalition antibalistique » entre le président français Emmanuel Macron et le président ukrainien Volodymyr Zelensky le 16 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce projet de défense antibalistique a été annoncé le 13 juillet 2016 et s'inscrit dans le cadre du conflit en Ukraine face aux missiles russes, avec pour objectif affiché de renforcer l'autonomie militaire européenne."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le système Freyja doit faire l'objet d'un premier test au début de l'année 2027."
+   }
+  ],
+  "retenir": "Un premier test du système antibalistique Freyja est prévu pour début 2027.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261216-qu-est-ce-que-le-projet-freyja"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Politique française",
+  "score": 20,
+  "couverture": {
+   "medias": 5,
+   "articles": 5,
+   "premieres_positions": 5
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4270713-20261217-assistants-eurodeputes-modem-bayrou-nouveau-relaxe-appel?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Assistants d’eurodéputés MoDem : Bayrou à nouveau relaxé en appel",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Affaire des assistants d'eurodéputés MoDem : François Bayrou à nouveau relaxé en appel",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/societe/article/2026/12/17/francois-bayrou-a-nouveau-relaxe-en-appel-dans-le-dossier-des-assistants-d-eurodeputes-du-modem_6822549_3224.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "François Bayrou à nouveau relaxé en appel dans le dossier des assistants d’eurodéputés du MoDem",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "EN DIRECT – François Bayrou relaxé en appel dans l’affaire des assistants d’eurodéputés du MoDem",
+    "en_tete": true
+   }
+  ],
+  "titre": "François Bayrou relaxé en appel dans l'affaire du MoDem",
+  "bref": "François Bayrou a été de nouveau relaxé par la cour d'appel de Paris dans le dossier des assistants parlementaires d'eurodéputés du MoDem. Cette décision confirme le jugement rendu en première instance.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "François Bayrou, ancien Premier ministre et dirigeant du parti centriste MoDem, était jugé pour des accusations d'emploi d'assistants parlementaires payés par le Parlement européen alors qu'ils travaillaient au bénéfice du parti. Le parquet avait requis à son encontre deux ans d'emprisonnement avec sursis, 50 000 euros d'amende et trois ans d'inéligibilité avec sursis."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette affaire concerne l'utilisation de fonds du Parlement européen pour rémunérer des collaborateurs qui exerceraient en réalité des activités pour le parti politique national, le MoDem. L'ancien Premier ministre avait déjà obtenu une relaxe en première instance."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cette décision de relaxe en appel."
+   }
+  ],
+  "retenir": "La cour d'appel de Paris a prononcé la relaxe de François Bayrou le 17 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/17/francois-bayrou-a-nouveau-relaxe-en-appel-dans-le-dossier-des-assistants-d-eurodeputes-du-modem_6822549_3224.html"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Politique française",
+  "score": 12,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Marine Le Pen en cassation : retour sur l'affaire des parlementaires européens",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
+    "en_tete": false
+   }
+  ],
+  "titre": "Pourvoi de Marine Le Pen en cassation examiné le 4 mars 2027",
+  "bref": "La Cour de cassation a rejeté les questions prioritaires de constitutionnalité déposées par Marine Le Pen et le Rassemblement national dans l'affaire des assistants d'eurodéputés. Son pourvoi en cassation sera ainsi examiné le 4 mars 2027.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La chambre criminelle de la Cour de cassation a décidé, le mercredi 16 décembre 2026, de ne pas transmettre au Conseil constitutionnel les onze questions prioritaires de constitutionnalité (QPC) déposées par Marine Le Pen et des députés européens de son parti, le Rassemblement national (RN), estimant qu'elles n'étaient pas sérieuses. Par conséquent, la Cour examinera le pourvoi en cassation de Marine Le Pen le 4 mars 2027."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette procédure s'inscrit dans l'affaire des assistants d'eurodéputés du Front national (devenu Rassemblement national), un dossier dans lequel Marine Le Pen a été condamnée en appel le 7 juillet 2026 à une peine d'un an sous bracelet électronique pour avoir fait rémunérer par le Parlement européen des assistants travaillant pour son parti. Marine Le Pen est par ailleurs candidate à l'élection présidentielle de 2027."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'examen du pourvoi en cassation de Marine Le Pen est prévu pour le 4 mars 2027, avant le premier tour de l'élection présidentielle."
+   }
+  ],
+  "retenir": "Le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars 2027, la Cour de cassation ayant rejeté ses QPC le 16 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Politique française",
+  "score": 13,
+  "couverture": {
+   "medias": 3,
+   "articles": 7,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261217-hommage-ginette-kolinka-shoah-macron-d%C3%A9nonce-les-assassins-m%C3%A9moire-rn-le-pen",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage à Ginette Kolinka : Emmanuel Macron dénonce les \"assassins de mémoire\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261217-emmanuel-macron-tacle-jean-marie-le-pen-lors-%C3%A9loge-fun%C3%A8bre-ginette-kolinka-france-shoah-d%C3%A9tail-histoire",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Emmanuel Macron tacle Jean-Marie Le Pen lors de l'éloge funèbre pour Ginette Kolinka",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261217-hommage-%C3%A0-ginette-kolinka-nous-portons-cette-dette-de-v%C3%A9rit%C3%A9-d%C3%A9clare-emmanuel-macron",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage à Ginette Kolinka : \"Nous portons cette dette de vérité\", déclare Emmanuel Macron",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261217-hommage-%C3%A0-ginette-kolinka-nous-sommes-devenus-les-t%C3%A9moins-de-votre-m%C3%A9moire",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage à Ginette Kolinka : \"Nous sommes devenus les témoins de votre mémoire\"",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261217-jeunes-promettent-endosser-m%C3%A9moire-ginette-kolinka-france-shoah",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Les jeunes promettent d'endosser la mémoire de Ginette Kolinka",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/une-offense-insupportable-faite-aux-victimes-de-la-shoah-emmanuel-macron-rappelle-les-mots-de-jean-marie-le-pen-lors-de-l-hommage-a-ginette-kolinka_8333568.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Une offense insupportable faite aux victimes de la Shoah\" : Emmanuel Macron rappelle les mots de Jean-Marie Le Pen lors de l'hommage à Ginette Kolinka",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261217-en-direct-france-hommage-national-%C3%A0-ginette-kolinka-survivante-du-camp-nazi-d-auschwitz-birkenau",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Hommage à Ginette Kolinka: Macron salue une «voix contre l'oubli» et dénonce les «assassins de mémoire»",
+    "en_tete": true
+   }
+  ],
+  "titre": "Hommage national à Ginette Kolinka, rescapée d'Auschwitz",
+  "bref": "Le président de la République Emmanuel Macron a présidé le 17 décembre 2026 un hommage national à Ginette Kolinka, ancienne déportée d'Auschwitz et grande voix de la mémoire de la Shoah décédée le 9 décembre 2026 à l'âge de 101 ans. Lors de son discours, il a fustigé les propos tenus par le passé par Jean-Marie Le Pen, fondateur du Rassemblement national, en présence d'élus de ce parti malgré l'opposition de la famille.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 17 décembre 2026, un hommage national a été rendu à Ginette Kolinka, décédée le 9 décembre 2026 à 101 ans. Le président de la République Emmanuel Macron a prononcé l'éloge funèbre, dénonçant les \"assassins de mémoire\" et rappelant la formule de Jean-Marie Le Pen qui avait qualifié les chambres à gaz de \"détail de l'histoire\". Des représentants du Rassemblement national ont assisté à la cérémonie en dépit de la volonté de la famille de la défunte."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ginette Kolinka était l'une des dernières rescapées des camps de la mort nazis en France. Déportée à Auschwitz-Birkenau à l'âge de 19 ans en raison de sa judéité, elle avait consacré la fin de sa vie à transmettre la mémoire de la Shoah auprès des jeunes générations. Le Rassemblement national est un parti politique français d'extrême droite, anciennement nommé Front national, fondé notamment par Jean-Marie Le Pen."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le 17 décembre 2026, un hommage national a été rendu à Ginette Kolinka, rescapée de la Shoah décédée à l'âge de 101 ans.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-offense-insupportable-faite-aux-victimes-de-la-shoah-emmanuel-macron-rappelle-les-mots-de-jean-marie-le-pen-lors-de-l-hommage-a-ginette-kolinka_8333568.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261217-hommage-ginette-kolinka-shoah-macron-d%C3%A9nonce-les-assassins-m%C3%A9moire-rn-le-pen"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261217-en-direct-france-hommage-national-%C3%A0-ginette-kolinka-survivante-du-camp-nazi-d-auschwitz-birkenau"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
+ },
+ {
+  "id": 65,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/etats-unis-affaire-epstein-trump-met-son-veto-a-la-derniere-minute-a-une-nouvelle-loi-de-transparence_296152",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Affaire Epstein : Trump met son veto à la dernière minute à une nouvelle loi de transparence",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-bloque-une-loi-sur-la-transparence-du-dossier-epstein_8333358.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Donald Trump bloque une loi sur la transparence du dossier Epstein",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce veto",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "États-Unis: Donald Trump met son veto à une loi pour la transparence dans l'affaire Epstein",
+    "en_tete": true
+   }
+  ],
+  "titre": "Donald Trump oppose son veto à une loi sur le dossier Epstein",
+  "bref": "Le président américain Donald Trump a mis son veto, le 16 décembre 2026, à une loi adoptée par le Congrès pour obliger le ministère de la Justice à diffuser davantage de documents sur l'affaire Epstein. Cette législation visait à imposer plus de transparence au sein du système judiciaire fédéral américain.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président américain Donald Trump a refusé de promulguer la loi de transparence concernant l'affaire Epstein le 16 décembre 2026, quelques minutes avant l'heure butoir de minuit. Cette loi avait pourtant été adoptée à la quasi-unanimité par le Congrès américain."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'affaire Epstein concerne les enquêtes judiciaires relatives aux crimes sexuels et au réseau de trafic de mineurs orchestré par le financier américain Jeffrey Epstein. La loi bloquée par la présidence cherchait à contraindre le ministère de la Justice des États-Unis à rendre publics de nouveaux documents d'enquête."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles indiquent que les élus de la Chambre des représentants envisagent de voter afin de passer outre ce veto présidentiel, mais aucun autre détail ni échéance précise ne sont fournis par les sources."
+   }
+  ],
+  "retenir": "Le président américain Donald Trump a mis son veto à une loi de transparence sur l'affaire Epstein le 16 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-bloque-une-loi-sur-la-transparence-du-dossier-epstein_8333358.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Géopolitique",
+  "score": 15,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/info-en-continu/20261217-l-ue-inflige-une-tr%C3%A8s-lourde-amende-%C3%A0-tiktok-pour-atteinte-au-bien-%C3%AAtre-des-utilisateurs",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "TikTok écope d'une amende de près de 2 milliards d'euros en Europe pour atteinte au bien-être des utilisateurs",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
+    "en_tete": true
+   }
+  ],
+  "titre": "Amende européenne de 1,91 milliard d'euros pour TikTok",
+  "bref": "La Commission européenne a infligé une amende record de 1,91 milliard d'euros à la plateforme TikTok. L'exécutif communautaire sanctionne la conception addictive du réseau social et son impact négatif sur le bien-être des utilisateurs.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 17 décembre 2026, la Commission européenne a prononcé une amende de 1,91 milliard d'euros à l'encontre de la plateforme TikTok, propriété du groupe chinois ByteDance. L'institution européenne reproche au réseau social sa « conception addictive » et l'impact néfaste de son modèle sur le bien-être physique et mental des utilisateurs, en particulier des mineurs et des adultes vulnérables."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Commission européenne est l'exécutif de l'Union européenne, chargé notamment de veiller au respect des règles de concurrence et de régulation numérique au sein de l'Union. TikTok est un réseau social de partage de vidéos très populaire, appartenant au groupe chinois ByteDance."
+   },
+   {
+    "label": "La suite",
+    "texte": "Un porte-parole de TikTok a annoncé que la plateforme conteste fermement cette décision et prévoit de la contester devant les juridictions de l'Union européenne."
+   }
+  ],
+  "retenir": "Une amende record de 1,91 milliard d'euros a été infligée à TikTok le 17 décembre 2026 par la Commission européenne pour atteinte au bien-être des utilisateurs.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/info-en-continu/20261217-l-ue-inflige-une-tr%C3%A8s-lourde-amende-%C3%A0-tiktok-pour-atteinte-au-bien-%C3%AAtre-des-utilisateurs"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
+ },
+ {
+  "id": 67,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Philippines votes to impeach Vice President Sara Duterte",
+    "en_tete": false
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/ck9d77qdlw15o?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Philippines: le Sénat vote la destitution et l'inéligibilité de la vice-présidente Sara Duterte",
+    "en_tete": false
+   }
+  ],
+  "titre": "Destitution et inéligibilité de Sara Duterte aux Philippines",
+  "bref": "Le Sénat philippin a voté la destitution et l'interdiction d'exercer toute fonction politique de la vice-présidente Sara Duterte. Âgée de 48 ans et fille de l'ancien président Rodrigo Duterte, elle a été reconnue coupable d'enrichissement inexpliqué à l'issue d'un procès en destitution.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 17 décembre 2026, la Haute Cour sénatoriale philippine a condamné Sara Duterte. Quatorze des vingt sénateurs présents ont voté en faveur de cette condamnation pour enrichissement inexpliqué. Sara Duterte a dénoncé un procès à caractère politique qui anéantit ses ambitions pour l'élection présidentielle de 2028."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette décision s'inscrit dans le cadre d'un épisode de luttes politiques aux Philippines, opposant les figures au pouvoir à la famille Duterte, dont le père, Rodrigo Duterte, occupait précédemment la présidence du pays."
+   },
+   {
+    "label": "La suite",
+    "texte": "Sara Duterte doit céder sa place de vice-présidente des Philippines et se trouve désormais bannie de la vie politique."
+   }
+  ],
+  "retenir": "Le Sénat des Philippines a voté le 17 décembre 2026 la destitution et l'inéligibilité de la vice-présidente Sara Duterte.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "L’application Linxo victime d’un vol de données ; 400 000 personnes « potentiellement concernées »",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/cyberguerre/2403243-vol-diban-en-france-400-000-personnes-potentiellement-concernees-par-le-piratage-de-linxo-une-application-du-credit-agricole.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Vol d’IBAN en France : 400 000 personnes « potentiellement concernées » par le piratage de Linxo, une application du Crédit Agricole",
+    "en_tete": false
+   }
+  ],
+  "titre": "Vol de données chez Linxo : 400 000 personnes concernées en France",
+  "bref": "L'application de gestion de budget Linxo, appartenant au groupe bancaire Crédit Agricole, a subi un piratage informatique ayant entraîné le vol de données bancaires. Quatre cent mille personnes sont potentiellement concernées par cette compromission d'informations en France.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des numéros d'identification bancaire (IBAN), des soldes et des historiques de transactions d'utilisateurs ont été dérobés de l'application Linxo. L'entreprise assure toutefois que les identifiants et les mots de passe des comptes bancaires agrégés n'ont pas été compromis et qu'aucune opération bancaire n'a pu être réalisée sans l'accord des utilisateurs."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Linxo est une application de gestion de budget et d'agrégation de comptes bancaires en France, éditée au sein du groupe bancaire Crédit Agricole. La banque a déposé une plainte suite à cet incident de sécurité."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des procédures ou les mesures correctives futures."
+   }
+  ],
+  "retenir": "400 000 personnes sont potentiellement concernées par le vol de données sur l'application Linxo en décembre 2026.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/cyberguerre/2403243-vol-diban-en-france-400-000-personnes-potentiellement-concernees-par-le-piratage-de-linxo-une-application-du-credit-agricole.html"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "date": "2026-12-17",
+  "edition": "matin",
+  "publie_le": "2026-12-17T15:06:17+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la cybersécurité",
+    "en_tete": true
+   },
+   {
+    "url": "https://zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "Google dévoile Gemini Titanium, un modèle de cybersécurité qui débusque et corrige les failles",
+    "en_tete": false
+   }
+  ],
+  "titre": "Lancement de Gemini Titanium par Google pour la cybersécurité",
+  "bref": "L'entreprise Google a lancé le 17 décembre 2026 plusieurs nouveaux modèles de grands modèles de langage, dont Gemini Titanium spécialisé dans la cybersécurité. Ce nouvel outil permet de détecter et de corriger des failles informatiques.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'entreprise Google a présenté le 17 décembre 2026 une série de nouveaux grands modèles de langage, d'après les publications de Next.ink et ZDNet. Parmi eux figure Gemini Titanium, un modèle spécialisé dans la cybersécurité conçu pour débusquer et corriger des failles. D'après Google, ce modèle détecte cinq fois plus de vulnérabilités vérifiées que des modèles comparables. D'autres modèles axés sur la retransmission vidéo et la traduction ont également été lancés. L'accès à Gemini Titanium est restreint à des organisations triées sur le volet."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce lancement positionne Google sur le marché des grands modèles de langage spécialisés dans la cybersécurité, un domaine où interviennent déjà des concurrents comme Anthropic avec Fable/Mythos et OpenAI avec GPT-6 Cyber."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Gemini Titanium détecte cinq fois plus de vulnérabilités vérifiées que des modèles comparables, selon Google.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/"
+   },
+   {
+    "nom": "ZDNet",
+    "url": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1"
    }
   ]
  }
