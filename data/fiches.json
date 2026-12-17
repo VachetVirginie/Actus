@@ -2823,11 +2823,11 @@
   "edition": "matin",
   "publie_le": "2026-12-16T03:52:37+01:00",
   "rubrique": "Politique française",
-  "score": 26,
+  "score": 27,
   "couverture": {
    "medias": 7,
-   "articles": 13,
-   "premieres_positions": 5
+   "articles": 15,
+   "premieres_positions": 6
   },
   "reprises": [
    {
@@ -2836,6 +2836,13 @@
     "nom": "20 Minutes",
     "titre": "Hommage à Ginette Kolinka : Macron appelle le RN à la « décence »",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Hommage national à Ginette Kolinka : Le Rassemblement National rattrapé par son passé",
+    "en_tete": true
    },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
@@ -2884,6 +2891,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/videos-cinq-sequences-marquantes-de-la-ceremonie-d-hommage-national-a-ginette-kolinka-l-une-des-dernieres-survivantes-de-la-shoah_8333208.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "VIDEOS. Cinq séquences marquantes de la cérémonie d'hommage national à Ginette Kolinka, l'une des dernières survivantes de la Shoah",
     "en_tete": false
    },
    {
@@ -2953,7 +2967,7 @@
     "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/"
    }
   ],
-  "couverture_actualisee_le": "2026-12-16T18:51:54+01:00"
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 41,
@@ -2964,7 +2978,7 @@
   "score": 32,
   "couverture": {
    "medias": 8,
-   "articles": 20,
+   "articles": 22,
    "premieres_positions": 8
   },
   "reprises": [
@@ -3022,6 +3036,20 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261216-le-pen-tente-le-tout-pour-le-tout-dans-l-attente-de-la-d%C3%A9cision-de-la-cour-de-cassation",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le Pen tente le tout pour le tout : dans l'attente de la décision de la Cour de cassation",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-jeudi-17-decembre-2026_8302278.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage national à Ginette Kolinka : \" Je ne suis pas sûr que LFI ait tellement plus sa place\" que le RN, estime Jean-François Copé",
     "en_tete": false
    },
    {
@@ -3140,7 +3168,7 @@
     "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir?at_medium=display&at_campaign=149"
    }
   ],
-  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 42,
@@ -3952,7 +3980,7 @@
   "score": 11,
   "couverture": {
    "medias": 3,
-   "articles": 5,
+   "articles": 6,
    "premieres_positions": 2
   },
   "reprises": [
@@ -3976,6 +4004,13 @@
     "nom": "Al Jazeera",
     "titre": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
     "en_tete": true
+   },
+   {
+    "url": "https://aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "en_tete": false
    },
    {
     "url": "https://bbc.co.uk/news/articles/c6j9mkke711no?at_campaign=rss&at_medium=RSS",
@@ -4023,7 +4058,7 @@
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
    }
   ],
-  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 56,
@@ -4401,11 +4436,11 @@
   "edition": "matin",
   "publie_le": "2026-12-17T15:06:17+01:00",
   "rubrique": "Politique française",
-  "score": 20,
+  "score": 25,
   "couverture": {
-   "medias": 5,
-   "articles": 5,
-   "premieres_positions": 5
+   "medias": 6,
+   "articles": 8,
+   "premieres_positions": 7
   },
   "reprises": [
    {
@@ -4430,6 +4465,13 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/societe/article/2026/12/17/francois-bayrou-a-nouveau-relaxe-en-appel-dans-le-dossier-des-assistants-d-eurodeputes-du-modem_6822549_3224.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -4441,6 +4483,20 @@
     "media": "liberation",
     "nom": "Libération",
     "titre": "EN DIRECT – François Bayrou relaxé en appel dans l’affaire des assistants d’eurodéputés du MoDem",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/francois-bayrou-a-nouveau-relaxe-en-appel-dans-laffaire-des-assistants-deurodeputes-modem-20261217_JJNJEEPJ2JCCDBXFJRNRQPVAQU",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "François Bayrou à nouveau relaxé en appel dans l’affaire des assistants d’eurodéputés Modem",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261217-france-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel-dans-l-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-du-modem",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: François Bayrou à nouveau relaxé en appel dans l'affaire des assistants d'eurodéputés du MoDem",
     "en_tete": true
    }
   ],
@@ -4474,7 +4530,8 @@
     "nom": "Libération",
     "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 63,
@@ -4556,13 +4613,20 @@
   "edition": "matin",
   "publie_le": "2026-12-17T15:06:17+01:00",
   "rubrique": "Politique française",
-  "score": 13,
+  "score": 17,
   "couverture": {
-   "medias": 3,
-   "articles": 7,
-   "premieres_positions": 4
+   "medias": 4,
+   "articles": 10,
+   "premieres_positions": 5
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La France a rendu hommage à Ginette Kolinka, \"une voix contre l'oubli et le silence\"",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/france/20261217-hommage-ginette-kolinka-shoah-macron-d%C3%A9nonce-les-assassins-m%C3%A9moire-rn-le-pen",
     "media": "france24",
@@ -4599,10 +4663,24 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-malaise-des-elus-rn-face-a-la-presse_8333979.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Hommage à Ginette Kolinka : le malaise des élus RN face à la presse",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/societe/shoah/ginette-kolinka/une-offense-insupportable-faite-aux-victimes-de-la-shoah-emmanuel-macron-rappelle-les-mots-de-jean-marie-le-pen-lors-de-l-hommage-a-ginette-kolinka_8333568.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "\"Une offense insupportable faite aux victimes de la Shoah\" : Emmanuel Macron rappelle les mots de Jean-Marie Le Pen lors de l'hommage à Ginette Kolinka",
+    "en_tete": true
+   },
+   {
+    "url": "https://lefigaro.fr/politique/une-voix-contre-l-oubli-aux-invalides-la-france-a-rendu-hommage-a-ginette-kolinka-en-presence-du-rn-20261217",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "« Une voix contre l’oubli » : aux Invalides, la France a rendu hommage à Ginette Kolinka en présence du RN",
     "en_tete": true
    },
    {
@@ -4644,7 +4722,7 @@
     "url": "https://www.rfi.fr/fr/france/20261217-en-direct-france-hommage-national-%C3%A0-ginette-kolinka-survivante-du-camp-nazi-d-auschwitz-birkenau"
    }
   ],
-  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 65,
@@ -4652,11 +4730,11 @@
   "edition": "matin",
   "publie_le": "2026-12-17T15:06:17+01:00",
   "rubrique": "Géopolitique",
-  "score": 13,
+  "score": 15,
   "couverture": {
    "medias": 4,
-   "articles": 4,
-   "premieres_positions": 1
+   "articles": 8,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -4674,11 +4752,39 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-affirme-qu-il-opposera-son-veto-encore-et-encore-a-une-loi-visant-a-plus-de-transparence_6822250_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Affaire Epstein : Donald Trump affirme qu’il opposera son veto « encore et encore » à une loi visant à plus de transparence",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce veto",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/17/affaire-epstein-une-large-majorite-de-deputes-republicains-et-democrates-votent-pour-contourner-le-veto-de-donald-trump-a-une-loi-sur-la-transparence_6822583_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Affaire Epstein : le Congrès américain vote à la quasi-unanimité pour annuler le veto de Donald Trump sur une loi exigeant plus de transparence",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/17/affaire-epstein-la-chambre-des-representants-s-est-opposee-au-veto-de-donald-trump_6822613_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "VIDEO Affaire Epstein : les députés s’opposent au veto de Donald Trump",
+    "en_tete": true
    },
    {
     "url": "https://rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein",
@@ -4718,7 +4824,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 66,
@@ -4726,13 +4833,27 @@
   "edition": "matin",
   "publie_le": "2026-12-17T15:06:17+01:00",
   "rubrique": "Géopolitique",
-  "score": 15,
+  "score": 26,
   "couverture": {
-   "medias": 4,
-   "articles": 4,
-   "premieres_positions": 3
+   "medias": 7,
+   "articles": 7,
+   "premieres_positions": 5
   },
   "reprises": [
+   {
+    "url": "https://rapporteur.com/fr/news/lue-inflige-une-amende-de-191-milliard-deuros-a-tiktok-pour-la-conception-addictive-de-son-application",
+    "media": "euractiv.fr",
+    "nom": "Rapporteur FR",
+    "titre": "L’UE inflige une amende de 1,91 milliard d’euros à TikTok pour la conception addictive de son application",
+    "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/17/ukraine-obtient-une-percee-diplomatique-a-bruxelles-lue-inflige-une-amende-record-a-tiktok",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Ukraine obtient une percée diplomatique à Bruxelles, l’UE inflige une amende record à TikTok",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/info-en-continu/20261217-l-ue-inflige-une-tr%C3%A8s-lourde-amende-%C3%A0-tiktok-pour-atteinte-au-bien-%C3%AAtre-des-utilisateurs",
     "media": "france24",
@@ -4760,6 +4881,13 @@
     "nom": "Next.ink",
     "titre": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
     "en_tete": true
+   },
+   {
+    "url": "https://politico.eu/article/bruxelles-inflige-a-tiktok-une-amende-record-de-19-milliard-deuros",
+    "media": "politico",
+    "nom": "Politico Europe",
+    "titre": "Bruxelles inflige à TikTok une amende record de 1,9 milliard d’euros",
+    "en_tete": false
    }
   ],
   "titre": "Amende européenne de 1,91 milliard d'euros pour TikTok",
@@ -4793,7 +4921,7 @@
     "url": "https://www.france24.com/fr/info-en-continu/20261217-l-ue-inflige-une-tr%C3%A8s-lourde-amende-%C3%A0-tiktok-pour-atteinte-au-bien-%C3%AAtre-des-utilisateurs"
    }
   ],
-  "couverture_actualisee_le": "2026-12-17T15:06:17+01:00"
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 67,
@@ -4801,10 +4929,10 @@
   "edition": "matin",
   "publie_le": "2026-12-17T15:06:17+01:00",
   "rubrique": "Géopolitique",
-  "score": 10,
+  "score": 13,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 4,
+   "articles": 4,
    "premieres_positions": 1
   },
   "reprises": [
@@ -4813,6 +4941,13 @@
     "media": "aljazeera",
     "nom": "Al Jazeera",
     "titre": "Philippines votes to impeach Vice President Sara Duterte",
+    "en_tete": false
+   },
+   {
+    "url": "https://courrierinternational.com/article/politique-aux-philippines-la-vice-presidente-sara-duterte-destituee-le-pays-en-territoire-inconnu_296165",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Aux Philippines, la vice-présidente Sara Duterte destituée : le pays en “territoire inconnu”",
     "en_tete": false
    },
    {
@@ -4860,7 +4995,8 @@
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-17T22:02:10+01:00"
  },
  {
   "id": 68,
@@ -4971,6 +5107,420 @@
    {
     "nom": "ZDNet",
     "url": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1"
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "date": "2026-12-17",
+  "edition": "soir",
+  "publie_le": "2026-12-17T22:02:10+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/biodiversite/animaux/les-deux-derniers-pandas-heberges-en-france-ont-quitte-leur-zoo-pour-rejoindre-la-chine_8332908.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les deux derniers pandas hébergés en France ont quitté leur zoo pour rejoindre la Chine",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/17/les-deux-derniers-pandas-du-zoo-de-beauval-ont-quitte-la-france-pour-la-chine-en-attendant-un-nouveau-couple_6822561_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Les deux derniers pandas du ZooParc de Beauval ont quitté la France pour la Chine, en attendant un nouveau couple",
+    "en_tete": true
+   }
+  ],
+  "titre": "Départ des derniers pandas de France vers la Chine depuis Beauval",
+  "bref": "Les deux derniers pandas géants hébergés en France au ZooParc de Beauval ont quitté le territoire pour rejoindre la Chine en décembre 2026. L'Hexagone se retrouve ainsi sans représentant de cette espèce pour la première fois depuis 2012.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les deux ursidés sont partis du ZooParc de Beauval un jeudi de décembre 2026 pour s'envoler vers la Chine. Leur voyage devait les mener jusqu'au Centre de conservation de Chengdu."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces animaux étaient hébergés dans le zoo français dans le cadre d'accords de conservation avec la Chine. Leur départ laisse la France sans aucun panda géant, une situation inédite depuis l'année 2012."
+   },
+   {
+    "label": "La suite",
+    "texte": "Un nouveau couple de pandas doit arriver au ZooParc de Beauval en janvier 2027."
+   }
+  ],
+  "retenir": "Un nouveau couple de pandas est attendu au ZooParc de Beauval en janvier 2027.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/17/les-deux-derniers-pandas-du-zoo-de-beauval-ont-quitte-la-france-pour-la-chine-en-attendant-un-nouveau-couple_6822561_3210.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/les-deux-derniers-pandas-heberges-en-france-ont-quitte-leur-zoo-pour-rejoindre-la-chine_8332908.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "date": "2026-12-17",
+  "edition": "soir",
+  "publie_le": "2026-12-17T22:02:10+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Cour de justice européenne juge que la France a \"manqué à ses obligations\" concernant les concentrations trop élevées de nitrates dans l'eau potable",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Pollution de l’eau potable : la France condamnée par la justice européenne pour son inaction contre les nitrates",
+    "en_tete": true
+   }
+  ],
+  "titre": "Condamnation de la France par la justice européenne sur l'eau",
+  "bref": "La Cour de justice de l'Union européenne a condamné la France pour son inaction face aux dépassements des normes de nitrates dans l'eau potable. L'institution judiciaire estime que l'État français n'a pas pris les mesures nécessaires pour assurer la conformité des eaux.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La Cour de justice de l'Union européenne a rendu un arrêt le 17 décembre 2026 estimant que la France a manqué à ses obligations concernant les concentrations trop élevées de nitrates dans l'eau potable. Selon Le Monde, l'État n'a pas pris les mesures nécessaires dans sept régions. Selon France Info, la non-conformité concerne 102 unités de distribution d'eau potable sur les 107 visées par des poursuites engagées par Bruxelles en 2024."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces poursuites avaient été engagées par Bruxelles en 2024 en raison de concentrations de nitrates dans l'eau jugées trop élevées et non conformes aux exigences de l'Union européenne pour les eaux destinées à la consommation humaine."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas la suite des événements ni les éventuelles sanctions financières."
+   }
+  ],
+  "retenir": "Le 17 décembre 2026, la Cour de justice de l'Union européenne a condamné la France pour des concentrations excessives de nitrates dans l'eau potable.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/la-france-condamnee-par-la-cour-de-justice-europeenne-pour-des-concentrations-trop-elevees-de-nitrates-dans-l-eau-potable_8333793.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "date": "2026-12-17",
+  "edition": "soir",
+  "publie_le": "2026-12-17T22:02:10+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Espagne: le siège du parti Vox perquisitionné dans une enquête sur des soupçons de fraude",
+    "en_tete": true
+   }
+  ],
+  "titre": "Perquisition au siège de Vox à Madrid pour fraude à l'UE",
+  "bref": "Le siège du parti politique espagnol d'extrême droite Vox a été perquisitionné le 17 décembre 2026. Cette opération s'inscrit dans le cadre d'une enquête du parquet européen sur des soupçons de détournement de fonds.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 17 décembre 2026, le siège du parti politique d'extrême droite Vox, situé à Madrid en Espagne, a fait l'objet d'une perquisition. Selon le parquet européen, l'enquête porte sur des soupçons de fraude au détriment du budget général de l'Union européenne, de détournement de fonds publics et de faits de faux."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'enquête est menée par le parquet européen, un organe indépendant de l'Union européenne chargé de rechercher, de poursuivre et de renvoyer en jugement les auteurs d'infractions portant atteinte aux intérêts financiers de l'Union."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de la procédure ni les échéances à venir."
+   }
+  ],
+  "retenir": "Le siège du parti Vox a été perquisitionné le 17 décembre 2026 par le parquet européen dans le cadre d'une enquête pour des soupçons de fraude aux fonds de l'Union européenne.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "date": "2026-12-17",
+  "edition": "soir",
+  "publie_le": "2026-12-17T22:02:10+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/17/en-cote-d-ivoire-tidjane-thiam-perd-la-presidence-du-principal-parti-d-opposition_6822600_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Côte d’Ivoire, Tidjane Thiam perd la présidence du principal parti d’opposition",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Côte d’Ivoire: la justice annule l’élection de Tidjane Thiam à la tête du parti d’opposition PDCI-RDA",
+    "en_tete": false
+   }
+  ],
+  "titre": "Tidjane Thiam perd la présidence du PDCI en Côte d'Ivoire",
+  "bref": "La justice ivoirienne a annulé le 17 décembre 2026 l'élection de Tidjane Thiam à la tête du Parti démocratique de la Côte d'Ivoire-Rassemblement démocratique africain (PDCI-RDA). Elle a ordonné la désignation d'un président par intérim à la suite des plaintes de militants dénonçant un non-respect des textes internes.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 17 décembre 2026 à Abidjan, la justice ivoirienne a jugé recevables les demandes de deux militants du PDCI-RDA. Elle a annulé l'élection du banquier international Tidjane Thiam à la présidence de cette formation politique d'opposition, intervenue lors d'un congrès extraordinaire en 2025, et a ordonné la désignation d'un président par intérim."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le PDCI-RDA est le principal parti d'opposition en Côte d'Ivoire. L'annulation judiciaire fait suite à des contestations du non-respect des textes du parti lors du congrès de 2025, les médias soulignant par ailleurs que l'opposition est régulièrement visée par des procédures judiciaires."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les avocats de Tidjane Thiam ont annoncé leur intention de faire appel de cette décision de justice."
+   }
+  ],
+  "retenir": "Le 17 décembre 2026, la justice ivoirienne a annulé l'élection de Tidjane Thiam à la tête du PDCI-RDA et ordonné la désignation d'un président par intérim.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/17/en-cote-d-ivoire-tidjane-thiam-perd-la-presidence-du-principal-parti-d-opposition_6822600_3212.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/en-bref/20261217-c%C3%B4te-d-ivoire-la-justice-annule-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-parti-d-opposition-pdci-rda"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "date": "2026-12-17",
+  "edition": "soir",
+  "publie_le": "2026-12-17T22:02:10+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261217-aux-%C3%A9tats-unis-bras-de-fer-entre-donald-trump-et-le-congr%C3%A8s",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Aux États-Unis, bras de fer entre Donald Trump et le Congrès",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Affaire Epstein : Donald Trump subit un revers cinglant face au Congrès",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Affaire Epstein: le Congrès contourne officiellement le veto de Trump et lui inflige un revers humiliant",
+    "en_tete": true
+   }
+  ],
+  "titre": "Le Congrès américain surmonte le veto de Donald Trump",
+  "bref": "Le Congrès américain a adopté, le 17 décembre 2026, un vote massif pour annuler le veto du président Donald Trump concernant une loi sur la transparence dans l'affaire Epstein. Cette décision contraint le pouvoir présidentiel en imposant l'ouverture de dossiers judiciaires.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Congrès des États-Unis a voté le 17 décembre 2026 pour contourner formellement le veto opposé par le président Donald Trump à une nouvelle loi exigeant plus de transparence et l'ouverture des dossiers liés à l'affaire Epstein. Ce vote massif a annulé la décision présidentielle, infligeant un revers politique au chef de l'État. Après le vote, Donald Trump a déclaré « Je n'ai rien à cacher » et avait affirmé qu'il opposerait son veto à nouveau, bien que la Constitution ne le lui permette pas après un tel vote."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'affaire Epstein concerne des dossiers judiciaires et des enquêtes sur le réseau de Jeffrey Epstein, un financier américain décédé, impliquant des personnalités de premier plan. Les articles ne précisent pas les détails historiques précis de cette affaire ni les motivations initiales de la loi au-delà de la exigence de transparence portée par le pouvoir législatif face au pouvoir exécutif de Donald Trump."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements, ni le calendrier précis de la divulgation des dossiers."
+   }
+  ],
+  "retenir": "Le 17 décembre 2026, le Congrès américain a contourné le veto du président Donald Trump pour imposer la transparence dans l'affaire Epstein.",
+  "sources": [
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-aux-%C3%A9tats-unis-bras-de-fer-entre-donald-trump-et-le-congr%C3%A8s"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "date": "2026-12-17",
+  "edition": "soir",
+  "publie_le": "2026-12-17T22:02:10+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/17/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres_6822610_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient le nouveau projet de loi présenté en conseil des ministres",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/274528/calendrier-serre-pour-le-projet-de-loi-sur-linterdiction-des-reseaux-sociaux-aux-mineurs",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Calendrier serré pour le projet de loi sur l’interdiction des réseaux sociaux aux mineurs",
+    "en_tete": false
+   }
+  ],
+  "titre": "Projet de loi sur les réseaux sociaux pour les mineurs en France",
+  "bref": "Le gouvernement français a présenté en conseil des ministres un nouveau projet de loi visant à interdire les réseaux sociaux aux moins de 15 ans. Ce texte modifie une précédente version qui avait été censurée par le Conseil constitutionnel au mois d'août.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 17 décembre 2026, un nouveau projet de loi concernant l'interdiction des réseaux sociaux aux mineurs de moins de 15 ans a été présenté en conseil des ministres par le gouvernement français, soutenu par le président de la République Emmanuel Macron. Ce texte révisé réduit le périmètre de l'interdiction initiale et cible des fonctionnalités spécifiques jugées néfastes, telles que le défilement infini et le déclenchement automatique de vidéos."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce projet de loi intervient après qu'une précédente version du texte portant sur le même sujet a été censurée par le Conseil constitutionnel en août 2026, ce qui a contraint le gouvernement à revoir sa copie en profondeur."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite du calendrier législatif ni les échéances de vote pour ce projet de loi."
+   }
+  ],
+  "retenir": "Un nouveau projet de loi interdisant les réseaux sociaux aux moins de 15 ans a été présenté en conseil des ministres le 17 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/274528/calendrier-serre-pour-le-projet-de-loi-sur-linterdiction-des-reseaux-sociaux-aux-mineurs/"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/17/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres_6822610_4408996.html"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "date": "2026-12-17",
+  "edition": "soir",
+  "publie_le": "2026-12-17T22:02:10+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/probable-que-ce-soit-la-fin-le-site-pirate-annas-archive-annonce-sa-fermeture.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "« Probable que ce soit la fin » : le site pirate Anna’s Archive annonce sa fermeture",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Anna’s Archive annonce sa fermeture",
+    "en_tete": false
+   }
+  ],
+  "titre": "Fermeture d'Anna's Archive après une mesure coercitive",
+  "bref": "La bibliothèque clandestine Anna's Archive a annoncé le 17 décembre 2026 sa fermeture suite à la perte d'accès à ses serveurs. L'équipe bénévole du site évoque une mesure coercitive des autorités intervenue le 16 décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le site pirate Anna's Archive, présenté comme la plus grande bibliothèque clandestine du monde, a cessé ses activités après avoir perdu l'accès à ses serveurs. L'équipe de bénévoles gérant le projet a publié un message sur son domaine en .gl pour annoncer sa fermeture, estimant qu'il est « probable que ce soit la fin »."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Anna's Archive est une plateforme proposant en libre accès des livres et des articles piratés. Malgré la fermeture des serveurs principaux, des sites miroirs disposant de la base de données continuent de proposer les ouvrages."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites judiciaires ou les échéances à venir."
+   }
+  ],
+  "retenir": "Le 16 décembre 2026, la fermeture de la bibliothèque clandestine Anna's Archive a été prononcée suite à une action des autorités ayant coupé l'accès aux serveurs.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/probable-que-ce-soit-la-fin-le-site-pirate-annas-archive-annonce-sa-fermeture.html"
    }
   ]
  }
