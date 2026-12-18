@@ -5412,7 +5412,7 @@
   "score": 17,
   "couverture": {
    "medias": 5,
-   "articles": 6,
+   "articles": 8,
    "premieres_positions": 2
   },
   "reprises": [
@@ -5428,6 +5428,20 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Aux États-Unis, bras de fer entre Donald Trump et le Congrès",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261218-affaire-epstein-je-n-ai-rien-%C3%A0-cacher-se-d%C3%A9fend-donald-trump",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Affaire Epstein : \"Je n'ai rien à cacher\" se défend Donald Trump",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261218-affaire-epstein-un-revers-cinglant-pour-donald-trump",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Affaire Epstein : un revers cinglant pour Donald Trump qui voit son veto s'annuler",
     "en_tete": false
    },
    {
@@ -5490,7 +5504,7 @@
     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat"
    }
   ],
-  "couverture_actualisee_le": "2026-12-18T14:44:22+01:00"
+  "couverture_actualisee_le": "2026-12-18T22:00:37+01:00"
  },
  {
   "id": 75,
@@ -5613,7 +5627,7 @@
   "score": 12,
   "couverture": {
    "medias": 3,
-   "articles": 3,
+   "articles": 4,
    "premieres_positions": 3
   },
   "reprises": [
@@ -5623,6 +5637,13 @@
     "nom": "France 24",
     "titre": "Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261218-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-par-l-arm%C3%A9e-ukrainienne",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le pont de Crimée de nouveau attaqué par l'armée ukrainienne",
+    "en_tete": false
    },
    {
     "url": "https://lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html",
@@ -5669,7 +5690,8 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-18T22:00:37+01:00"
  },
  {
   "id": 78,
@@ -5677,10 +5699,10 @@
   "edition": "matin",
   "publie_le": "2026-12-18T14:44:22+01:00",
   "rubrique": "Politique française",
-  "score": 12,
+  "score": 15,
   "couverture": {
-   "medias": 3,
-   "articles": 5,
+   "medias": 4,
+   "articles": 7,
    "premieres_positions": 3
   },
   "reprises": [
@@ -5689,6 +5711,13 @@
     "media": "20minutes",
     "nom": "20 Minutes",
     "titre": "EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l'ex-Premier ministre Bernard Cazeneuve...",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
     "en_tete": false
    },
    {
@@ -5711,6 +5740,13 @@
     "nom": "Le Monde",
     "titre": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
     "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
+    "en_tete": false
    },
    {
     "url": "https://liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE",
@@ -5750,7 +5786,8 @@
     "nom": "20 Minutes",
     "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-18T22:00:37+01:00"
  },
  {
   "id": 79,
@@ -5825,10 +5862,10 @@
   "edition": "matin",
   "publie_le": "2026-12-18T14:44:22+01:00",
   "rubrique": "Géopolitique",
-  "score": 10,
+  "score": 13,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 4,
+   "articles": 5,
    "premieres_positions": 1
   },
   "reprises": [
@@ -5838,6 +5875,13 @@
     "nom": "Courrier international",
     "titre": "Abolir la Chambre des lords ? Andy Burnham inquiète Buckingham Palace",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/dans-la-presse/20261218-royaume-uni-le-plan-d-andy-burnham-sur-le-grill",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Royaume-Uni : le plan d'Andy Burnham sur le grill",
+    "en_tete": false
    },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261218-royaume-uni-andy-burnham-propose-d-en-finir-avec-la-chambre-des-lords",
@@ -5851,6 +5895,13 @@
     "media": "lefigaro",
     "nom": "Le Figaro",
     "titre": "Révolution constitutionnelle au Royaume-Uni : Andy Burnham veut abolir la Chambre des lords",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/17/royaume-uni-le-plan-a-dix-ans-d-andy-burnham-entre-choc-constitutionnel-et-amelioration-de-la-vie-quotidienne_6822616_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Royaume-Uni : le « plan à dix ans » d’Andy Burnham, entre choc constitutionnel et amélioration de la vie quotidienne",
     "en_tete": false
    }
   ],
@@ -5884,7 +5935,8 @@
     "nom": "Courrier international",
     "url": "https://www.courrierinternational.com/une/une-du-jour-abolir-la-chambre-des-lords-andy-burnham-inquiete-buckingham-palace_296378"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-18T22:00:37+01:00"
  },
  {
   "id": 81,
@@ -5939,6 +5991,707 @@
    {
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026",
+    "media": "reporterre",
+    "nom": "Reporterre",
+    "titre": "La consommation mondiale de charbon atteint un record en 2026",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/charbon-la-consommation-mondiale-atteint-un-nouveau-record-en-2026",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Charbon : la consommation mondiale atteint un nouveau record en 2026",
+    "en_tete": true
+   }
+  ],
+  "titre": "Record mondial de consommation de charbon atteint en 2026",
+  "bref": "La consommation mondiale de charbon a atteint un nouveau record en 2026 pour la sixième année consécutive, selon l'Agence internationale de l'énergie. Cette énergie fossile très polluante, émettrice de gaz à effet de serre, s'achemine vers un total de 8,9 milliards de tonnes.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La consommation mondiale de charbon a progressé de 0,7 % en 2026 pour atteindre 8,9 milliards de tonnes, marquant une hausse pour la sixième année consécutive selon l'Agence internationale de l'énergie, une institution internationale qui fournit des analyses sur le secteur énergétique."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Selon Reporterre, cette hausse est due à la guerre au Moyen-Orient. Selon RFI, elle s'explique par le blocage du détroit d'Ormuz et par la sécheresse en Inde."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "En 2026, la consommation mondiale de charbon atteint un record de 8,9 milliards de tonnes, soit une hausse de 0,7 %.",
+  "sources": [
+   {
+    "nom": "Reporterre",
+    "url": "https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/charbon-la-consommation-mondiale-atteint-un-nouveau-record-en-2026"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Budget 2027 : 155 000 propriétaires de panneaux solaires affectés par la résiliation des contrats avec l'Etat",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
+    "en_tete": false
+   }
+  ],
+  "titre": "Budget 2027 : fronde contre la résiliation des contrats solaires",
+  "bref": "Le gouvernement français prévoit de résilier des contrats d'achat d'électricité photovoltaïque dans le cadre du budget 2027, provoquant une vive contestation de la part du monde agricole, de la filière des énergies renouvelables et des particuliers concernés. Cette mesure vise 220 000 contrats selon Le Monde, tandis que la Fédération nationale de l'énergie solaire évoque 155 000 particuliers affectés.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le gouvernement français souhaite mettre un terme à des contrats d'achat d'électricité photovoltaïque conclus avec l'État, des contrats jugés trop lourds pour les finances publiques. Cette disposition du projet de budget 2027 suscite une opposition unanime du monde agricole, de la filière des énergies renouvelables et de propriétaires de panneaux solaires."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le projet de budget pour l'année 2027 fait l'objet de contestations concernant les dépenses publiques liées à l'énergie. Les acteurs concernés incluent la Fédération nationale de l'énergie solaire, présidée par Floriane de Brabandère, ainsi que le groupe parlementaire Ensemble pour la République."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le groupe parlementaire Ensemble pour la République a l'intention de saisir le Conseil constitutionnel au sujet de cette disposition relative à la résiliation des contrats solaires. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "Le groupe parlementaire Ensemble pour la République entend saisir le Conseil constitutionnel contre la résiliation des contrats solaires prévue dans le budget 2027.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/ici-l-europe/20261218-nathalie-loiseau-nous-ne-sommes-pas-en-guerre-mais-nous-ne-sommes-plus-en-paix",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Nathalie Loiseau : \"Nous ne sommes pas en guerre, mais nous ne sommes plus en paix !\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/podcasts/ici-l-europe/20261218-nathalie-loiseau-il-n-y-a-pas-de-minist%C3%A8re-de-la-v%C3%A9rit%C3%A9-en-europe",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Nathalie Loiseau : «Il n’y a pas de ministère de la Vérité en Europe !»",
+    "en_tete": true
+   }
+  ],
+  "titre": "Nathalie Loiseau analyse les menaces des guerres hybrides",
+  "bref": "Nathalie Loiseau évoque les guerres hybrides, le rôle des plateformes et l'intelligence artificielle dans la désinformation. Elle s'exprime depuis le Parlement européen de Strasbourg.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Nathalie Loiseau, eurodéputée du groupe Renew, présidente de la commission spéciale sur le bouclier démocratique européen et ancienne ministre française chargée des Affaires européennes de 2017 à 2019, est reçue par Caroline de Camaret pour aborder la situation géopolitique actuelle. Elle déclare notamment que nous ne sommes plus en paix tout en précisant qu'il n'existe pas de ministère de la Vérité en Europe."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'entretien se déroule au Parlement européen situé à Strasbourg. Les discussions portent sur les guerres hybrides ainsi que sur l'impact des plateformes numériques et de l'intelligence artificielle dans la propagation de la désinformation."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Nathalie Loiseau affirme que l'Europe n'est plus en paix face aux menaces des guerres hybrides et de la désinformation.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-nathalie-loiseau-nous-ne-sommes-pas-en-guerre-mais-nous-ne-sommes-plus-en-paix"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/podcasts/ici-l-europe/20261218-nathalie-loiseau-il-n-y-a-pas-de-minist%C3%A8re-de-la-v%C3%A9rit%C3%A9-en-europe"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261218-italie-huit-femmes-et-sept-enfants-migrants-morts-lors-d-un-accident-de-canot-%C3%A0-lampedusa",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Italie : huit femmes et sept enfants migrants morts lors d'un naufrage à Lampedusa",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261218-italie-au-moins-15-personnes-morts-dans-le-naufrage-d-une-embarcation",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Italie : au moins 15 personnes morts dans le naufrage d'une embarcation",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/18/a-lampesuda-14-femmes-et-enfants-sont-morts-dans-le-naufrage-en-pleine-nuit-de-leur-canot-contre-les-rochers-de-l-ile-italienne_6822822_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "A Lampedusa, 15 femmes et enfants sont morts dans le naufrage, en pleine nuit, de leur canot contre les rochers de l’île italienne",
+    "en_tete": false
+   }
+  ],
+  "titre": "Naufrage à Lampedusa : 15 morts parmi des migrants en canot",
+  "bref": "Quinze personnes, comprenant huit femmes et sept enfants, sont décédées dans la nuit du 17 au 18 décembre 2026 lors du naufrage de leur embarcation contre des rochers près de l'île italienne de Lampedusa. Trente-deux autres personnes ont été secourues par les autorités suite à cet accident en mer Méditerranée centrale.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans la nuit du jeudi 17 au vendredi 18 décembre 2026, un canot pneumatique noir de huit mètres transportant 49 migrants est parti de Libye le mercredi 16 décembre 2026 avant de heurter des rochers près de l'île de Lampedusa, en Italie. Le bilan communiqué par la Croix-Rouge italienne et les gardes-côtes fait état d'au moins 15 morts, spécifiquement huit femmes et sept enfants originaires d'Éthiopie, du Ghana, du Nigeria, du Soudan et de Somalie, tandis que 32 personnes ont été secourues."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les migrants tentaient de traverser la Méditerranée centrale pour rejoindre l'Europe depuis les côtes libyennes à bord d'une embarcation précaire. Selon l'Organisation internationale pour les migrations (OIM), le nombre de décès de migrants dans cette zone a augmenté de 68 % au cours de l'année 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Quinze migrants sont morts dans le naufrage de leur canot près de Lampedusa dans la nuit du 17 au 18 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-italie-au-moins-15-personnes-morts-dans-le-naufrage-d-une-embarcation"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/18/a-lampesuda-14-femmes-et-enfants-sont-morts-dans-le-naufrage-en-pleine-nuit-de-leur-canot-contre-les-rochers-de-l-ile-italienne_6822822_3212.html"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/18/lukraine-veut-conclure-les-negociations-dadhesion-a-lue-dici-2028-selon-son-ambassadeur",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "L'Ukraine veut conclure les négociations d'adhésion à l'UE d'ici 2028, selon son ambassadeur",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261217-zelensky-%C3%A0-bruxelles-l-ue-ouvre-%C3%A0-l-ukraine-les-derniers-chapitres-de-ses-n%C3%A9gociations-d-adh%C3%A9sion",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Zelensky à Bruxelles: l'UE ouvre à l'Ukraine les derniers chapitres de ses négociations d'adhésion",
+    "en_tete": false
+   }
+  ],
+  "titre": "Adhésion de l'Ukraine à l'UE : ouverture des derniers chapitres",
+  "bref": "Les pays membres de l'Union européenne ont décidé d'ouvrir les chapitres restants des négociations d'adhésion de l'Ukraine. Cette décision a été prise lors d'une visite à Bruxelles du président ukrainien Volodymyr Zelensky en décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président ukrainien Volodymyr Zelensky s'est rendu à Bruxelles en décembre 2026, où l'Union européenne a décidé d'ouvrir tous les chapitres restants des négociations d'adhésion de l'Ukraine d'ici la fin de l'année 2026. L'ambassadeur de l'Ukraine auprès de l'Union européenne, Taras Kachka, a indiqué que Kyiv espérait clôturer au moins sept chapitres de négociations l'année suivante."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette avancée politique intervient alors que le dirigeant ukrainien avait auparavant été tenu à l'écart du sommet du G20 à Miami. Par ailleurs, le soutien financier de l'Union européenne demeure bloqué par le budget des vingt-sept pays membres."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'ambassadeur ukrainien Taras Kachka a déclaré que Kyiv ambitionnait de conclure l'ensemble des négociations d'adhésion à l'Union européenne d'ici l'année 2028."
+   }
+  ],
+  "retenir": "L'Union européenne a décidé en décembre 2026 d'ouvrir tous les chapitres restants des négociations d'adhésion de l'Ukraine.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261217-zelensky-%C3%A0-bruxelles-l-ue-ouvre-%C3%A0-l-ukraine-les-derniers-chapitres-de-ses-n%C3%A9gociations-d-adh%C3%A9sion"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/18/lukraine-veut-conclure-les-negociations-dadhesion-a-lue-dici-2028-selon-son-ambassadeur"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+    "en_tete": true
+   }
+  ],
+  "titre": "Budget 2027 définitivement adopté grâce à la clémence du RN",
+  "bref": "Le budget 2027 de l'État et de la Sécurité sociale a été définitivement adopté le 18 décembre 2026. Le gouvernement a survécu aux dernières motions de censure grâce à l'absence de soutien du Rassemblement national.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés le 18 décembre 2026 après l'échec de quatre motions de censure déposées par la gauche. Le Premier ministre Sébastien Lecornu a ainsi validé son pari, sa survie politique étant assurée par la non-censure du Rassemblement national, parti d'extrême droite."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Pour ramener le déficit public à 5 % du produit intérieur brut, le gouvernement dirigé par Sébastien Lecornu a principalement misé sur des hausses d'impôts."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le débat politique est désormais renvoyé à l'élection présidentielle."
+   }
+  ],
+  "retenir": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés le 18 décembre 2026 après le rejet des motions de censure.",
+  "sources": [
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Politique française",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation dans l'affaire des assistants d'eurodéputés du FN",
+    "en_tete": false
+   }
+  ],
+  "titre": "Pourvoi en cassation maintenu par Marine Le Pen pour ses assistants",
+  "bref": "Marine Le Pen a indiqué le 18 décembre 2026 ne voir aucune raison de retirer son pourvoi en cassation dans l'affaire des assistants d'eurodéputés du Front national, anciennement Front national et devenu Rassemblement national. Ses avocats vont demander à la Cour de cassation, la plus haute juridiction de l'ordre judiciaire français, de clarifier les conséquences d'une éventuelle cassation de sa condamnation en appel.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Marine Le Pen, candidate du Rassemblement national à l'élection présidentielle, maintient son pourvoi en cassation concernant sa condamnation prononcée en appel dans l'affaire des assistants parlementaires. Ses conseils juridiques demandent à la Cour de cassation de préciser les conséquences juridiques d'une telle cassation."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette procédure intervient dans le cadre de l'affaire des assistants d'eurodéputés du Front national, un parti politique français renommé par la suite Rassemblement national."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'audience du pourvoi en cassation est fixée au 4 mars 2027, tandis que l'arrêt de la juridiction est attendu pour le début du mois d'avril 2027, soit peu de temps avant le premier tour de l'élection présidentielle."
+   }
+  ],
+  "retenir": "L'audience du pourvoi en cassation de Marine Le Pen est prévue le 4 mars 2027, pour un arrêt attendu début avril 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Géopolitique",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Liban: le Conseil de sécurité de l'ONU autorise la Finul à continuer certaines missions en 2027",
+    "en_tete": true
+   }
+  ],
+  "titre": "Liban : la Finul prolongée pour certaines missions en 2027",
+  "bref": "Le Conseil de sécurité de l'ONU a adopté le 18 décembre 2026 une résolution autorisant la Force intérimaire des Nations unies au Liban à poursuivre certaines missions durant l'année 2027. Cette décision intervient alors que le mandat initial de ces Casques bleus postés dans le sud du pays devait s'achever le 31 décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Conseil de sécurité de l'Organisation des Nations unies a voté le 18 décembre 2026 en faveur d'une résolution rédigée par la France concernant le retrait de la Force intérimaire des Nations unies au Liban. Le texte a obtenu 13 votes favorables, tandis que la Russie et la Chine se sont abstenues. La résolution autorise la force de maintien de la paix à continuer certaines missions d'ici à sa liquidation fin 2027. Elle pourra notamment assister l'armée libanaise pour le déminage, soutenir la marine libanaise, informer le Conseil de sécurité sur les événements majeurs au sud du fleuve Litani, et maintenir des contacts entre les armées libanaise et israélienne."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Force intérimaire des Nations unies au Liban est une force de maintien de la paix déployée dans le sud du Liban, où Israël occupe une bande frontalière. Le mandat de ces Casques bleus devait initialement prendre fin le 31 décembre 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le Conseil de sécurité de l'ONU s'est donné jusqu'au 31 mars 2027 pour décider des modalités d'un futur soutien au pays. La liquidation complète de la force est prévue pour la fin de l'année 2027."
+   }
+  ],
+  "retenir": "Le Conseil de sécurité de l'ONU a adopté le 18 décembre 2026 une résolution autorisant la Finul à poursuivre certaines missions en 2027 avant sa liquidation.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261218-%C3%A9tats-unis-%C3%A9motion-aux-obs%C3%A8ques-du-cuisinier-chinois-tu%C3%A9-dans-le-m%C3%A9tro-de-new-york",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "États-Unis : émotion aux obsèques du cuisinier chinois tué dans le métro de New York",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-les-obs%C3%A8ques-d-un-cuisinier-chinois-tu%C3%A9-dans-le-m%C3%A9tro-relancent-le-d%C3%A9bat-sur-le-racisme-anti-asiatique",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "États-Unis: les obsèques d'un cuisinier chinois tué dans le métro relancent le débat sur le racisme anti-asiatique",
+    "en_tete": false
+   }
+  ],
+  "titre": "Obsèques de Liang Jiecai, cuisinier tué dans le métro de New York",
+  "bref": "Des centaines de personnes se sont réunies le 18 décembre 2026 à New York pour les obsèques de Liang Jiecai, un cuisinier chinois de 42 ans mort des suites d'une agression. Cet homicide a suscité l'indignation internationale et relancé le débat sur le racisme anti-asiatique aux États-Unis.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Liang Jiecai, un cuisinier chinois de 42 ans également appelé « Jacky », a été passé à tabac dans la soirée du 25 novembre 2026 dans le métro de New York. Il est décédé le 4 décembre 2026 de ses blessures. Trois adolescents âgés de 13, 15 et 17 ans ont été arrêtés, et deux d'entre eux sont poursuivis pour meurtre. Ses obsèques se sont déroulées le vendredi 18 décembre 2026 en présence de sa famille venue de Chine et de centaines de personnes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette affaire a provoqué l'émotion et l'indignation dans le monde entier, tout en relançant un débat politique aux États-Unis concernant le racisme anti-asiatique. Le maire de New York, Zohran Mamdani, dont la réaction a initialement été jugée tardive par certains, s'est exprimé et a rendu hommage à la victime lors de ces commémorations."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de la procédure judiciaire ni les échéances à venir."
+   }
+  ],
+  "retenir": "Les obsèques de Liang Jiecai se sont tenues le 18 décembre 2026 à New York après sa mort consécutive à une agression survenue le 25 novembre 2026 dans le métro.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-%C3%A9tats-unis-%C3%A9motion-aux-obs%C3%A8ques-du-cuisinier-chinois-tu%C3%A9-dans-le-m%C3%A9tro-de-new-york"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-les-obs%C3%A8ques-d-un-cuisinier-chinois-tu%C3%A9-dans-le-m%C3%A9tro-relancent-le-d%C3%A9bat-sur-le-racisme-anti-asiatique"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Gadi Eisenkot affirme qu’Israël ne quittera pas Gaza dans un « avenir proche »",
+    "en_tete": false
+   }
+  ],
+  "titre": "Gadi Eisenkot exclut un retrait rapide de Gaza par Israël",
+  "bref": "Le Premier ministre israélien Gadi Eisenkot a affirmé que son pays ne quittera pas la bande de Gaza dans un avenir proche. Il estime que le dispositif militaire en place est appelé à durer très longtemps.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Premier ministre israélien Gadi Eisenkot, ancien chef d'état-major de l'armée israélienne, a affiché sa fermeté face au mouvement Hamas. Il insiste sur la nécessité de maintenir la mobilisation et de poursuivre les opérations militaires jusqu'à l'affaiblissement durable de cette organisation."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette prise de position intervient alors que Gadi Eisenkot entend approfondir les discussions concernant un plan de paix parrainé par les États-Unis."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Gadi Eisenkot a affirmé le 18 décembre 2026 qu'Israël ne quittera pas la bande de Gaza dans un avenir proche.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://murugappan.com/long-live-annas-archive",
+    "media": "murugappan.com",
+    "nom": "murugappan.com",
+    "titre": "Long Live Anna's Archive",
+    "en_tete": false
+   },
+   {
+    "url": "https://project-elyx.github.io/ATor",
+    "media": "project-elyx.github.io",
+    "nom": "project-elyx.github.io",
+    "titre": "Anna's Archive Torrent Swarm Triage",
+    "en_tete": true
+   }
+  ],
+  "titre": "Mobilisation autour des torrents d'Anna's Archive en 2026",
+  "bref": "Plusieurs analyses et initiatives techniques sont publiées concernant Anna's Archive et la gestion de ses essaims de torrents. Ces publications suscitent de nombreuses réactions au sein de la communauté en ligne.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des articles et discussions diffusés le 18 décembre 2026 abordent la question de la gestion et du tri des torrents d'Anna's Archive, un moteur de recherche et site miroir de bibliothèques clandestines et de partage de données bibliographiques."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Anna's Archive est une plateforme connue pour indexer et distribuer des millions de livres et de documents à travers des technologies décentralisées comme les torrents, dans un contexte de partage massif de données souvent soumis à des restrictions de droits d'auteur."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 18 décembre 2026, la gestion des essaims de torrents d'Anna's Archive fait l'objet de publications et de discussions suivies sur Internet.",
+  "sources": [
+   {
+    "nom": "project-elyx.github.io",
+    "url": "https://project-elyx.github.io/ATor/"
+   },
+   {
+    "nom": "murugappan.com",
+    "url": "https://murugappan.com/long-live-annas-archive/"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "date": "2026-12-18",
+  "edition": "soir",
+  "publie_le": "2026-12-18T22:00:37+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+    "media": "arstechnica",
+    "nom": "Ars Technica",
+    "titre": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "en_tete": false
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "media": "blog.google",
+    "nom": "blog.google",
+    "titre": "Gemini Helium",
+    "en_tete": true
+   }
+  ],
+  "titre": "Lancement de Gemini Helium par Google pour remplacer Hydrogen",
+  "bref": "La société Google a introduit un nouveau modèle d'intelligence artificielle nommé Gemini Helium. Cette technologie remplace le modèle Gemini 4 Hydrogen sorti un mois auparavant.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le modèle d'intelligence artificielle Gemini Helium est disponible le 18 décembre 2026. Selon les informations fournies, il surpasse le modèle précédent tout en utilisant un nombre inférieur de jetons."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Gemini Helium succède au modèle Gemini 4 Hydrogen, qui avait été publié un mois plus tôt par l'entreprise technologique Google."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles sources ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Gemini Helium est disponible depuis le 18 décembre 2026 en remplacement du modèle Gemini 4 Hydrogen.",
+  "sources": [
+   {
+    "nom": "blog.google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   },
+   {
+    "nom": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
    }
   ]
  }
