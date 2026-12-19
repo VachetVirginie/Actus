@@ -6595,10 +6595,17 @@
   "score": 14,
   "couverture": {
    "medias": 4,
-   "articles": 4,
+   "articles": 6,
    "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261219-gaza-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
     "media": "france24",
@@ -6612,6 +6619,13 @@
     "nom": "France Info",
     "titre": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\"",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
+    "en_tete": false
    },
    {
     "url": "https://lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html",
@@ -6655,7 +6669,7 @@
     "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
+  "couverture_actualisee_le": "2026-12-19T21:09:54+01:00"
  },
  {
   "id": 92,
@@ -6775,11 +6789,11 @@
   "edition": "matin",
   "publie_le": "2026-12-19T14:03:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 11,
+  "score": 20,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 2
+   "medias": 5,
+   "articles": 7,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -6790,6 +6804,13 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
+    "en_tete": true
+   },
+   {
     "url": "https://france24.com/fr/europe/20261219-ukraine-guerre-raves-techno-kiev-kharkiv",
     "media": "france24",
     "nom": "France 24",
@@ -6797,10 +6818,31 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "EN DIRECT, guerre en Ukraine : la Roumanie accuse la Russie d’être responsable des attaques de drones contre trois navires marchands en mer Noire",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
     "en_tete": true
    }
   ],
@@ -6831,7 +6873,7 @@
     "url": "https://fr.euronews.com/2026/12/19/des-drones-frappent-trois-navires-marchands-en-mer-noire-un-capitaine-porte-disparu"
    }
   ],
-  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
+  "couverture_actualisee_le": "2026-12-19T21:09:54+01:00"
  },
  {
   "id": 95,
@@ -6962,10 +7004,10 @@
   "edition": "matin",
   "publie_le": "2026-12-19T14:03:03+01:00",
   "rubrique": "Géopolitique",
-  "score": 13,
+  "score": 16,
   "couverture": {
-   "medias": 4,
-   "articles": 4,
+   "medias": 5,
+   "articles": 5,
    "premieres_positions": 1
   },
   "reprises": [
@@ -6975,6 +7017,13 @@
     "nom": "Courrier international",
     "titre": "“Dune. Troisième Partie” : un costume inspiré du dalaï-lama et des avant-premières annulées en Chine",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261219-dune-3-la-premi%C3%A8re-en-chine-annul%C3%A9e-apr%C3%A8s-une-controverse-autour-d-un-costume",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume",
+    "en_tete": false
    },
    {
     "url": "https://franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html",
@@ -7028,7 +7077,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-19T21:09:54+01:00"
  },
  {
   "id": 98,
@@ -7343,6 +7393,62 @@
    {
     "nom": "github.com",
     "url": "https://github.com/anthropics/rattle"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "date": "2026-12-19",
+  "edition": "soir",
+  "publie_le": "2026-12-19T21:09:54+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au Chili, la justice ordonne l'arrêt des activités dans l'une des plus grandes mines de cuivre du monde après un déversement polluant",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
+    "en_tete": true
+   }
+  ],
+  "titre": "Arrêt de la mine de cuivre Los Bronces au Chili par la justice",
+  "bref": "La justice chilienne a ordonné l'arrêt des activités dans la mine de cuivre de Los Bronces à la suite d'un déversement polluant. Cet incident a provoqué un excès de manganèse qui a contraint à l'arrêt de six usines de traitement de l'eau potable près de Santiago.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La justice a ordonné la suspension des activités de la mine de cuivre de Los Bronces, située à environ 65 kilomètres à l'est de Santiago, la capitale du Chili. Ce site est l'une des plus grandes mines de cuivre au monde et est exploité par le groupe britannique Anglo American."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La mine de Los Bronces représente 2 % des réserves mondiales de cuivre. Le déversement polluant survenu sur le site a entraîné un excès de manganèse, obligeant à stopper six usines de traitement de l'eau potable alimentant la région."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "2 % des réserves mondiales de cuivre sont détenues par la mine de Los Bronces.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ]
  }
