@@ -3176,13 +3176,20 @@
   "edition": "matin",
   "publie_le": "2026-12-16T03:52:37+01:00",
   "rubrique": "Politique française",
-  "score": 10,
+  "score": 13,
   "couverture": {
-   "medias": 3,
-   "articles": 4,
+   "medias": 4,
+   "articles": 6,
    "premieres_positions": 1
   },
   "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer David Lisnard",
+    "en_tete": false
+   },
    {
     "url": "https://lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
     "media": "lefigaro",
@@ -3195,6 +3202,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire",
     "en_tete": false
    },
    {
@@ -3239,7 +3253,7 @@
     "url": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
    }
   ],
-  "couverture_actualisee_le": "2026-12-18T14:44:22+01:00"
+  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
  },
  {
   "id": 43,
@@ -5699,11 +5713,11 @@
   "edition": "matin",
   "publie_le": "2026-12-18T14:44:22+01:00",
   "rubrique": "Politique française",
-  "score": 15,
+  "score": 16,
   "couverture": {
    "medias": 4,
-   "articles": 7,
-   "premieres_positions": 3
+   "articles": 8,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -5712,6 +5726,13 @@
     "nom": "20 Minutes",
     "titre": "EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l'ex-Premier ministre Bernard Cazeneuve...",
     "en_tete": false
+   },
+   {
+    "url": "https://20minutes.fr/politique/4271057-20261219-presidentielle-2027-cazeneuve-soutient-glucksmann-appelle-large-rassemblement?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Cazeneuve soutient Glucksmann et appelle à un « large rassemblement »",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
@@ -5787,7 +5808,7 @@
     "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149"
    }
   ],
-  "couverture_actualisee_le": "2026-12-18T22:00:37+01:00"
+  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
  },
  {
   "id": 79,
@@ -6168,11 +6189,11 @@
   "edition": "soir",
   "publie_le": "2026-12-18T22:00:37+01:00",
   "rubrique": "Politique européenne",
-  "score": 7,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 3,
-   "premieres_positions": 1
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -6195,6 +6216,13 @@
     "nom": "Le Monde",
     "titre": "A Lampedusa, 15 femmes et enfants sont morts dans le naufrage, en pleine nuit, de leur canot contre les rochers de l’île italienne",
     "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261218-au-moins-15-migrants-tous-des-femmes-et-enfants-morts-dans-un-naufrage-%C3%A0-lampedusa",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Au moins 15 migrants, tous des femmes et enfants, morts dans un naufrage à Lampedusa",
+    "en_tete": true
    }
   ],
   "titre": "Naufrage à Lampedusa : 15 morts parmi des migrants en canot",
@@ -6223,7 +6251,8 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/afrique/article/2026/12/18/a-lampesuda-14-femmes-et-enfants-sont-morts-dans-le-naufrage-en-pleine-nuit-de-leur-canot-contre-les-rochers-de-l-ile-italienne_6822822_3212.html"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
  },
  {
   "id": 86,
@@ -6287,13 +6316,34 @@
   "edition": "soir",
   "publie_le": "2026-12-18T22:00:37+01:00",
   "rubrique": "Politique française",
-  "score": 8,
+  "score": 14,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
+   "medias": 4,
+   "articles": 5,
    "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261219-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-apr%C3%A8s-sept-recours-au-49-3",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "France : le budget 2027 définitivement adopté après sept recours au 49.3",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Un budget 2027 adopté, mais un compromis introuvable",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
+    "en_tete": false
+   },
    {
     "url": "https://liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY",
     "media": "liberation",
@@ -6335,7 +6385,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
  },
  {
   "id": 88,
@@ -6466,11 +6517,11 @@
   "edition": "soir",
   "publie_le": "2026-12-18T22:00:37+01:00",
   "rubrique": "Géopolitique",
-  "score": 10,
+  "score": 14,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 1
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -6479,6 +6530,13 @@
     "nom": "France 24",
     "titre": "États-Unis : émotion aux obsèques du cuisinier chinois tué dans le métro de New York",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/culture/musique/le-groupe-sud-coreen-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york_8336319.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le groupe sud-coréen BTS rend hommage au cuisinier chinois tué dans le métro de New York",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
@@ -6525,7 +6583,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-les-obs%C3%A8ques-d-un-cuisinier-chinois-tu%C3%A9-dans-le-m%C3%A9tro-relancent-le-d%C3%A9bat-sur-le-racisme-anti-asiatique"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
  },
  {
   "id": 91,
@@ -6533,13 +6592,20 @@
   "edition": "soir",
   "publie_le": "2026-12-18T22:00:37+01:00",
   "rubrique": "Géopolitique",
-  "score": 7,
+  "score": 14,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 1
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261219-gaza-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Gaza : Eisenkot exclut un retrait israélien dans \"un avenir proche\"",
+    "en_tete": false
+   },
    {
     "url": "https://franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html",
     "media": "franceinfo",
@@ -6553,6 +6619,13 @@
     "nom": "Le Monde",
     "titre": "Gadi Eisenkot affirme qu’Israël ne quittera pas Gaza dans un « avenir proche »",
     "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
+    "en_tete": true
    }
   ],
   "titre": "Gadi Eisenkot exclut un retrait rapide de Gaza par Israël",
@@ -6581,7 +6654,8 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
  },
  {
   "id": 92,
@@ -6692,6 +6766,583 @@
    {
     "nom": "Ars Technica",
     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Politique européenne",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/19/des-drones-frappent-trois-navires-marchands-en-mer-noire-un-capitaine-porte-disparu",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Des drones frappent trois navires marchands en mer Noire, un capitaine porté disparu",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261219-ukraine-guerre-raves-techno-kiev-kharkiv",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Ukraine, les raves pour survivre à la guerre",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : la Roumanie accuse la Russie d’être responsable des attaques de drones contre trois navires marchands en mer Noire",
+    "en_tete": true
+   }
+  ],
+  "titre": "Attaques de drones en mer Noire : la Roumanie accuse la Russie",
+  "bref": "Trois navires marchands ont été frappés par des drones le 19 décembre 2026 en mer Noire, près des côtes roumaines. Ces attaques ont provoqué un incendie et la disparition du capitaine de l'un des navires.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 19 décembre 2026, trois navires marchands ont été la cible d'attaques de drones en mer Noire, à proximité des côtes de la Roumanie. Un incendie s'est déclaré à bord de l'un des navires et son capitaine est porté disparu. Le ministère roumain des Affaires étrangères a condamné ces actions."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces événements s'inscrivent dans le cadre de la guerre entre la Russie et l'Ukraine, la Roumanie dénonçant une nouvelle escalade irresponsable de la part de Moscou après ces incidents maritimes."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni les mesures qui seront prises."
+   }
+  ],
+  "retenir": "Trois navires marchands ont été frappés par des drones en mer Noire le 19 décembre 2026, entraînant la disparition d'un capitaine.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/19/des-drones-frappent-trois-navires-marchands-en-mer-noire-un-capitaine-porte-disparu"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-19T14:03:03+01:00"
+ },
+ {
+  "id": 95,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Politique française",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271082-20261219-patrimoine-pres-975-000-euros-revenus-declares-emmanuel-macron-durant-second-mandat?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Patrimoine : Près de 975.000 euros de revenus déclarés par Emmanuel Macron durant son second mandat",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+    "en_tete": false
+   }
+  ],
+  "titre": "Emmanuel Macron : près de 975 000 euros de revenus depuis 2022",
+  "bref": "La déclaration de situation patrimoniale d'Emmanuel Macron, publiée au Journal officiel en décembre 2026, indique qu'il a perçu près de 975 000 euros de revenus depuis le début de son second mandat présidentiel en mai 2022. L'essentiel de ces revenus provient de ses indemnités présidentielles perçues jusqu'en novembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Emmanuel Macron, président de la République française, a perçu près de 975 000 euros de revenus entre mai 2022 et la fin du mois de novembre 2026, selon sa déclaration de situation patrimoniale publiée au Journal officiel. Sa déclaration mentionne également la détention de deux contrats d'assurance-vie, dont le rachat est évalué à environ 470 000 euros, ainsi qu'une maison de 420 mètres carrés possédée par l'intermédiaire d'une société civile immobilière."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette publication au Journal officiel intervient dans le cadre des obligations de transparence applicables au chef de l'État pour son second mandat présidentiel, entamé en mai 2022."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cette publication."
+   }
+  ],
+  "retenir": "Près de 975 000 euros de revenus ont été perçus par Emmanuel Macron entre mai 2022 et fin novembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4271082-20261219-patrimoine-pres-975-000-euros-revenus-declares-emmanuel-macron-durant-second-mandat?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Politique française",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
+    "en_tete": true
+   }
+  ],
+  "titre": "Stage d'Hamza \"La Douane\" à l'Elysée : la demande à l'étude",
+  "bref": "Le collégien Hamza, connu pour avoir arrosé la foule du canal Saint-Martin durant l'été 2026, affirme qu'Emmanuel Macron lui a proposé un stage dans les cuisines présidentielles. L'Elysée confirme la rencontre mais précise qu'aucun passe-droit n'est accordé et que la demande reste à l'étude.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Hamza, un collégien surnommé \"La Douane\" et popularisé pour avoir arrosé la foule du canal Saint-Martin lors d'une canicule à l'été 2026, a affirmé avoir obtenu un rendez-vous à l'Elysée prévu le 22 décembre 2026 après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées. Il a déclaré que le président de la République française lui avait proposé un stage dans les cuisines du palais présidentiel."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'Elysée désigne la présidence de la République française. La rencontre entre le collégien et le couple présidentiel a eu lieu sur les Champs-Elysées, une avenue parisienne."
+   },
+   {
+    "label": "La suite",
+    "texte": "La présidence a indiqué le vendredi 18 décembre 2026 que la demande de stage est toujours à l'étude, tout en affirmant que le fait de rencontrer le président ne donne aucun passe-droit. Le rendez-vous est fixé au 22 décembre 2026 selon les déclarations du collégien."
+   }
+  ],
+  "retenir": "Le rendez-vous d'Hamza \"La Douane\" à l'Elysée est fixé au 22 décembre 2026, sa demande de stage étant en cours d'examen.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/cinema-dune-troisieme-partie-un-costume-inspire-du-dalai-lama-et-des-avant-premieres-annulees-en-chine_296541",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "“Dune. Troisième Partie” : un costume inspiré du dalaï-lama et des avant-premières annulées en Chine",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'avant-première officielle de \"Dune 3\" annulée en Chine, après une polémique autour d'un costume inspiré du dalaï-lama",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
+    "en_tete": false
+   }
+  ],
+  "titre": "Annulation de l'avant-première de Dune 3 en Chine sur fond de…",
+  "bref": "L'avant-première officielle du film américain Dune : Troisième partie a été annulée en Chine en décembre 2026. Cette décision fait suite à une polémique concernant un costume inspiré du dalaï-lama.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les avant-premières et premières projections du film Dune : Troisième partie, réalisé par Denis Villeneuve d'après l'œuvre de Frank Herbert, ont été annulées en Chine. Selon le média The Hollywood Reporter, cette annulation intervient après qu'une robe portée par l'acteur Timothée Chalamet a été conçue en s'inspirant du dalaï-lama, le chef spirituel bouddhiste tibétain considéré comme un séparatiste par les autorités chinoises."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le dirigeant bouddhiste tibétain est qualifié de séparatiste par les autorités de la République populaire de Chine. La conceptrice des costumes a déclaré que l'une des tenues du film lui avait été inspirée par ce chef spirituel, ce qui a conduit les autorités locales à estimer qu'une « ligne rouge » avait été franchie."
+   },
+   {
+    "label": "La suite",
+    "texte": "La sortie nationale du film américain Dune : Troisième partie en Chine était initialement programmée le 31 décembre 2026, mais les articles ne précisent pas si cette sortie commerciale est maintenue ou annulée après ces événements."
+   }
+  ],
+  "retenir": "31 décembre 2026",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama"
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/etats-unis-luigi-mangione-ecope-de-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante_296508",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Luigi Mangione écope de 35 ans de prison pour le meurtre d’un patron d’assurance-santé",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261219-meurtre-d-un-patron-d-assurance-am%C3%A9ricain-luigi-mangione-condamn%C3%A9-%C3%A0-plus-de-35-ans-de-prison",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Meurtre d'un patron d'assurance américain : Luigi Mangione condamné à plus de 35 ans de prison",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Meurtre du patron d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Accusé du meurtre d’un patron d’assurance santé, Luigi Mangione divise l’Amérique",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+    "en_tete": true
+   }
+  ],
+  "titre": "Luigi Mangione condamné à 35 ans de prison pour un meurtre",
+  "bref": "Luigi Mangione a été condamné vendredi 18 décembre 2026 à 35 ans et cinq mois de prison par un tribunal fédéral de New York pour le meurtre de Brian Thompson, directeur général de l'entreprise d'assurance santé UnitedHealthcare. Cet assassinat commis en décembre 2024 a suscité de vives divisions aux États-Unis en raison de l'hostilité exprimée par l'accusé envers le système d'assurance santé.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Luigi Mangione, Américain de 28 ans, a été condamné le vendredi 18 décembre 2026 par un tribunal fédéral new-yorkais à 35 ans et cinq mois de prison pour avoir traqué et abattu en pleine rue à Manhattan Brian Thompson, le directeur général d'UnitedHealthcare. Le parquet fédéral avait requis la réclusion à perpétuité, tandis que la défense demandait une peine maximale de 25 ans. Des proches de la victime ont témoigné à la barre, et de nombreux soutiens de l'accusé ont assisté à l'audience."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'affaire remonte à décembre 2024, date du meurtre de Brian Thompson, dirigeant de la compagnie d'assurance santé UnitedHealthcare. Luigi Mangione est devenu une figure controversée aux États-Unis, certains de ses soutiens le présentant comme un symbole de la colère populaire contre un système d'assurance santé jugé privilégier les profits au détriment des patients."
+   },
+   {
+    "label": "La suite",
+    "texte": "Luigi Mangione doit comparaître en février dans le cadre d'une autre procédure judiciaire."
+   }
+  ],
+  "retenir": "Luigi Mangione a été condamné le 18 décembre 2026 à 35 ans et cinq mois de prison par la justice fédérale américaine pour le meurtre de Brian Thompson, patron d'UnitedHealthcare.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-un-militaire-du-commando-ayant-captur%C3%A9-maduro-reconnu-coupable-d-avoir-pari%C3%A9-sur-sa-chute",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "États-Unis: un militaire du commando ayant capturé Maduro reconnu coupable d'avoir parié sur sa chute",
+    "en_tete": false
+   }
+  ],
+  "titre": "Militaire américain coupable d'avoir parié sur la chute de Maduro",
+  "bref": "Le militaire américain Gannon Van Dyke a été reconnu coupable de fraude pour avoir parié en ligne sur la chute de Nicolas Maduro tout en participant aux préparatifs de sa capture. Cet événement s'inscrit dans le contexte de l'arrestation du président vénézuélien et de son épouse par des militaires américains.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Gannon Van Dyke, sergent-chef de l'armée de terre américaine au moment des faits, a participé à l'opération de capture du président vénézuélien Nicolas Maduro et de son épouse dans la capitale du pays. Pendant les préparatifs de cette mission, il a effectué des paris sur la plateforme de prédiction en ligne Polymarket concernant la chute du dirigeant vénézuélien, ce qui lui a permis de réaliser des gains considérables. Le vendredi 18 décembre 2026, il a été reconnu coupable de fraude."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La capture de Nicolas Maduro et de son épouse par des militaires américains a eu lieu le 3 janvier 2026. La plateforme Polymarket est un site de prédictions en ligne permettant de miser sur des événements futurs."
+   },
+   {
+    "label": "La suite",
+    "texte": "Gannon Van Dyke connaîtra sa peine en juin 2027."
+   }
+  ],
+  "retenir": "Le militaire américain Gannon Van Dyke a été reconnu coupable de fraude le 18 décembre 2026 pour avoir parié sur la chute de Nicolas Maduro.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-un-militaire-du-commando-ayant-captur%C3%A9-maduro-reconnu-coupable-d-avoir-pari%C3%A9-sur-sa-chute"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://portwatch-vi.xyz",
+    "media": "portwatch-vi.xyz",
+    "nom": "portwatch-vi.xyz",
+    "titre": "GTA VI Now Playable at 30 FPS on Linux",
+    "en_tete": false
+   },
+   {
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "media": "weirdware.io",
+    "nom": "weirdware.io",
+    "titre": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "en_tete": true
+   }
+  ],
+  "titre": "Cyberpunk 2077 et GTA VI jouables sur Linux",
+  "bref": "Le jeu Cyberpunk 2077 atteint 70 images par seconde sur Linux avec un ordinateur portable MacBook M5 Max, tandis que GTA VI devient jouable à 30 images par seconde sur le même système d'exploitation. Ces performances illustrent les avancées de la compatibilité des jeux vidéo majeurs sur l'environnement Linux.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le jeu vidéo Cyberpunk 2077 est exécuté à 70 images par seconde sous Linux sur un ordinateur portable MacBook doté d'un processeur M5 Max. Parallèlement, le jeu GTA VI est rendu jouable à 30 images par seconde sur Linux."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles sources ne fournissent pas de détails sur le contexte technique précis de ces exécutions sur le système d'exploitation Linux."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de ces performances ou des développements futurs concernant la compatibilité de ces jeux."
+   }
+  ],
+  "retenir": "Cyberpunk 2077 atteint 70 images par seconde sur Linux avec un MacBook M5 Max, et GTA VI y est jouable à 30 images par seconde.",
+  "sources": [
+   {
+    "nom": "weirdware.io",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+   },
+   {
+    "nom": "portwatch-vi.xyz",
+    "url": "https://portwatch-vi.xyz/"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Tech",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/claude-formule-dizaines-milliers-hypotheses-biologiques-anthropic-paie-jusqua-100-millions-dollars-pour-les-verifier.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Claude a formulé des dizaines de milliers d’hypothèses biologiques : Anthropic paie jusqu’à 100 millions de dollars pour les vérifier",
+    "en_tete": false
+   },
+   {
+    "url": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Anthropic promet des millions aux biologistes pour prouver les hypothèses de Claude",
+    "en_tete": false
+   }
+  ],
+  "titre": "Anthropic propose 100 millions pour valider les hypothèses de Claude",
+  "bref": "L'entreprise Anthropic met à disposition jusqu'à 100 millions de dollars pour financer des biologistes chargés de vérifier en laboratoire des dizaines de milliers d'hypothèses de recherche formulées par son intelligence artificielle, Claude. Ces propositions ont été générées par les agents d'intelligence artificielle de l'entreprise sur une période de deux mois.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'entreprise Anthropic, fondée notamment par Dario et Daniela Amodei, a publié une liste d'hypothèses de recherche biologique élaborées par son intelligence artificielle nommée Claude. Pour inciter les scientifiques à les tester, Anthropic propose une enveloppe globale allant jusqu'à 100 millions de dollars destinée à financer les chercheurs en laboratoire."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas d'éléments de contexte particuliers concernant cette initiative, hormis le fait que les hypothèses biologiques ont été formulées par des agents d'intelligence artificielle sur une période de deux mois."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni les échéances relatives à ce financement."
+   }
+  ],
+  "retenir": "Anthropic met jusqu'à 100 millions de dollars à disposition des biologistes pour vérifier les hypothèses formulées par son intelligence artificielle Claude.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/claude-formule-dizaines-milliers-hypotheses-biologiques-anthropic-paie-jusqua-100-millions-dollars-pour-les-verifier.html"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "date": "2026-12-19",
+  "edition": "matin",
+  "publie_le": "2026-12-19T14:03:03+01:00",
+  "rubrique": "Tech",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://github.com/anthropics/rattle",
+    "media": "github.com",
+    "nom": "github.com",
+    "titre": "Anthropic's Rattle Language",
+    "en_tete": false
+   },
+   {
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+    "media": "modulovalue.com",
+    "nom": "modulovalue.com",
+    "titre": "Three bugs in Anthropic's verified Rattle parser",
+    "en_tete": false
+   }
+  ],
+  "titre": "Trois bogues découverts dans l'analyseur syntaxique Rattle",
+  "bref": "Trois bogues ont été identifiés dans l'analyseur syntaxique Rattle, un outil développé par l'entreprise d'intelligence artificielle Anthropic. Ces failles concernent le logiciel Rattle, dont le code source et le langage associé sont hébergés sur la plateforme GitHub.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Trois bogues distincts ont été mis en évidence dans l'analyseur syntaxique vérifié Rattle, un outil logiciel lié au langage Rattle publié par l'entreprise Anthropic."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'entreprise Anthropic, spécialisée dans l'intelligence artificielle, propose le langage et l'outil Rattle dont le code et le fonctionnement font l'objet de discussions et d'analyses techniques publiques."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas la suite des événements concernant la correction de ces bogues."
+   }
+  ],
+  "retenir": "Trois bogues ont été découverts en décembre 2026 dans l'analyseur syntaxique Rattle de l'entreprise Anthropic.",
+  "sources": [
+   {
+    "nom": "modulovalue.com",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+   },
+   {
+    "nom": "github.com",
+    "url": "https://github.com/anthropics/rattle"
    }
   ]
  }
