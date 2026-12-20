@@ -5638,13 +5638,20 @@
   "edition": "matin",
   "publie_le": "2026-12-18T14:44:22+01:00",
   "rubrique": "Politique européenne",
-  "score": 12,
+  "score": 18,
   "couverture": {
-   "medias": 3,
-   "articles": 4,
-   "premieres_positions": 3
+   "medias": 4,
+   "articles": 7,
+   "premieres_positions": 6
   },
   "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/20/nouvelle-attaque-ukrainienne-contre-le-pont-de-crimee",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Nouvelle attaque ukrainienne contre le pont de Crimée",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
     "media": "france24",
@@ -5660,6 +5667,13 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L'Ukraine revendique une nouvelle attaque \"massive\" sur le pont de Crimée",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -5671,6 +5685,13 @@
     "media": "rfi",
     "nom": "RFI",
     "titre": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
     "en_tete": true
    }
   ],
@@ -5705,7 +5726,7 @@
     "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-18T22:00:37+01:00"
+  "couverture_actualisee_le": "2026-12-20T21:30:22+01:00"
  },
  {
   "id": 78,
@@ -7465,11 +7486,11 @@
   "edition": "matin",
   "publie_le": "2026-12-20T14:09:30+01:00",
   "rubrique": "Politique française",
-  "score": 12,
+  "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "articles": 4,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -7484,6 +7505,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
     "en_tete": true
    },
    {
@@ -7524,7 +7552,8 @@
     "nom": "20 Minutes",
     "url": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-20T21:30:22+01:00"
  },
  {
   "id": 105,
@@ -7644,10 +7673,10 @@
   "edition": "matin",
   "publie_le": "2026-12-20T14:09:30+01:00",
   "rubrique": "Géopolitique",
-  "score": 12,
+  "score": 15,
   "couverture": {
-   "medias": 3,
-   "articles": 5,
+   "medias": 4,
+   "articles": 6,
    "premieres_positions": 3
   },
   "reprises": [
@@ -7677,6 +7706,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/videos/video/2026/12/20/les-images-des-tensions-lors-d-une-manifestation-pro-netanyahou-a-tel-aviv_6823740_1669088.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Les images des tensions lors d’une manifestation pro-Nétanyahou à Tel-Aviv",
     "en_tete": false
    },
    {
@@ -7717,7 +7753,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-20T21:30:22+01:00"
  },
  {
   "id": 108,
@@ -7725,10 +7762,10 @@
   "edition": "matin",
   "publie_le": "2026-12-20T14:09:30+01:00",
   "rubrique": "Géopolitique",
-  "score": 11,
+  "score": 14,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 4,
+   "articles": 4,
    "premieres_positions": 2
   },
   "reprises": [
@@ -7751,6 +7788,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Thaïlande : plus de 120 personnes originaires du Bangladesh et de Birmanie découvertes sur une île ; une enquête pour traite d’êtres humains ouverte",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/asie-pacifique/20261220-tha%C3%AFlande-122-migrants-d%C3%A9couverts-sur-une-%C3%AEle-inhabit%C3%A9e-une-enqu%C3%AAte-ouverte-pour-traite-d-%C3%AAtres-humains",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Thaïlande: 122 migrants découverts sur une île inhabitée, une enquête ouverte pour traite d'êtres humains",
     "en_tete": false
    }
   ],
@@ -7784,7 +7828,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-20T21:30:22+01:00"
  },
  {
   "id": 109,
@@ -7850,6 +7895,364 @@
    {
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "date": "2026-12-20",
+  "edition": "soir",
+  "publie_le": "2026-12-20T21:30:22+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/un-homme-porte-disparu-en-espagne-et-des-perturbations-en-france-apres-la-tempete-diane_8337780.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Un homme porté disparu en Espagne et des perturbations en France après le passage de la tempête Diane",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
+    "en_tete": true
+   }
+  ],
+  "titre": "Tempête Diane en Espagne : un disparu et des perturbations",
+  "bref": "La tempête Diane a frappé le nord de l'Espagne samedi 19 décembre 2026, provoquant des vents de plus de 100 km/h et de hautes vagues. Un homme est porté disparu au Pays basque et un autre a été blessé à Barcelone.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Samedi 19 décembre 2026, le phénomène météorologique connu sous le nom de tempête Diane a entraîné des vents dépassant 100 km/h et des vagues de plusieurs mètres dans certaines régions du nord de l'Espagne. Un homme est tombé dans la rivière Urumea à Saint-Sébastien, au Pays basque, en raison des mauvaises conditions météorologiques. Par ailleurs, une personne a été blessée devant la basilique de la Sagrada Familia à Barcelone, et la tempête a également causé des perturbations en France."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les sources fournies ne précisent pas d'éléments de contexte supplémentaires concernant la formation ou l'historique de la tempête Diane."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les recherches pour retrouver l'homme porté disparu à Saint-Sébastien ont été suspendues dimanche 20 décembre 2026 dans l'attente d'une amélioration de la météo. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "La tempête Diane a provoqué des vents de plus de 100 km/h et la disparition d'un homme dans la rivière Urumea le samedi 19 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/un-homme-porte-disparu-en-espagne-et-des-perturbations-en-france-apres-la-tempete-diane_8337780.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "date": "2026-12-20",
+  "edition": "soir",
+  "publie_le": "2026-12-20T21:30:22+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes russes et ukrainiennes : morts à Zaporijjia et pont endommagé",
+  "bref": "Des bombardements russes ont fait au moins quatre morts à Zaporijjia et blessé des personnes à Kiev. En réaction, une attaque ukrainienne a endommagé et interrompu le trafic sur le pont de Crimée.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 20 décembre 2026, des frappes russes ont fait au moins quatre morts et 65 blessés à Zaporijjia, dans le sud-est de l'Ukraine, selon le président ukrainien Volodymyr Zelensky. À Kiev, des attaques ont blessé deux personnes d'après le maire Vitali Klitschko. Parallèlement, l'armée ukrainienne a mené une attaque massive par drones contre le pont de Kertch en Crimée, interrompant le trafic ferroviaire selon un responsable russe."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces événements s'inscrivent dans le cadre de la guerre en cours entre l'Ukraine et la Russie, marquée par des bombardements aériens et des attaques de drones visant les infrastructures et les zones urbaines des deux belligérants."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Quatre personnes ont été tuées à Zaporijjia et le pont de Crimée a été endommagé par une attaque de drones ukrainiens le 20 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "date": "2026-12-20",
+  "edition": "soir",
+  "publie_le": "2026-12-20T21:30:22+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+    "en_tete": true
+   }
+  ],
+  "titre": "Projet d'attentat déjoué contre des politiques et des médias",
+  "bref": "Deux jeunes hommes ont été mis en examen et écroués pour un projet d'attentat terroriste ciblant des personnalités politiques et des médias. L'affaire a été officialisée par le ministre de l'Intérieur, Laurent Nuñez, et le Parquet national antiterroriste.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Deux jeunes individus âgés de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste. Ils sont soupçonnés d'avoir préparé des actions violentes visant des personnalités politiques, dont certaines issues de La France insoumise, ainsi que des médias. Selon le ministre de l'Intérieur Laurent Nuñez, l'un des suspects présente des références à l'ultradroite et au nazisme, et tous deux appartiendraient à la mouvance du nihilisme violent."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas d'éléments de contexte supplémentaires concernant cet événement."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de la procédure judiciaire."
+   }
+  ],
+  "retenir": "Deux jeunes de 17 et 18 ans ont été mis en examen et écroués pour un projet d'attentat déjoué visant des personnalités politiques et des médias.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias"
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "date": "2026-12-20",
+  "edition": "soir",
+  "publie_le": "2026-12-20T21:30:22+01:00",
+  "rubrique": "Politique française",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/disparitions/article/2026/12/20/jacques-peyrat-ancien-maire-de-nice-est-mort_6823746_3382.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Jacques Peyrat, ancien maire de Nice, est mort",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/mort-de-lancien-maire-de-nice-jacques-peyrat-a-lage-de-95-ans-20261220_GGH4ZRM5L5BNLDKZO36Q4CT7WA",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Mort de l’ancien maire de Nice Jacques Peyrat, à l’âge de 95 ans",
+    "en_tete": true
+   }
+  ],
+  "titre": "Décès de Jacques Peyrat, ancien maire de Nice et parlementaire",
+  "bref": "Jacques Peyrat, ancien avocat, député, sénateur et maire de Nice, est mort à l'âge de 95 ans. Il avait dirigé la ville de Nice entre 1995 et 2008.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Jacques Peyrat est mort à l'âge de 95 ans. Ancien légionnaire et avocat de formation, il a exercé les mandats de député, de sénateur et a été maire de Nice de 1995 à 2008."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Il avait débuté son parcours politique en étant proche de Jean-Marie Le Pen et avait été élu sous l'étiquette du parti Front national, avant de passer par la suite au Rassemblement pour la République (RPR)."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Jacques Peyrat est mort à l'âge de 95 ans le 20 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/20/jacques-peyrat-ancien-maire-de-nice-est-mort_6823746_3382.html"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/mort-de-lancien-maire-de-nice-jacques-peyrat-a-lage-de-95-ans-20261220_GGH4ZRM5L5BNLDKZO36Q4CT7WA/"
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "date": "2026-12-20",
+  "edition": "soir",
+  "publie_le": "2026-12-20T21:30:22+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Replay - Jean-Noël Barrot rencontre Yaïr Lapid en Israël",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "En visite en Israël, Jean-Noël Barrot appelle au \"retrait des forces israéliennes\" du Liban",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-%C3%A0-j%C3%A9rusalem-jean-no%C3%ABl-barrot-appelle-au-retrait-des-forces-isra%C3%A9liennes-du-liban",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Israël: à Jérusalem, Jean-Noël Barrot appelle au retrait des forces israéliennes du Liban",
+    "en_tete": true
+   }
+  ],
+  "titre": "Jean-Noël Barrot en Israël réclame le retrait du Liban",
+  "bref": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, a appelé au retrait des forces israéliennes du Liban lors d'une visite à Jérusalem le 20 décembre 2026. Il a également condamné la colonisation en Cisjordanie lors d'un point presse avec son homologue israélien, Yaïr Lapid.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 20 décembre 2026 à Jérusalem, le ministre français des Affaires étrangères Jean-Noël Barrot a appelé au retrait des forces israéliennes du sud du Liban lors d'un point presse avec son homologue israélien Yaïr Lapid. Il a aussi condamné la progression de la colonisation en Cisjordanie occupée. De son côté, Yaïr Lapid a qualifié d'erreur la reconnaissance française mentionnée dans les sources."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette visite s'inscrit dans un contexte de relations dégradées entre Paris et le gouvernement israélien précédent. Le déplacement intervient après l'arrivée au pouvoir de Gadi Eisenkot, la France espérant profiter de cette nouvelle séquence politique pour rétablir un dialogue plus étroit avec Israël et relancer la coopération diplomatique et régionale."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de cette visite ni les décisions concrètes qui en découleront."
+   }
+  ],
+  "retenir": "Le ministre français des Affaires étrangères Jean-Noël Barrot a demandé le retrait des forces israéliennes du Liban le 20 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-%C3%A0-j%C3%A9rusalem-jean-no%C3%ABl-barrot-appelle-au-retrait-des-forces-isra%C3%A9liennes-du-liban"
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "date": "2026-12-20",
+  "edition": "soir",
+  "publie_le": "2026-12-20T21:30:22+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/les-etats-unis-pointent-la-russie-apres-l-explosion-d-une-usine-d-armement-en-serbie_8337576.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les États-Unis pointent la Russie après l'explosion d'une usine d'armement en Serbie",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Les renseignements américains attribuent à la Russie les explosions dans une usine d’armement en Serbie, qui ont fait 16 morts et 1700 blessés",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Explosion en Serbie: les renseignements américains pointent Moscou du doigt, selon le New York Times",
+    "en_tete": false
+   }
+  ],
+  "titre": "Explosion en Serbie : les États-Unis pointent la Russie",
+  "bref": "Le renseignement américain attribue aux services secrets russes l'explosion d'un site d'armement en Serbie survenue le 12 décembre 2026. Cette déflagration a provoqué la mort de 16 personnes et dévasté une localité près de Belgrade.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Selon les informations rapportées par le journal américain The New York Times le 19 décembre 2026 et relayées par les services de renseignement américains, les services secrets russes seraient à l'origine de l'explosion d'une usine d'armement en Serbie survenue le 12 décembre 2026. L'incident a fait 16 morts et 1 700 blessés, tout en dévastant une localité située près de la capitale serbe, Belgrade. Les causes exactes de la déflagration ne sont pas encore formellement établies."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette accusation des services de renseignement américains intervient exactement une semaine avant l'élection d'un nouveau président en Serbie. Les articles ne précisent pas d'autres éléments de contexte politique ou géopolitique."
+   },
+   {
+    "label": "La suite",
+    "texte": "Pour lever le voile sur l'incident et déterminer les causes de l'explosion, les autorités de Belgrade ont sollicité une aide internationale afin de mener l'enquête. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "L'explosion d'une usine d'armement en Serbie le 12 décembre 2026 a fait 16 morts et 1 700 blessés, les renseignements américains estimant que les services secrets russes en sont à l'origine.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/les-etats-unis-pointent-la-russie-apres-l-explosion-d-une-usine-d-armement-en-serbie_8337576.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times"
    }
   ]
  }
