@@ -8471,11 +8471,11 @@
   "edition": "matin",
   "publie_le": "2026-12-21T17:45:36+01:00",
   "rubrique": "Politique française",
-  "score": 11,
+  "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 3,
-   "premieres_positions": 2
+   "articles": 5,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -8486,11 +8486,25 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261221-france-que-sait-on-du-projet-d-attentat-d%C3%A9jou%C3%A9-et-des-deux-adolescents-mis-en-examen",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Deux jeunes mis en examen pour un projet d'attentat visant notamment des personnalités de LFI",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+    "en_tete": true
    },
    {
     "url": "https://rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
@@ -8530,7 +8544,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T00:30:09+01:00"
  },
  {
   "id": 120,
@@ -8538,11 +8553,11 @@
   "edition": "matin",
   "publie_le": "2026-12-21T17:45:36+01:00",
   "rubrique": "Politique française",
-  "score": 6,
+  "score": 18,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 0
+   "medias": 5,
+   "articles": 7,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -8553,11 +8568,46 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ?",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
     "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Au Liban, Emmanuel Macron appelle au déploiement d'une «nouvelle mission multinationale» après la Finul",
+    "en_tete": true
    }
   ],
   "titre": "Emmanuel Macron au Liban pour son dernier Noël présidentiel",
@@ -8586,7 +8636,8 @@
     "nom": "20 Minutes",
     "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T00:30:09+01:00"
  },
  {
   "id": 121,
@@ -8671,7 +8722,7 @@
   "score": 16,
   "couverture": {
    "medias": 5,
-   "articles": 6,
+   "articles": 7,
    "premieres_positions": 1
   },
   "reprises": [
@@ -8701,6 +8752,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Le chef de mission de Médecins sans frontières pour la Palestine \"espère\" que la visite de Jean-Noël Barrot à Gaza \"va dépasser le stade du symbole\"",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
     "en_tete": false
    },
    {
@@ -8749,7 +8807,7 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-la-porte-de-gaza-est-ouverte-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-en-territoire-palestinien"
    }
   ],
-  "couverture_actualisee_le": "2026-12-21T17:45:36+01:00"
+  "couverture_actualisee_le": "2026-12-22T00:30:09+01:00"
  },
  {
   "id": 123,
@@ -8757,13 +8815,20 @@
   "edition": "matin",
   "publie_le": "2026-12-21T17:45:36+01:00",
   "rubrique": "Géopolitique",
-  "score": 10,
+  "score": 11,
   "couverture": {
    "medias": 3,
-   "articles": 3,
-   "premieres_positions": 1
+   "articles": 4,
+   "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le fils du maréchal Haftar prend la tête de l'armée libyenne",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam",
     "media": "france24",
@@ -8816,7 +8881,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T00:30:09+01:00"
  },
  {
   "id": 124,
@@ -8949,6 +9015,434 @@
    {
     "nom": "ZDNet",
     "url": "https://www.zdnet.fr/actualites/cyberattaque-au-credit-mutuel-arkea-pourquoi-le-parquet-de-paris-retropedale-sur-les-220-millions-deuros-voles-510632.htm#xtor=RSS-1"
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T00:30:09+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261221-pologne-quatre-hommes-arr%C3%AAt%C3%A9s-sabotages-pr%C3%A9sum%C3%A9s-compte-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Pologne : quatre hommes arrêtés pour des actes de sabotage présumés pour le compte de la Russie",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261221-pologne-quatre-hommes-soup%C3%A7onn%C3%A9s-d-actes-de-sabotage-pour-le-compte-de-la-russie-arr%C3%AAt%C3%A9s",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Pologne: quatre hommes soupçonnés d'actes de sabotage pour le compte de la Russie arrêtés",
+    "en_tete": true
+   }
+  ],
+  "titre": "Quatre arrestations en Pologne pour des sabotages russes présumés",
+  "bref": "Quatre ressortissants polonais ont été arrêtés par les services de sécurité polonais, soupçonnés d'avoir préparé ou commis des actes de sabotage pour le compte du renseignement militaire russe en Pologne et en Lettonie. Ils sont notamment mis en cause dans l'incendie d'un bâtiment pro-ukrainien et un projet d'attaque contre un entrepôt militaire destiné à l'Ukraine.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 21 décembre 2026, les services de sécurité de Varsovie, capitale de la Pologne, ont annoncé l'arrestation de quatre hommes de nationalité polonaise. Ces individus sont soupçonnés d'agir pour le compte des services de renseignement militaire de la Russie. Ils sont mis en cause dans l'incendie d'un bâtiment appartenant à une organisation pro-ukrainienne situé en Lettonie, ainsi que dans la préparation d'une attaque visant un entrepôt de matériel destiné à l'armée ukrainienne."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces arrestations s'inscrivent dans un climat de tensions géopolitiques accrues impliquant la Russie, l'Ukraine et plusieurs pays de l'Union européenne et de l'OTAN frontaliers ou proches de la zone de conflit, comme la Pologne et la Lettonie, qui apportent un soutien logistique et matériel à l'Ukraine."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites judiciaires, les dates de procès ni les décisions ultérieures des autorités."
+   }
+  ],
+  "retenir": "Quatre Polonais ont été arrêtés le 21 décembre 2026 pour des projets de sabotage liés à la Russie.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261221-pologne-quatre-hommes-arr%C3%AAt%C3%A9s-sabotages-pr%C3%A9sum%C3%A9s-compte-russie"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261221-pologne-quatre-hommes-soup%C3%A7onn%C3%A9s-d-actes-de-sabotage-pour-le-compte-de-la-russie-arr%C3%AAt%C3%A9s"
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T00:30:09+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/21/le-premier-ministre-du-groenland-setait-prepare-a-une-possible-capture-par-les-etats-unis",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Le Premier ministre du Groenland s'était préparé à une possible capture par les États-Unis",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261221-groenland-pr%C3%A9par%C3%A9-%C3%A0-tous-les-sc%C3%A9narios-le-premier-ministre-a-anticip%C3%A9-son-%C3%A9ventuelle-capture-par-les-%C3%A9tats-unis",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Groenland: «préparé à tous les scénarios», le Premier ministre a anticipé son éventuelle capture par les États-Unis",
+    "en_tete": true
+   }
+  ],
+  "titre": "Le Premier ministre du Groenland paré à une capture par les États-Unis",
+  "bref": "Le Premier ministre du Groenland, Jens-Frederik Nielsen, a déclaré le 21 décembre 2026 s'être préparé à tous les scénarios, y compris son enlèvement par les États-Unis. Cette démarche fait suite aux convoitises exprimées par le président américain Donald Trump sur ce territoire autonome danois.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans une interview diffusée le 21 décembre 2026 par la télévision publique danoise, le Premier ministre du Groenland, Jens-Frederik Nielsen, a indiqué que son gouvernement avait anticipé l'éventualité de sa capture par les États-Unis. Il a cité en référence la capture de Nicolas Maduro. Cette déclaration intervient sur fond d'inquiétudes suscitées par les propos de Donald Trump."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le président américain Donald Trump a affirmé que Washington avait besoin du Groenland, un territoire autonome du Danemark et allié de l'Organisation du traité de l'Atlantique nord (OTAN), pour des raisons stratégiques. Ces déclarations ont provoqué des mois de tensions diplomatiques avec le Danemark ainsi que des préoccupations en Europe."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 21 décembre 2026, le Premier ministre groenlandais Jens-Frederik Nielsen a affirmé s'être préparé à une éventuelle capture par les États-Unis.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261221-groenland-pr%C3%A9par%C3%A9-%C3%A0-tous-les-sc%C3%A9narios-le-premier-ministre-a-anticip%C3%A9-son-%C3%A9ventuelle-capture-par-les-%C3%A9tats-unis"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/21/le-premier-ministre-du-groenland-setait-prepare-a-une-possible-capture-par-les-etats-unis"
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T00:30:09+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/21/serbie-eurojust-va-aider-a-enqueter-sur-lexplosion-meurtriere-dune-usine-de-munitions",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Serbie : Eurojust va aider à enquêter sur l'explosion meurtrière d'une usine de munitions",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Explosion d'une usine en Serbie: une équipe d'experts européens sur place pour aider sur l'enquête",
+    "en_tete": true
+   }
+  ],
+  "titre": "Explosion en Serbie : une équipe d'experts européens en quête",
+  "bref": "Une explosion survenue le 12 décembre 2026 dans une usine d'armement en Serbie a entraîné la mort de 16 personnes et plus de 1 700 blessés. Une équipe d'experts européens est arrivée sur place le 21 décembre 2026 pour assister la justice serbe dans l'enquête.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 12 décembre 2026, peu après 3 heures du matin, une explosion s'est produite à l'usine de munitions et d'armement Prva Iskra, située à Barič, au sud-ouest de Belgrade, la capitale de la Serbie. La catastrophe a causé la mort de 16 personnes, fait plus de 1 700 blessés et nécessité l'évacuation de milliers d'habitants. L'enquête judiciaire serbe prend une dimension internationale avec l'arrivée, le 21 décembre 2026, d'une équipe d'experts européens mandatée par Eurojust, l'agence de l'Union européenne pour la coopération judiciaire en matière pénale. Par ailleurs, la Russie a demandé à participer à cette enquête."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'usine Prva Iskra est un site de production d'armement et de munitions implanté à Barič en Serbie. L'ampleur de la catastrophe a provoqué des dégâts importants et l'évacuation de milliers de riverains."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites détaillées de l'enquête, si ce n'est l'intervention des enquêteurs européens arrivés le 21 décembre 2026 pour aider la justice serbe."
+   }
+  ],
+  "retenir": "L'explosion de l'usine Prva Iskra le 12 décembre 2026 a fait 16 morts et plus de 1 700 blessés, entraînant l'intervention d'experts européens pour aider la justice serbe.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/21/serbie-eurojust-va-aider-a-enqueter-sur-lexplosion-meurtriere-dune-usine-de-munitions"
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T00:30:09+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "EN DIRECT Présidentielle 2027 : Après l'accord avec LFI, Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes...",
+    "en_tete": false
+   },
+   {
+    "url": "https://20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Amine Kessaci quitte ses fonctions de porte-parole des Écologistes, après l’accord avec LFI",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+    "en_tete": true
+   }
+  ],
+  "titre": "Amine Kessaci quitte Les Écologistes après l'accord avec LFI",
+  "bref": "Amine Kessaci a annoncé le 21 décembre 2025 son départ de ses fonctions de porte-parole du parti politique Les Écologistes. Il justifie sa décision par son désaccord avec l'alliance conclue entre son parti et La France insoumise en vue de l'élection présidentielle de 2027.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Amine Kessaci, militant anti-narcotrafic et figure marseillaise, a quitté son poste de porte-parole des Écologistes le 21 décembre 2025. Il a déclaré qu'il préférait renoncer à sa fonction plutôt qu'à ses convictions, tout en précisant qu'il respectait la décision collective du parti mais ne pouvait ni la partager ni l'incarner. Un autre cadre du mouvement a également annoncé son départ."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette démission fait suite à l'accord politique conclu entre Les Écologistes et La France insoumise, menée par Jean-Luc Mélenchon, dans la perspective de l'élection présidentielle de 2027."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de cet événement."
+   }
+  ],
+  "retenir": "Amine Kessaci a quitté ses fonctions de porte-parole des Écologistes le 21 décembre 2025 pour refuser l'accord avec La France insoumise.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T00:30:09+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Egyptian music legend Mohamed Mounir dies at 72",
+    "en_tete": false
+   },
+   {
+    "url": "https://courrierinternational.com/article/culture-mort-de-mohamed-mounir-de-la-nubie-jusqu-en-haut-de-l-affiche-de-la-chanson-egyptienne_296971",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Mort de Mohamed Mounir, de la Nubie jusqu’en haut de l’affiche de la chanson égyptienne",
+    "en_tete": false
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "King of Egyptian pop Mohamed Mounir dies aged 72",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/musique/20261221-ic%C3%B4ne-de-la-pop-%C3%A9gyptienne-el-king-mohamed-mounir-est-mort-%C3%A0-l-%C3%A2ge-de-72-ans",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Icône de la pop égyptienne, «El-King» Mohamed Mounir est mort à l'âge de 72 ans",
+    "en_tete": false
+   }
+  ],
+  "titre": "Décès à 72 ans de Mohamed Mounir, icône de la pop égyptienne",
+  "bref": "Le chanteur égyptien Mohamed Mounir est décédé le lundi 21 décembre 2026 à l'âge de 72 ans. Il était l'un des artistes les plus influents du monde arabe grâce à sa fusion de mélodies nubiennes et de musiques contemporaines.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Mohamed Mounir, surnommé « El-King » ou « El Malik », est mort le lundi 21 décembre 2026 à l'âge de 72 ans. Le ministère égyptien de la Culture a salué sa mémoire dans un communiqué officiel."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Mohamed Mounir était une icône engagée de la pop égyptienne dont la voix et la musique, mêlant rythmes nubiens, pop, jazz et reggae, avaient trouvé un écho au Moyen-Orient, en Afrique du Nord et au-delà. Il avait notamment interprété la musique du film Le Destin du réalisateur Youssef Chahine."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le chanteur égyptien Mohamed Mounir est mort le 21 décembre 2026 à l'âge de 72 ans.",
+  "sources": [
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/musique/20261221-ic%C3%B4ne-de-la-pop-%C3%A9gyptienne-el-king-mohamed-mounir-est-mort-%C3%A0-l-%C3%A2ge-de-72-ans"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T00:30:09+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+    "en_tete": false
+   }
+  ],
+  "titre": "Le Congrès américain restreint l'exportation de puces informatiques",
+  "bref": "Le Congrès américain a adopté le 21 décembre 2026 un projet de loi restreignant l'exportation de puces informatiques. Cette décision suscite des critiques de l'Union européenne et l'engagement de la Chine à répliquer.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Congrès des États-Unis a voté le 21 décembre 2026 un texte limitant l'exportation de puces informatiques, notamment les plus avancées indispensables à l'intelligence artificielle. En réaction, la Chine a promis une réponse vigoureuse, tandis que l'Union européenne a exprimé ses regrets face à cette mesure qui ravive les tensions commerciales entre les deux premières économies mondiales."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces restrictions interviennent dans le cadre d'une compétition mondiale accrue autour de l'intelligence artificielle et des technologies de pointe, opposant principalement les États-Unis et la Chine."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le projet de loi adopté par les parlementaires doit encore être promulgué par le président des États-Unis, Donald Trump."
+   }
+  ],
+  "retenir": "Le projet de loi adopté le 21 décembre 2026 par le Congrès américain doit encore être promulgué par Donald Trump.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure"
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T00:30:09+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
+    "en_tete": true
+   }
+  ],
+  "titre": "Cyberattaques contre des médias et la Commission de la carte",
+  "bref": "Plusieurs cyberattaques ont visé des médias en ligne ainsi que la Commission de la carte de presse, entraînant la divulgation d'informations personnelles de milliers de journalistes. Le parquet de Paris a ouvert une enquête suite à ces piratages revendiqués par un hackeur.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Plusieurs cyberattaques ont été menées contre des médias en ligne, d'abord contre le média Les Jours, puis contre Le Journal du dimanche (JDD), dont la base de données abonnés semble avoir été extraite. L'organisme de la Commission de la carte de presse a également été piraté et un hackeur a revendiqué la fuite des informations personnelles de milliers de journalistes, incluant les noms, prénoms, numéros de téléphone, photographies, adresses postales et pseudonymes. La Commission de la carte de presse est l'organisme qui délivre chaque année plus de 35 000 cartes de presse. Le parquet de Paris a ouvert une enquête."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le média Les Jours est connu pour sa critique du système Bolloré, tandis que le JDD est la propriété du même groupe. Les articles ne précisent pas d'autre contexte."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le parquet de Paris a ouvert une enquête à la suite de la cyberattaque et de la divulgation des données personnelles de journalistes enregistrés auprès de la Commission de la carte de presse.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html"
    }
   ]
  }
