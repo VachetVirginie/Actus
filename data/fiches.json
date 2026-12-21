@@ -5641,7 +5641,7 @@
   "score": 18,
   "couverture": {
    "medias": 4,
-   "articles": 7,
+   "articles": 8,
    "premieres_positions": 6
   },
   "reprises": [
@@ -5651,6 +5651,13 @@
     "nom": "Euronews",
     "titre": "Nouvelle attaque ukrainienne contre le pont de Crimée",
     "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/21/le-trafic-suspendu-sur-le-pont-de-crimee-apres-une-nouvelle-attaque-ukrainienne",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Le trafic suspendu sur le pont de Crimée après une nouvelle attaque ukrainienne",
+    "en_tete": false
    },
    {
     "url": "https://france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
@@ -5726,7 +5733,7 @@
     "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-20T21:30:22+01:00"
+  "couverture_actualisee_le": "2026-12-21T17:45:36+01:00"
  },
  {
   "id": 78,
@@ -8016,11 +8023,11 @@
   "edition": "soir",
   "publie_le": "2026-12-20T21:30:22+01:00",
   "rubrique": "Politique française",
-  "score": 8,
+  "score": 9,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "articles": 4,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -8031,11 +8038,25 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261221-france-que-sait-on-du-projet-d-attentat-d%C3%A9jou%C3%A9-et-des-deux-adolescents-mis-en-examen",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/un-attentat-dejoue-des-politiques-vises_8338353.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Un attentat déjoué, des politiques visés",
+    "en_tete": false
    }
   ],
   "titre": "Projet d'attentat déjoué contre des politiques et des médias",
@@ -8064,7 +8085,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-21T17:45:36+01:00"
  },
  {
   "id": 113,
@@ -8253,6 +8275,680 @@
    {
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times"
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Écologie",
+  "score": 15,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/21/islande-deux-ours-polaires-venus-de-la-banquise-abattus-apres-une-vaste-operation-de-reche",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Islande : deux ours polaires venus de la banquise abattus après une vaste opération de recherche",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/environnement/biodiversite/animaux/des-predateurs-feroces-et-imprevisibles-que-nous-connaissons-mal-en-islande-deux-ours-polaires-abattus-a-l-issue-d-une-vaste-operation_8338589.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Des prédateurs féroces et imprévisibles, que nous connaissons mal\" : en Islande, deux ours polaires abattus à l'issue d'une vaste opération",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/environnement/20261221-islande-deux-ours-polaires-abattus-%C3%A0-l-issue-d-une-vaste-op%C3%A9ration-dans-le-nord-du-pays",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Islande: deux ours polaires abattus à l'issue d'une vaste opération dans le nord du pays",
+    "en_tete": true
+   }
+  ],
+  "titre": "Deux ours polaires abattus en Islande près d'une ferme",
+  "bref": "Deux ours polaires, probablement une femelle et son petit, ont été abattus dans le nord de l'Islande après avoir été repérés près d'une exploitation agricole. L'île n'abrite pas de population indigène de cette espèce, classée comme vulnérable par l'Union internationale pour la conservation de la nature.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Deux ours polaires ont été abattus en décembre 2026 dans le nord de l'Islande à l'issue d'une vaste opération menée près d'une ferme, impliquant notamment un hélicoptère, des drones et des caméras thermiques."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'ours polaire est une espèce protégée en Islande, mais la législation locale autorise son abattage s'il représente un danger direct pour les personnes ou pour le bétail. Ces animaux parviennent parfois sur les côtes islandaises en dérivant sur des blocs de glace de mer."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cet événement."
+   }
+  ],
+  "retenir": "Deux ours polaires ont été abattus en décembre 2026 dans le nord de l'Islande lors d'une vaste opération mobilisant des drones et un hélicoptère.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/des-predateurs-feroces-et-imprevisibles-que-nous-connaissons-mal-en-islande-deux-ours-polaires-abattus-a-l-issue-d-une-vaste-operation_8338589.html#xtor=RSS-3-%5Benvironnement%5D"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/environnement/20261221-islande-deux-ours-polaires-abattus-%C3%A0-l-issue-d-une-vaste-op%C3%A9ration-dans-le-nord-du-pays"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-21T17:45:36+01:00"
+ },
+ {
+  "id": 117,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'Indonésie tente de déclencher des pluies artificielles en mer pour tenter de limiter les inondations en cours dans le pays",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
+    "en_tete": true
+   }
+  ],
+  "titre": "Pluies artificielles en Indonésie pour limiter les inondations",
+  "bref": "L'Indonésie procède à un ensemencement des nuages en mer au-dessus de Sumatra et de Java afin de limiter les inondations en cours. Cette opération intervient alors que des millions d'Indonésiens s'apprêtent à voyager pour les fêtes de fin d'année.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les autorités indonésiennes déclenchent artificiellement des pluies en mer au-dessus des îles de Sumatra et de Java pour tenter de limiter les inondations qui touchent le pays. Des experts expriment des divisions quant à l'efficacité réelle de l'ensemencement des nuages et s'interrogent sur la justification financière de telles opérations."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette intervention météorologique est mise en place alors que des millions d'habitants s'apprêtent à voyager pour les fêtes, dans un pays régulièrement confronté à des perturbations liées à des conditions climatiques extrêmes."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "En décembre 2026, l'Indonésie utilise l'ensemencement des nuages en mer pour tenter de limiter les inondations.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/21/serbie-lancien-premier-ministre-milos-vucevic-arrete-pour-des-faits-presumes-de-corruption",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Serbie : l'ancien Premier ministre Miloš Vučević arrêté pour des faits présumés de corruption",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261221-serbie-l-ancien-premier-ministre-et-huit-autres-personnes-arr%C3%AAt%C3%A9s-pour-corruptions",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Serbie: l'ancien Premier ministre et huit autres personnes arrêtés pour corruption",
+    "en_tete": true
+   }
+  ],
+  "titre": "Arrestation en Serbie de l'ancien Premier ministre Miloš Vučević",
+  "bref": "L'ancien Premier ministre serbe Miloš Vučević et huit autres personnes ont été arrêtés pour des faits présumés de corruption. Ils sont soupçonnés de détournement de fonds publics dans le cadre d'opérations immobilières.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Miloš Vučević, ancien Premier ministre et proche allié de l'ancien dirigeant Aleksandar Vucic, a été arrêté le lundi 21 décembre 2026 avec huit autres personnes. Il est soupçonné d'avoir détourné des fonds publics lors d'opérations immobilières menées lorsqu'il était maire de la ville de Novi Sad entre 2012 et 2022."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces arrestations surviennent un peu moins de deux mois après la victoire de la liste étudiante lors des élections législatives en Serbie."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "L'ancien Premier ministre serbe Miloš Vučević a été arrêté le 21 décembre 2026 pour des faits présumés de corruption.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261221-serbie-l-ancien-premier-ministre-et-huit-autres-personnes-arr%C3%AAt%C3%A9s-pour-corruptions"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/21/serbie-lancien-premier-ministre-milos-vucevic-arrete-pour-des-faits-presumes-de-corruption"
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Politique française",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261221-france-deux-adolescents-%C3%A9crou%C3%A9s-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "France : Deux adolescents écroués pour un projet \"terroriste\" visant notamment le siège de LFI",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Deux jeunes mis en examen pour un projet d'attentat visant notamment des personnalités de LFI",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
+    "en_tete": true
+   }
+  ],
+  "titre": "Projet d'attentat contre LFI : deux jeunes mis en examen à Paris",
+  "bref": "Deux adolescents de 17 et 18 ans ont été mis en examen et écroués pour un projet d'attentat terroriste visant notamment le siège parisien du parti politique La France insoumise. Le Parquet national antiterroriste a ouvert une enquête préliminaire le 17 septembre 2026 concernant ces faits.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Deux jeunes hommes âgés de 17 et 18 ans ont été mis en examen et placés en détention provisoire pour association de malfaiteurs terroriste. Ils sont soupçonnés d'avoir élaboré un projet d'action violente visant plusieurs cibles, dont le siège parisien de La France insoumise et des personnalités de ce parti. Le ministre de l'Intérieur a salué une action déjouée et a estimé que les suspects relèvent de la mouvance du « nihilisme violent », située entre l'ultradroite et l'organisation État islamique. Selon Olivier Christen, procureur national antiterroriste, leur passage à l'acte n'était pas imminent mais envisageable à court terme."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas d'éléments de contexte supplémentaires concernant cet événement."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de la procédure judiciaire ni les échéances à venir."
+   }
+  ],
+  "retenir": "Le Parquet national antiterroriste a ouvert une enquête préliminaire le 17 septembre 2026, conduisant à la mise en examen et à l'écrouement de deux adolescents pour un projet d'attentat.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-deux-adolescents-%C3%A9crou%C3%A9s-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi"
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Politique française",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
+    "en_tete": false
+   }
+  ],
+  "titre": "Emmanuel Macron au Liban pour son dernier Noël présidentiel",
+  "bref": "Emmanuel Macron est attendu le 21 décembre 2026 au Liban afin de célébrer le traditionnel Noël des troupes auprès du contingent français. Il effectue ce déplacement alors qu'il s'agit de son dernier Noël en tant que président de la République française.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président français Emmanuel Macron se rend au Liban pour passer Noël auprès du contingent français de la Force intérimaire des Nations unies au Liban (Finul)."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette visite intervient alors que la mission de la Force intérimaire des Nations unies au Liban s'apprête à réduire sa présence dans le pays, tandis que Paris défend un maintien temporaire des casques bleus dans une région sous haute tension."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de ce déplacement."
+   }
+  ],
+  "retenir": "Emmanuel Macron est attendu le 21 décembre 2026 au Liban pour son dernier Noël de président auprès des troupes.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "🔴 Israël nomme pour la première fois un ambassadeur au Maroc, après une mesure similaire de Rabat",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/israel/israel-nomme-pour-la-premiere-fois-un-ambassadeur-au-maroc_8338619.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Israël nomme pour la première fois un ambassadeur au Maroc",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Israël nomme son premier ambassadeur au Maroc, après une mesure similaire de Rabat",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261221-six-ans-apr%C3%A8s-la-normalisation-de-leurs-relations-isra%C3%ABl-nomme-son-premier-ambassadeur-au-maroc",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Six ans après la normalisation de leurs relations, Israël nomme son premier ambassadeur au Maroc",
+    "en_tete": true
+   }
+  ],
+  "titre": "Israël nomme pour la première fois un ambassadeur au Maroc",
+  "bref": "Israël a nommé lundi 21 décembre 2026 Meir Cohen comme son tout premier ambassadeur au Maroc. Cette décision survient une semaine après une mesure similaire prise par le royaume chérifien.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le chef de la diplomatie israélienne, Yaïr Lapid, a annoncé la nomination de Meir Cohen, ancien ministre et natif du Maroc, au poste d'ambassadeur à Rabat. Cette décision intervient une semaine après la nomination par le roi du Maroc Mohammed VI de Zineb Bentahila comme première ambassadrice du Maroc dans l'État hébreu."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces nominations s'inscrivent dans le cadre du rapprochement diplomatique entre Israël et le Maroc, amorcé six ans plus tôt en 2020 sous l'égide des États-Unis, qui a conduit à la normalisation de leurs relations."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le futur ambassadeur israélien Meir Cohen prendra ses fonctions à Rabat à la mi-2027."
+   }
+  ],
+  "retenir": "Meir Cohen prendra ses fonctions d'ambassadeur d'Israël au Maroc à la mi-2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/israel/israel-nomme-pour-la-premiere-fois-un-ambassadeur-au-maroc_8338619.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc"
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Géopolitique",
+  "score": 16,
+  "couverture": {
+   "medias": 5,
+   "articles": 6,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/diplomatie-la-porte-de-gaza-s-est-ouverte-jean-noel-barrot-en-visite-symbolique-dans-l-enclave_297103",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "“La porte de Gaza s’est ouverte” : Jean-Noël Barrot en visite symbolique dans l’enclave",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261221-la-porte-de-gaza-est-ouverte-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-en-territoire-palestinien",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "\"La porte de Gaza est ouverte\" : Jean-Noël Barrot entre brièvement en territoire palestinien",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Jean-Noël Barrot : “Je viens d’entrer à Gaza, en territoire palestinien”",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/israel-palestine/le-chef-de-mission-de-medecins-sans-frontieres-pour-la-palestine-espere-que-la-visite-de-jean-noel-barrot-a-gaza-va-depasser-le-stade-du-symbole_8338766.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le chef de mission de Médecins sans frontières pour la Palestine \"espère\" que la visite de Jean-Noël Barrot à Gaza \"va dépasser le stade du symbole\"",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/21/gaza-la-declaration-de-jean-noel-barrot-entre-symboliquement-dans-le-territoire-palestinien_6824069_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "VIDEO Jean-Noël Barrot s’exprimé après être entré « symboliquement » à Gaza",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Gaza: Jean-Noël Barrot dit être entré «symboliquement» dans l'enclave, une première depuis le début de la guerre",
+    "en_tete": false
+   }
+  ],
+  "titre": "Jean-Noël Barrot entre brièvement à Gaza le 21 décembre",
+  "bref": "Le ministre des Affaires étrangères français, Jean-Noël Barrot, est entré brièvement et symboliquement dans la bande de Gaza le 21 décembre 2026. Il s'agit de la première visite d'un chef de la diplomatie française dans ce territoire palestinien depuis le début de la guerre.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 21 décembre 2026, Jean-Noël Barrot s'est rendu brièvement à Gaza pour y acheminer de l'aide humanitaire. Il a qualifié d'insupportable la poursuite des bombardements israéliens et a dénoncé la persistance des entraves à l'aide humanitaire, tout en annonçant le passage de sept camions d'aide bloqués depuis près de deux ans par les autorités israéliennes et l'acheminement de 90 tonnes d'aides."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Jean-Noël Barrot était en visite en Israël depuis le samedi 19 décembre 2026 afin de relancer des relations fortement détériorées."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Jean-Noël Barrot est entré le 21 décembre 2026 à Gaza, devenant le premier ministre des Affaires étrangères français à s'y rendre depuis le début de la guerre.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/video/2026/12/21/gaza-la-declaration-de-jean-noel-barrot-entre-symboliquement-dans-le-territoire-palestinien_6824069_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-la-porte-de-gaza-est-ouverte-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-en-territoire-palestinien"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-21T17:45:36+01:00"
+ },
+ {
+  "id": 123,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Libye, le fils du maréchal Haftar choisi pour reprendre les rênes de l'Armée nationale libyenne",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Libye, Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l’armée",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
+    "en_tete": false
+   }
+  ],
+  "titre": "Saddam Haftar succède à son père à l'Armée nationale libyenne",
+  "bref": "Saddam Haftar a été désigné le 21 décembre 2026 par le Parlement pour succéder à son père, le maréchal Khalifa Haftar, à la tête de l'Armée nationale libyenne. Il prend ainsi la direction de la faction armée qui contrôle l'est et le sud du pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Parlement libyen a choisi Saddam Haftar pour prendre la tête de l'Armée nationale libyenne, en remplacement de son père, le maréchal Khalifa Haftar, lors d'un vote le lundi 21 décembre 2026. Cette désignation intervient après plusieurs années d'ascension politique et militaire de Saddam Haftar, qui avait notamment effectué des déplacements diplomatiques pour représenter son père."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Libye est divisée en deux depuis la chute du régime de Mouammar Khadafi en 2011. Le maréchal Khalifa Haftar régnait sur l'est et le sud du pays depuis une dizaine d'années, tandis que l'Armée nationale libyenne s'oppose au gouvernement de Tripoli, qui est quant à lui reconnu par l'Organisation des Nations unies."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites immédiates de cette succession."
+   }
+  ],
+  "retenir": "Saddam Haftar a été désigné le 21 décembre 2026 par le Parlement pour succéder à son père à la tête de l'Armée nationale libyenne.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e"
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Tech",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/meta-veut-utiliser-les-donnees-de-muse-lagent-ia-qui-cartonne-pour-faire-de-la-pub.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Meta veut utiliser les données de Muse, l’agent IA qui cartonne, pour faire de la pub",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Meta met son agent IA Muse au service de la publicité ciblée",
+    "en_tete": true
+   },
+   {
+    "url": "https://schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "media": "schneier.com",
+    "nom": "www.schneier.com",
+    "titre": "Meta Spies on Muse Conversations",
+    "en_tete": true
+   }
+  ],
+  "titre": "Meta connecte son agent IA Muse à la publicité ciblée",
+  "bref": "L'entreprise Meta a dévoilé le 18 décembre 2026 un connecteur optionnel permettant à son agent conversationnel intelligent Muse de partager des résumés de centres d'intérêt. Ces données serviront à personnaliser les publicités affichées sur les réseaux sociaux Facebook et Instagram.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 18 décembre 2026, l'entreprise technologique Meta a annoncé le lancement d'un outil nommé « Interests ». Ce connecteur permet à son agent d'intelligence artificielle Muse de transmettre des informations issues des discussions avec les utilisateurs afin de cibler les annonces publicitaires sur les plateformes Facebook et Instagram."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Muse est un agent d'intelligence artificielle développé par l'entreprise Meta et utilisé par le public sur ses réseaux sociaux, tandis que Facebook et Instagram sont les principales plateformes de réseautage social de l'entreprise, dont le modèle économique repose en grande partie sur la publicité ciblée."
+   },
+   {
+    "label": "La suite",
+    "texte": "Ce connecteur facultatif de centres d'intérêt sera utilisé pour personnaliser les publicités affichées sur Facebook et Instagram au cours de l'année 2027."
+   }
+  ],
+  "retenir": "Meta a introduit le 18 décembre 2026 un connecteur publicitaire exploitant les conversations de son agent d'intelligence artificielle Muse pour Facebook et Instagram.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/"
+   },
+   {
+    "nom": "www.schneier.com",
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/meta-veut-utiliser-les-donnees-de-muse-lagent-ia-qui-cartonne-pour-faire-de-la-pub.html"
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "date": "2026-12-21",
+  "edition": "matin",
+  "publie_le": "2026-12-21T17:45:36+01:00",
+  "rubrique": "Tech",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Cyberattaque d’Arkéa : 9 personnes mises en examen, un vol réévalué à 220 millions d’euros",
+    "en_tete": false
+   },
+   {
+    "url": "https://zdnet.fr/actualites/cyberattaque-au-credit-mutuel-arkea-pourquoi-le-parquet-de-paris-retropedale-sur-les-220-millions-deuros-voles-510632.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "Cyberattaque au Crédit mutuel Arkéa : pourquoi le parquet de Paris rétropédale sur les 220 millions d'euros volés",
+    "en_tete": false
+   }
+  ],
+  "titre": "Cyberattaque au Crédit mutuel Arkéa : neuf mises en examen",
+  "bref": "Neuf jeunes adultes ont été mis en examen à la suite d'une cyberattaque visant le groupe bancaire Crédit mutuel Arkéa. Cinq d'entre eux ont été placés en détention provisoire selon le parquet de Paris.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Neuf personnes âgées d'une vingtaine d'années et originaires de la région parisienne ont été mises en examen pour blanchiment en bande organisée et introduction dans un système automatisé de données. Le piratage informatique, le vol et le blanchiment ont été commis entre le 1er juillet et le 15 décembre 2026. Le montant initialement évoqué de 220 millions d'euros a ensuite été jugé incertain par le parquet de Paris, qui évoque un préjudice estimé à une centaine de millions d'euros selon Le Monde."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'affaire concerne le groupe bancaire français Crédit mutuel Arkéa, victime d'une compromission de ses systèmes informatiques menant à des vols et à des opérations de blanchiment. Les investigations et poursuites sont coordonnées par le parquet de Paris."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les échéances judiciaires à venir."
+   }
+  ],
+  "retenir": "Cinq des neuf suspects mis en examen ont été placés en détention provisoire.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros/"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html"
+   },
+   {
+    "nom": "ZDNet",
+    "url": "https://www.zdnet.fr/actualites/cyberattaque-au-credit-mutuel-arkea-pourquoi-le-parquet-de-paris-retropedale-sur-les-220-millions-deuros-voles-510632.htm#xtor=RSS-1"
    }
   ]
  }
