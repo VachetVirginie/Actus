@@ -8474,7 +8474,7 @@
   "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 5,
+   "articles": 6,
    "premieres_positions": 4
   },
   "reprises": [
@@ -8505,6 +8505,13 @@
     "nom": "France Info",
     "titre": "Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/projet-d-attentat-terroriste-visant-notamment-lfi-il-faut-prendre-ca-au-serieux-estime-eric-michoux-depute-udr_8339090.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Projet d'attentat terroriste visant notamment LFI : \"Il faut prendre ça au sérieux\", estime Éric Michoux, député UDR",
+    "en_tete": false
    },
    {
     "url": "https://rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
@@ -8545,7 +8552,7 @@
     "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T00:30:09+01:00"
+  "couverture_actualisee_le": "2026-12-22T15:53:00+01:00"
  },
  {
   "id": 120,
@@ -8553,11 +8560,11 @@
   "edition": "matin",
   "publie_le": "2026-12-21T17:45:36+01:00",
   "rubrique": "Politique française",
-  "score": 18,
+  "score": 20,
   "couverture": {
    "medias": 5,
-   "articles": 7,
-   "premieres_positions": 3
+   "articles": 12,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -8575,6 +8582,13 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -8589,6 +8603,13 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Depuis le Liban, Emmanuel Macron lance un appel à Israël",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -8596,11 +8617,32 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "VIDEO Liban : le dernier Noël des troupes d’Emmanuel Macron avec les soldats de la Finul",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Liban : Emmanuel Macron à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261222-liban-emmanuel-macron-rencontre-%C3%A0-beyrouth-le-pr%C3%A9sident-joseph-aoun-pour-pr%C3%A9parer-l-apr%C3%A8s-finul",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Liban: Emmanuel Macron rencontre à Beyrouth le président Joseph Aoun pour préparer l'après-Finul",
+    "en_tete": true
    },
    {
     "url": "https://rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
@@ -8637,7 +8679,7 @@
     "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T00:30:09+01:00"
+  "couverture_actualisee_le": "2026-12-22T15:53:00+01:00"
  },
  {
   "id": 121,
@@ -9136,11 +9178,11 @@
   "edition": "matin",
   "publie_le": "2026-12-22T00:30:09+01:00",
   "rubrique": "Politique européenne",
-  "score": 7,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 1
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -9149,6 +9191,13 @@
     "nom": "Euronews",
     "titre": "Serbie : Eurojust va aider à enquêter sur l'explosion meurtrière d'une usine de munitions",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Explosion d’une usine en Serbie : le bilan passe à 20 morts",
+    "en_tete": true
    },
    {
     "url": "https://rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte",
@@ -9184,7 +9233,8 @@
     "nom": "Euronews",
     "url": "https://fr.euronews.com/2026/12/21/serbie-eurojust-va-aider-a-enqueter-sur-lexplosion-meurtriere-dune-usine-de-munitions"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T15:53:00+01:00"
  },
  {
   "id": 129,
@@ -9396,11 +9446,11 @@
   "edition": "matin",
   "publie_le": "2026-12-22T00:30:09+01:00",
   "rubrique": "Tech",
-  "score": 8,
+  "score": 9,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "articles": 3,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -9408,6 +9458,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse",
     "en_tete": true
    },
    {
@@ -9443,6 +9500,653 @@
    {
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-22T15:53:00+01:00"
+ },
+ {
+  "id": 133,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le phénomène El Niño devrait rester \"très intense\" de janvier à mars, selon l'ONU",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
+    "en_tete": true
+   }
+  ],
+  "titre": "El Niño restera très intense jusqu'en mars 2027 selon l'ONU",
+  "bref": "Le phénomène climatique El Niño devrait se maintenir avec une forte intensité jusqu'en mars 2027, selon l'Organisation météorologique mondiale. L'année 2026 s'annonce comme l'une des plus chaudes enregistrées et 2027 devrait l'être encore davantage.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Selon l'Organisation météorologique mondiale (ONU), le phénomène climatique El Niño restera « très intense » de janvier à mars 2027. L'institution a également assuré que 2026 figurera parmi les années les plus chaudes jamais enregistrées et que 2027 devrait être encore plus chaude."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Début décembre 2026, l'Organisation météorologique mondiale, agence spécialisée des Nations unies, avait déjà estimé que l'épisode El Niño en cours constituait le plus intense depuis le commencement des relevés statistiques en 1950."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas d'autres décisions, échéances ou effets futurs."
+   }
+  ],
+  "retenir": "L'Organisation météorologique mondiale annonce qu'El Niño restera très intense jusqu'en mars 2027.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-phenomene-el-nino-devrait-rester-tres-intense-de-janvier-a-mars-selon-l-onu_8339864.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+    "en_tete": true
+   }
+  ],
+  "titre": "Fin des recherches après une coulée de boue meurtrière au Pérou",
+  "bref": "Les recherches menées après une coulée de boue dans un village de montagne au Pérou ont pris fin avec la découverte des derniers corps. La catastrophe a causé la mort de 25 personnes.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les autorités ont annoncé avoir retrouvé lundi les deux derniers corps de personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans, mettant ainsi fin aux recherches dans les décombres après cinq jours d'opérations."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les autorités attribuent cette catastrophe, survenue dans un village de montagne au Pérou, à de fortes pluies."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "25 personnes ont perdu la vie dans cette coulée de boue au Pérou.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/22/explosions-en-serbie-le-bilan-salourdit-a-20-morts",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Explosions en Serbie : le bilan s'alourdit à 20 morts",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261222-serbie-apr%C3%A8s-les-explosions-moscou-et-les-occidentaux-en-rivalit%C3%A9",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Serbie : après les explosions, Moscou et les Occidentaux en rivalité",
+    "en_tete": true
+   }
+  ],
+  "titre": "Explosions en Serbie : vingt morts et des rivalités géopolitiques",
+  "bref": "Vingt personnes sont mortes dans des explosions survenues le 12 décembre 2026 à l'usine d'armement Prva Iskra en Serbie. Cet événement place le pays au cœur de tensions entre la Russie et les pays occidentaux.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une série d'explosions s'est produite le 12 décembre 2026 peu après 3 heures du matin dans l'usine d'armement Prva Iskra, située à Barič au sud-ouest de Belgrade, la capitale de la Serbie. Le bilan fait état de vingt morts et de plus de 1 700 blessés, tandis que des milliers d'habitants ont dû être évacués."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Des soupçons visent les services secrets russes à la suite du drame, plaçant Belgrade au cœur d'une rivalité entre Moscou et les Occidentaux. La Russie a rejeté ces insinuations concernant une responsabilité présumée dans ces explosions."
+   },
+   {
+    "label": "La suite",
+    "texte": "La Russie a fait part de son souhait de recevoir une invitation si des représentants de pays tiers participent à l'enquête sur les explosions. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "Vingt personnes ont perdu la vie et plus de 1 700 autres ont été blessées lors des explosions du 12 décembre 2026 à l'usine d'armement Prva Iskra en Serbie.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-serbie-apr%C3%A8s-les-explosions-moscou-et-les-occidentaux-en-rivalit%C3%A9"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/22/explosions-en-serbie-le-bilan-salourdit-a-20-morts"
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Politique française",
+  "score": 16,
+  "couverture": {
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "EN DIRECT Présidentielle 2027 : C'est officiel, Amine Kessaci rallie Raphaël Glucksmann...",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "DIRECT. Présidentielle 2027 : le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+    "en_tete": true
+   }
+  ],
+  "titre": "Amine Kessaci quitte Les Ecologistes pour Raphaël Glucksmann",
+  "bref": "Le militant anti-narcotrafic Amine Kessaci a quitté le parti Les Ecologistes pour annoncer son soutien à Raphaël Glucksmann en vue de l'élection présidentielle de 2027. Cette décision a été officialisée le 22 décembre 2026 lors de la réception du candidat social-démocrate à Marseille.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Amine Kessaci, militant marseillais connu pour son combat contre le narcotrafic et élu écologiste, a annoncé le 22 décembre 2026 quitter le parti Les Ecologistes. Il a simultanément officialisé son ralliement à Raphaël Glucksmann pour l'élection présidentielle de 2027, le recevant à Marseille le même jour."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette rupture politique intervient sur fond de désaccord profond avec l'alliance conclue entre Les Ecologistes et La France insoumise. Amine Kessaci a notamment déclaré qu'il ne pourra jamais militer pour le candidat de cette alliance, Jean-Luc Mélenchon."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de cet événement."
+   }
+  ],
+  "retenir": "Amine Kessaci a officiellement rallié Raphaël Glucksmann le 22 décembre 2026 après avoir quitté Les Ecologistes.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Politique française",
+  "score": 9,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Présidentielle : finalement pas candidat, Bruno Le Maire approuve «le diagnostic» de David Lisnard",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
+    "en_tete": true
+   }
+  ],
+  "titre": "Bruno Le Maire renonce à l'élection présidentielle de 2027",
+  "bref": "Bruno Le Maire, ancien ministre de l'Économie, annonce qu'il ne sera pas candidat à l'élection présidentielle de 2027. Il apporte son approbation au diagnostic de David Lisnard, maire de Cannes et candidat du mouvement Nouvelle Énergie, tout en lui adressant des critiques.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans des interventions médiatiques accordées au journal Le Figaro et à la chaîne LCI le 22 décembre 2026, l'ancien ministre de l'Économie Bruno Le Maire a déclaré qu'il renonçait à se présenter à l'élection présidentielle prévue en 2027. S'il affirme partager la philosophie globale et le diagnostic de David Lisnard, maire de Cannes et candidat du mouvement Nouvelle Énergie, il s'abstient de lui apporter son soutien officiel. Bruno Le Maire a notamment invité David Lisnard à « recentrer » son projet et estimé qu'il ne devait y avoir « aucune ambiguïté par rapport à l'extrême droite »."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Bruno Le Maire a exercé les fonctions de ministre de l'Économie de 2017 à 2024 sous la présidence d'Emmanuel Macron, et avait un temps laissé planer le doute sur sa volonté de briguer la présidence de la République. David Lisnard est quant à lui maire de Cannes et dirige le mouvement politique Nouvelle Énergie."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Bruno Le Maire annonce le 22 décembre 2026 qu'il renonce à se présenter à l'élection présidentielle de 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/"
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
+    "en_tete": true
+   }
+  ],
+  "titre": "Amine Kessaci quitte Les Écologistes pour soutenir Glucksmann",
+  "bref": "Le militant anti-narcotrafic marseillais Amine Kessaci a annoncé quitter le parti politique Les Écologistes. Ce départ fait suite au désaccord concernant l'alliance conclue avec La France insoumise en vue de l'élection présidentielle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Amine Kessaci, figure de la lutte contre le narcotrafic à Marseille et porte-parole, a quitté ses fonctions puis le parti Les Écologistes. Il a officialisé son départ en raison de l'accord passé entre Marine Tondelier, dirigeante des Écologistes, et Jean-Luc Mélenchon, figure de La France insoumise, pour l'élection présidentielle. Amine Kessaci a annoncé apporter son soutien à Raphaël Glucksmann, qu'il accueille à Marseille le mardi 22 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette décision s'inscrit dans le cadre des préparatifs de l'élection présidentielle française de 2027 et des alliances entre partis de gauche, opposant notamment la stratégie de rassemblement portée par la direction des Écologistes et les réticences de certains militants face à La France insoumise."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le 22 décembre 2026, Amine Kessaci quitte Les Écologistes en raison de leur alliance avec La France insoumise pour la présidentielle et annonce soutenir Raphaël Glucksmann.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Géopolitique",
+  "score": 14,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Qui est Catherine Pollard, choisie par le Conseil de sécurité de l'ONU comme secrétaire générale par intérim ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Divisé sur la succession d’Antonio Guterres, le Conseil de sécurité de l’ONU recommande de nommer Catherine Pollard secrétaire générale par intérim",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
+    "en_tete": true
+   }
+  ],
+  "titre": "Catherine Pollard recommandée comme secrétaire générale par intérim",
+  "bref": "Le Conseil de sécurité de l'Organisation des Nations unies recommande de nommer Catherine Pollard au poste de secrétaire générale par intérim. Cette décision intervient en raison de divisions bloquant la désignation du successeur d'Antonio Guterres.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 21 décembre 2026, le Conseil de sécurité de l'Organisation des Nations unies s'est accordé pour recommander Catherine Pollard comme secrétaire générale par intérim de l'organisation. Cette haute responsable, entrée aux Nations unies en 1989 et chargée de la gestion, est désignée pour un mandat provisoire de deux mois en attendant qu'un accord soit trouvé sur le nom du dixième secrétaire général."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette désignation intervient alors que le Conseil de sécurité de l'Organisation des Nations unies est divisé et ne parvient pas à s'entendre sur un successeur à Antonio Guterres, dont le mandat à la tête de l'organisation se termine le 31 décembre 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "La nomination de Catherine Pollard doit désormais être approuvée par l'Assemblée générale de l'Organisation des Nations unies et son mandat intérimaire est prévu pour durer deux mois."
+   }
+  ],
+  "retenir": "Le Conseil de sécurité de l'ONU a recommandé le 21 décembre 2026 de nommer Catherine Pollard secrétaire générale par intérim pour une durée de deux mois.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim"
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Géopolitique",
+  "score": 9,
+  "couverture": {
+   "medias": 3,
+   "articles": 5,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/culture/20261222-%C3%A9gypte-d%C3%A9couverte-arch%C3%A9ologique-exceptionnelle-li%C3%A9e-famille-rams%C3%A8s-ii",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Égypte : une découverte archéologique \"exceptionnelle\" liée à la famille de Ramsès II",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261222-egypte-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii-d%C3%A9couverte-au-sud-du-caire",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Egypte : une tombe liée à la famille de Ramsès II découverte au sud du Caire",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/culture/patrimoine/archeologie/decouverte-exceptionnelle-d-une-tombe-de-la-famille-de-ramses-ii-en-egypte_8339795.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Découverte \"exceptionnelle\" d'une tombe de la famille de Ramsès II en Egypte",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/afrique/egypte/une-tombe-de-la-famille-de-ramses-ii-decouverte-en-egypte_8339876.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Une tombe de la famille de Ramsès II découverte en Égypte",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261222-%C3%A9gypte-d%C3%A9couverte-d-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Égypte: découverte d'une tombe liée à la famille de Ramsès II",
+    "en_tete": false
+   }
+  ],
+  "titre": "Découverte en Égypte d'une tombe de la famille de Ramsès II",
+  "bref": "Le gouvernement égyptien a annoncé le 21 décembre 2026 la découverte au sud du Caire d'une tombe vieille de 3 000 ans liée à la famille royale de Ramsès II. Ce site abrite notamment les sarcophages en granite rose de la reine Isis-Néféret et de son fils, le prince héritier Khâemouaset.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des archéologues ont mis au jour à Saqqarah, au sud du Caire, un tombeau contenant les sarcophages de la reine Isis-Néféret, deuxième épouse du pharaon Ramsès II, et de leur fils, le prince héritier Khâemouaset. Cette découverte a été officialisée par le gouvernement égyptien le lundi 21 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette trouvaille concerne la famille de Ramsès II, l'un des pharaons les plus illustres de l'Égypte antique, et s'inscrit dans les recherches sur l'Égypte ancienne et ses rites funéraires."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cette découverte."
+   }
+  ],
+  "retenir": "Le gouvernement égyptien a annoncé le 21 décembre 2026 la découverte d'une tombe de la famille de Ramsès II à Saqqarah contenant les sarcophages de la reine Isis-Néféret et du prince Khâemouaset.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/afrique/egypte/une-tombe-de-la-famille-de-ramses-ii-decouverte-en-egypte_8339876.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-egypte-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii-d%C3%A9couverte-au-sud-du-caire"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261222-%C3%A9gypte-d%C3%A9couverte-d-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii"
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Tech",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/anthropic-lance-deux-nouvelles-ia-claude-opus-5-6-et-sonnet-5-6-quelles-sont-les-nouveautes.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Anthropic lance deux nouvelles IA, Claude Opus 5.6 et Sonnet 5.6 : quelles sont les nouveautés ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "media": "anthropic.com",
+    "nom": "www.anthropic.com",
+    "titre": "Opus 5.6 and Sonnet 5.6",
+    "en_tete": false
+   },
+   {
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+    "media": "simonwillison.net",
+    "nom": "simonwillison.net",
+    "titre": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "en_tete": false
+   }
+  ],
+  "titre": "Lancement de Claude Opus 5.6 et Sonnet 5.6 par Anthropic",
+  "bref": "L'entreprise Anthropic a lancé deux nouveaux modèles d'intelligence artificielle, nommés Claude Opus 5.6 et Sonnet 5.6. Le modèle Sonnet 5.6 devient le nouveau modèle par défaut pour les comptes gratuits.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'entreprise d'intelligence artificielle Anthropic a officialisé le lancement de deux nouveaux modèles, Claude Opus 5.6 et Claude Sonnet 5.6. Claude Opus 5.6 est conçu pour traiter des tâches complexes, tandis que Sonnet 5.6 est attribué par défaut aux utilisateurs de comptes gratuits. Des mesures strictes encadrant ces deux intelligences artificielles ont également été détaillées par la société."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Anthropic est une entreprise spécialisée dans le développement de systèmes d'intelligence artificielle générative et de modèles dits de langage, en concurrence sur le marché technologique mondial."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas les suites, échéances ou décisions futures concernant ces modèles."
+   }
+  ],
+  "retenir": "En décembre 2026, Anthropic lance les modèles d'intelligence artificielle Claude Opus 5.6 et Sonnet 5.6.",
+  "sources": [
+   {
+    "nom": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+   },
+   {
+    "nom": "www.anthropic.com",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/anthropic-lance-deux-nouvelles-ia-claude-opus-5-6-et-sonnet-5-6-quelles-sont-les-nouveautes.html"
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "date": "2026-12-22",
+  "edition": "matin",
+  "publie_le": "2026-12-22T15:53:00+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/whatsapp-pourra-bientot-vous-envoyer-des-e-mails.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "WhatsApp pourra bientôt vous envoyer des e-mails",
+    "en_tete": false
+   },
+   {
+    "url": "https://frandroid.com/marques/meta/3374065_pourquoi-whatsapp-veut-soudainement-vous-envoyer-des-e-mails-quand-votre-telephone-est-eteint",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Pourquoi WhatsApp veut soudainement vous envoyer des e-mails quand votre téléphone est éteint ?",
+    "en_tete": true
+   }
+  ],
+  "titre": "WhatsApp teste l'envoi d'e-mails pour les messages hors ligne",
+  "bref": "L'application de messagerie WhatsApp teste une fonctionnalité permettant d'envoyer des e-mails aux utilisateurs lorsque leur téléphone est éteint ou hors ligne. Ces courriels visent à les avertir en cas de messages non lus, d'appels manqués ou d'ajout à de nouveaux groupes.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'application de messagerie WhatsApp, service appartenant à l'entreprise Meta, teste une nouvelle fonctionnalité consistant à envoyer des rappels par courrier électronique. Cette option s'active lorsque le smartphone de l'utilisateur est éteint ou hors ligne, afin de lui signaler la présence de messages non lus, d'appels manqués ou son intégration dans de nouveaux groupes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas de contexte particulier concernant cette phase de test."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas de date de déploiement généralisé pour cette fonctionnalité."
+   }
+  ],
+  "retenir": "WhatsApp teste l'envoi de rappels par e-mail pour les messages non lus et les appels manqués lorsque l'appareil est hors ligne.",
+  "sources": [
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/marques/meta/3374065_pourquoi-whatsapp-veut-soudainement-vous-envoyer-des-e-mails-quand-votre-telephone-est-eteint"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/whatsapp-pourra-bientot-vous-envoyer-des-e-mails.html"
    }
   ]
  }
