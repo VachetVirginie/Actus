@@ -8471,11 +8471,11 @@
   "edition": "matin",
   "publie_le": "2026-12-21T17:45:36+01:00",
   "rubrique": "Politique française",
-  "score": 13,
+  "score": 14,
   "couverture": {
    "medias": 3,
-   "articles": 6,
-   "premieres_positions": 4
+   "articles": 7,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -8490,6 +8490,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
     "en_tete": true
    },
    {
@@ -8552,7 +8559,7 @@
     "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T15:53:00+01:00"
+  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
  },
  {
   "id": 120,
@@ -8563,7 +8570,7 @@
   "score": 20,
   "couverture": {
    "medias": 5,
-   "articles": 12,
+   "articles": 14,
    "premieres_positions": 5
   },
   "reprises": [
@@ -8582,11 +8589,25 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais",
+    "en_tete": false
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun",
     "media": "france24",
     "nom": "France 24",
     "titre": "Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
+    "en_tete": false
    },
    {
     "url": "https://franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html",
@@ -8679,7 +8700,7 @@
     "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T15:53:00+01:00"
+  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
  },
  {
   "id": 121,
@@ -9178,11 +9199,11 @@
   "edition": "matin",
   "publie_le": "2026-12-22T00:30:09+01:00",
   "rubrique": "Politique européenne",
-  "score": 11,
+  "score": 18,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 2
+   "medias": 5,
+   "articles": 5,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -9191,6 +9212,20 @@
     "nom": "Euronews",
     "titre": "Serbie : Eurojust va aider à enquêter sur l'explosion meurtrière d'une usine de munitions",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/le-bilan-de-l-explosion-meurtriere-dans-une-usine-en-serbie-a-20-morts_8340323.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le bilan de l'explosion meurtrière dans une usine d'armement en Serbie passe à 20 morts",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/corruption-jeux-de-pouvoir-l-ombre-de-la-russie-derriere-l-explosion-meurtriere-d-une-usine-de-tnt-en-serbie-20261222",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Corruption, jeux de pouvoir… L’ombre de la Russie derrière l’explosion meurtrière d’une usine de TNT en Serbie",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
@@ -9234,7 +9269,7 @@
     "url": "https://fr.euronews.com/2026/12/21/serbie-eurojust-va-aider-a-enqueter-sur-lexplosion-meurtriere-dune-usine-de-munitions"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T15:53:00+01:00"
+  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
  },
  {
   "id": 129,
@@ -9566,11 +9601,11 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Écologie",
-  "score": 7,
+  "score": 8,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 1
+   "articles": 3,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -9579,6 +9614,13 @@
     "nom": "France Info",
     "titre": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
@@ -9614,7 +9656,8 @@
     "nom": "France Info",
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
  },
  {
   "id": 135,
@@ -9678,18 +9721,46 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Politique française",
-  "score": 16,
+  "score": 26,
   "couverture": {
-   "medias": 4,
-   "articles": 5,
-   "premieres_positions": 4
+   "medias": 5,
+   "articles": 16,
+   "premieres_positions": 11
   },
   "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Amine Kessaci quitte ses fonctions de porte-parole des Écologistes, après l’accord avec LFI",
+    "en_tete": false
+   },
    {
     "url": "https://20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_campaign=149&at_medium=display",
     "media": "20minutes",
     "nom": "20 Minutes",
     "titre": "EN DIRECT Présidentielle 2027 : C'est officiel, Amine Kessaci rallie Raphaël Glucksmann...",
+    "en_tete": true
+   },
+   {
+    "url": "https://20minutes.fr/politique/4271692-20261222-presidentielle-2027-apres-avoir-claque-porte-ecologistes-amine-kessaci-rejoint-raphael-glucksmann?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Après avoir claqué la porte des Écologistes, Amine Kessaci rejoint Raphaël Glucksmann",
+    "en_tete": true
+   },
+   {
+    "url": "https://20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-medias-selon-directeur-rsf?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Mélenchon a « déclaré la guerre aux médias », selon le directeur de RSF",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/france/20261222-oppos%C3%A9-au-ralliement-des-%C3%A9cologistes-%C3%A0-lfi-le-militant-amine-kessaci-rallie-rapha%C3%ABl-glucksmann",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Opposé à l'accord des Écologistes avec LFI, le militant Amine Kessaci rallie Raphaël Glucksmann",
     "en_tete": true
    },
    {
@@ -9700,11 +9771,46 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
@@ -9714,10 +9820,24 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+    "en_tete": false
+   },
+   {
     "url": "https://liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI",
     "media": "liberation",
     "nom": "Libération",
     "titre": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
     "en_tete": true
    }
   ],
@@ -9751,7 +9871,8 @@
     "nom": "Libération",
     "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
  },
  {
   "id": 137,
@@ -9759,11 +9880,11 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Politique française",
-  "score": 9,
+  "score": 13,
   "couverture": {
-   "medias": 2,
-   "articles": 3,
-   "premieres_positions": 3
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -9771,6 +9892,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
     "en_tete": true
    },
    {
@@ -9814,7 +9942,8 @@
     "nom": "Libération",
     "url": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
  },
  {
   "id": 138,
@@ -10033,10 +10162,10 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Tech",
-  "score": 10,
+  "score": 13,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 4,
+   "articles": 4,
    "premieres_positions": 1
   },
   "reprises": [
@@ -10059,6 +10188,13 @@
     "media": "simonwillison.net",
     "nom": "simonwillison.net",
     "titre": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "en_tete": false
+   },
+   {
+    "url": "https://zdnet.fr/actualites/zdnet-morning-22-12-2026-anthropic-deploie-claude-opus-5-6-et-sonnet-5-6-cryptographie-lanssi-releve-ses-exigences-noyau-linux-7-4-et-rust-510722.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "ZDNET Morning 22/12/2026 : Anthropic déploie Claude Opus 5.6 et Sonnet 5.6, Cryptographie : l'ANSSI relève ses exigences, Noyau Linux 7.4 et Rust,...",
     "en_tete": false
    }
   ],
@@ -10092,7 +10228,8 @@
     "nom": "01net",
     "url": "https://www.01net.com/actualites/anthropic-lance-deux-nouvelles-ia-claude-opus-5-6-et-sonnet-5-6-quelles-sont-les-nouveautes.html"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
  },
  {
   "id": 142,
@@ -10147,6 +10284,472 @@
    {
     "nom": "01net",
     "url": "https://www.01net.com/actualites/whatsapp-pourra-bientot-vous-envoyer-des-e-mails.html"
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/energie/les-demandes-de-financement-aupres-du-fonds-chaleur-reprendront-d-ici-fin-janvier-2027-annonce-le-gouvernement_8340416.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les demandes de financement auprès du fonds chaleur reprendront \"d'ici fin janvier 2027\", annonce le gouvernement",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Chaleur renouvelable : les dépôts de demandes pour le fonds chaleur reprendront « d’ici fin janvier »",
+    "en_tete": true
+   }
+  ],
+  "titre": "Reprise des demandes du fonds chaleur d'ici fin janvier 2027",
+  "bref": "Le gouvernement français a annoncé que les dépôts de demandes pour le fonds chaleur reprendront d'ici fin janvier 2027. Ce dispositif de financement aide à accélérer le déploiement des réseaux de chaleur et de froid renouvelables.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le gouvernement a annoncé la reprise des dépôts de demandes pour le fonds chaleur d'ici fin janvier 2027. Ce dispositif avait été suspendu le 3 novembre en raison d'un nombre important de projets déposés au cours de l'année 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le fonds chaleur est un dispositif public destiné à soutenir le développement des énergies renouvelables thermiques et le déploiement des réseaux de chaleur et de froid. Le nouveau budget de l'État prévoit une baisse de l'enveloppe allouée à ce fonds, qui passera de 800 millions d'euros en 2026 à 500 millions d'euros en 2027."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas d'autres suites ou échéances à l'exception de la reprise des dépôts prévue d'ici fin janvier 2027."
+   }
+  ],
+  "retenir": "L'enveloppe du fonds chaleur de l'État passera de 800 millions d'euros en 2026 à 500 millions d'euros en 2027.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/energie/les-demandes-de-financement-aupres-du-fonds-chaleur-reprendront-d-ici-fin-janvier-2027-annonce-le-gouvernement_8340416.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261222-slov%C3%A9nie-l-adoption-d-une-loi-excluant-des-associations-de-la-vie-politique-fait-craindre-une-d%C3%A9rive-autoritaire",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Slovénie: l'adoption d'une loi excluant des associations de la vie politique fait craindre une dérive autoritaire",
+    "en_tete": true
+   }
+  ],
+  "titre": "Slovénie : adoption d'une loi excluant des ONG des élections",
+  "bref": "Le Parlement slovène a adopté le 22 décembre 2026 une proposition de loi interdisant aux organisations bénéficiant de financements étrangers de participer aux campagnes électorales et référendaires. Cette décision suscite des inquiétudes parmi les ONG, qui redoutent une dérive autoritaire.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Parlement de Slovénie a voté le mardi 22 décembre 2026 une proposition de loi controversée visant à exclure des campagnes électorales et des référendums les organisations de la société civile et les associations qui perçoivent des fonds provenant de l'étranger."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette mesure ravive les craintes d'une dérive autoritaire dans le pays, les critiques dénonçant l'autoritarisme du Premier ministre slovène Janez Jansa depuis son retour au pouvoir en mai 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le 22 décembre 2026, le Parlement slovène a adopté une loi interdisant aux organisations financées par l'étranger de participer aux campagnes électorales.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261222-slov%C3%A9nie-l-adoption-d-une-loi-excluant-des-associations-de-la-vie-politique-fait-craindre-une-d%C3%A9rive-autoritaire"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/22/un-collectif-de-victimes-appelle-le-pape-a-renoncer-a-la-nomination-de-larcheveque-de-pari",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Un collectif de victimes appelle le pape à \"renoncer\" à la nomination de l'archevêque de Paris comme cardinal",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261222-des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-%C3%A9lever-l-archev%C3%AAque-de-paris-au-rang-de-cardinal",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Des victimes de violences sexuelles demandent au pape de ne pas élever l'archevêque de Paris au rang de cardinal",
+    "en_tete": false
+   }
+  ],
+  "titre": "Appel à renoncer à nommer l'archevêque de Paris cardinal",
+  "bref": "Un collectif de victimes demande au pape de ne pas élever l'archevêque de Paris au rang de cardinal. Il lui reproche sa gestion de l'affaire concernant l'ancien prêtre Jacques Delfosse.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un collectif de victimes du prêtre Jacques Delfosse demande au pape de renoncer à la nomination de l'archevêque de Paris, Laurent Ulrich, au rang de cardinal. Le collectif met en cause sa gestion de ce dossier et l'accuse d'avoir maintenu en poste le prêtre condamné."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'ancien prêtre Jacques Delfosse, présenté comme l'un des plus grands pédocriminels de l'Église en France, a été condamné pour deux viols sur deux mineures. L'enquête menée a également permis de révéler 35 autres victimes, mais les faits les concernant étaient prescrits."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cette demande par le Vatican ou le pape."
+   }
+  ],
+  "retenir": "Un collectif de victimes demande au pape de ne pas nommer l'archevêque de Paris Laurent Ulrich cardinal en raison de sa gestion de l'affaire Jacques Delfosse.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261222-des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-%C3%A9lever-l-archev%C3%AAque-de-paris-au-rang-de-cardinal"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/22/un-collectif-de-victimes-appelle-le-pape-a-renoncer-a-la-nomination-de-larcheveque-de-pari"
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Géopolitique",
+  "score": 14,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Gadi Eisenkot aux États-Unis pour rencontrer Donald Trump",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/israel/gadi-eisenkot-aux-etats-unis-une-premiere-visite-pour-le-nouveau-premier-ministre-israelien-sur-fond-de-duel-avec-benyamin-netanyahou_8340713.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Gadi Eisenkot aux États-Unis : une première visite pour le nouveau Premier ministre israélien, sur fond de duel avec Benyamin Nétanyahou",
+    "en_tete": true
+   },
+   {
+    "url": "https://lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
+    "en_tete": false
+   }
+  ],
+  "titre": "Gadi Eisenkot rencontre Donald Trump pour sa première visite",
+  "bref": "Le nouveau Premier ministre israélien Gadi Eisenkot effectue sa première visite officielle aux États-Unis le 22 décembre 2026. Il se rend à Mar-a-Lago, en Floride, pour y rencontrer le président américain Donald Trump.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Gadi Eisenkot, devenu chef du gouvernement israélien le 10 décembre 2026, est arrivé aux États-Unis le mardi 22 décembre 2026. Cette première visite a pour objectif de s'entretenir avec le président américain Donald Trump. Les discussions portent notamment sur l'aide militaire américaine, la situation à Gaza et le dossier iranien, l'enjeu étant d'établir un lien de confiance entre les deux dirigeants."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Gadi Eisenkot a succédé à Benyamin Nétanyahou à la tête du gouvernement israélien le 10 décembre 2026. Son prédécesseur tente de perturber les débuts de son mandat, tandis que cette visite aux États-Unis, principal allié d'Israël, constitue la première épreuve diplomatique d'importance pour le nouveau Premier ministre."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de l'agenda au-delà de cette rencontre prévue le mardi 22 décembre 2026 en Floride."
+   }
+  ],
+  "retenir": "Le Premier ministre israélien Gadi Eisenkot a rencontré le président américain Donald Trump le 22 décembre 2026 lors de sa première visite aux États-Unis depuis son accession au pouvoir le 10 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/israel/gadi-eisenkot-aux-etats-unis-une-premiere-visite-pour-le-nouveau-premier-ministre-israelien-sur-fond-de-duel-avec-benyamin-netanyahou_8340713.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html"
+   },
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222"
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Donald Trump annonce qu'un bâtiment hébergeant la Croix-Rouge va être intégré à la Maison Blanche pour en faire son musée",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Donald Trump veut intégrer à la Maison Blanche un bâtiment hébergeant le siège de la Croix-Rouge américaine",
+    "en_tete": false
+   }
+  ],
+  "titre": "Musée de la Maison Blanche : Trump intègre la Croix-Rouge",
+  "bref": "Le président américain Donald Trump a annoncé l'achat d'un bâtiment abritant le siège de la Croix-Rouge américaine pour y installer un musée présidentiel. Cette acquisition suscite l'opposition de l'organisation humanitaire et de parlementaires démocrates.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président américain Donald Trump a déclaré qu'un contrat avait été signé pour acheter un édifice hébergeant notamment le siège de l'organisation humanitaire Croix-Rouge américaine. Cette vente a été annoncée par le journal The Washington Post."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'édifice concerné est situé à quelques centaines de mètres de la Maison Blanche, dans la capitale fédérale américaine. Cette opération immobilière donne au président une implantation durable au cœur de la ville."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la date exacte de la finalisation de l'achat ni le calendrier des travaux d'aménagement du musée."
+   }
+  ],
+  "retenir": "Donald Trump a annoncé l'achat du bâtiment de la Croix-Rouge américaine pour l'intégrer à la Maison Blanche sous forme de musée.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://bbc.co.uk/news/articles/c6zxxg4n80wvo?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "en_tete": true
+   }
+  ],
+  "titre": "Roblox visé par une plainte de la FTC pour la sécurité des enfants",
+  "bref": "La Commission fédérale du commerce américaine, en collaboration avec les États de Pennsylvanie et de l'Utah, a intenté une action en justice contre la plateforme de jeux vidéo Roblox et son directeur général David Baszucki. L'organisme reproche à l'entreprise d'avoir trompé les parents concernant la sécurité des enfants et de ne pas avoir protégé leurs informations personnelles.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La Commission fédérale du commerce américaine (FTC), agissant aux côtés des procureurs généraux des États de Pennsylvanie et de l'Utah, a déposé une plainte le 21 décembre 2026 contre Roblox et son directeur général, David Baszucki. La procédure accuse la plateforme de pratiques commerciales trompeuses, d'émettre de fausses promesses sur ses mesures de protection des mineurs et de privilégier les revenus au détriment de la sécurité des enfants et des adolescents. Les autorités estiment que les fonctionnalités de filtrage des messages et la conformité aux lois de protection de la vie privée en ligne des enfants ne correspondent pas aux engagements affichés par l'entreprise."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Roblox est une plateforme mondiale de jeux vidéo en ligne très populaire auprès des enfants et des adolescents, permettant à ses utilisateurs de concevoir et de partager des jeux. La Commission fédérale du commerce est une agence indépendante du gouvernement des États-Unis chargée de la protection des consommateurs et du respect du droit de la concurrence."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les prochaines étapes de la procédure judiciaire engagée devant les tribunaux américains."
+   }
+  ],
+  "retenir": "Le 21 décembre 2026, la FTC et deux États américains ont poursuui Roblox et son dirigeant pour des manquements supposés en matière de protection des mineurs.",
+  "sources": [
+   {
+    "nom": "The Verge",
+    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+   },
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer",
+    "media": "arstechnica",
+    "nom": "Ars Technica",
+    "titre": "Live-action Legend of Zelda gets first trailer",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+    "en_tete": false
+   }
+  ],
+  "titre": "Première bande-annonce du film The Legend of Zelda en prises de vues…",
+  "bref": "L'entreprise japonaise Nintendo a publié le 22 décembre 2026 la première bande-annonce officielle de son film en prises de vues réelles adapté de la franchise vidéoludique The Legend of Zelda. Cette sortie marque la clôture des célébrations du quarantième anniversaire de la série de jeux vidéo.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La bande-annonce diffusée le 22 décembre 2026 présente pour la première fois des images du film live-action The Legend of Zelda. Les spectateurs peuvent y apercevoir le royaume de Hyrule, des séquences d'action ainsi que des éléments emblématiques de l'univers de la franchise tels que la Triforce et le peuple des Gorons."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette publication intervient dans le cadre du quarantième anniversaire de la franchise The Legend of Zelda créée par Nintendo. La sortie de cette bande-annonce constitue le point d'orgue des célébrations de cet anniversaire pour l'entreprise."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas la date de sortie du film ni les prochaines étapes de sa production."
+   }
+  ],
+  "retenir": "Le 22 décembre 2026, Nintendo a publié la première bande-annonce du film en prises de vues réelles The Legend of Zelda pour clore les quarante ans de la franchise.",
+  "sources": [
+   {
+    "nom": "The Verge",
+    "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+   },
+   {
+    "nom": "Ars Technica",
+    "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "date": "2026-12-22",
+  "edition": "soir",
+  "publie_le": "2026-12-22T22:51:46+01:00",
+  "rubrique": "Tech",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/google-traduction-a-du-souci-a-se-faire-proton-lance-son-propre-traducteur-ultra-confidentiel.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Google Traduction a du souci à se faire : Proton lance son propre traducteur ultra-confidentiel",
+    "en_tete": false
+   },
+   {
+    "url": "https://next.ink/brief-article/proton-lance-son-alternative-a-google-traduction-la-confidentialite-en-prime",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Proton lance son alternative à Google Traduction, la confidentialité en prime",
+    "en_tete": false
+   }
+  ],
+  "titre": "Proton lance Proton Translate, un outil de traduction confidentiel",
+  "bref": "L'entreprise suisse Proton a lancé en décembre 2026 un nouvel outil de traduction en ligne baptisé Proton Translate. Ce service gratuit est conçu pour concurrencer les solutions existantes en mettant l'accent sur la protection des données.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Proton a mis en ligne Proton Translate, un outil gratuit permettant de traduire des textes, des images ainsi que des documents tels que des fichiers PDF, des présentations et des fichiers Word. Le service prend en charge 75 langues. L'entreprise mise sur la confidentialité en promettant de chiffrer les données et de ne collecter aucune information durant le processus de traduction."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'entreprise suisse Proton développe des services numériques axés sur la sécurité et la confidentialité afin de proposer des alternatives aux géants technologiques comme Google et à son service Google Traduction."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "En décembre 2026, Proton a lancé l'outil de traduction gratuit Proton Translate prenant en charge 75 langues avec une promesse de chiffrement et d'absence de collecte de données.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/proton-lance-son-alternative-a-google-traduction-la-confidentialite-en-prime/"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/google-traduction-a-du-souci-a-se-faire-proton-lance-son-propre-traducteur-ultra-confidentiel.html"
    }
   ]
  }
