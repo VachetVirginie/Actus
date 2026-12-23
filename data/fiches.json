@@ -9601,11 +9601,11 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Écologie",
-  "score": 8,
+  "score": 9,
   "couverture": {
    "medias": 2,
-   "articles": 3,
-   "premieres_positions": 2
+   "articles": 4,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -9614,6 +9614,13 @@
     "nom": "France Info",
     "titre": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/ameriques/une-nouvelle-coulee-de-boue-meurtriere-au-perou-consequence-d-el-nino_8341547.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Une nouvelle coulée de boue meurtrière au Pérou, conséquence d'El Niño",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
@@ -9657,7 +9664,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
+  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
  },
  {
   "id": 135,
@@ -9665,10 +9672,10 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Politique européenne",
-  "score": 8,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
+   "medias": 3,
+   "articles": 4,
    "premieres_positions": 2
   },
   "reprises": [
@@ -9680,11 +9687,25 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+    "en_tete": false
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261222-serbie-apr%C3%A8s-les-explosions-moscou-et-les-occidentaux-en-rivalit%C3%A9",
     "media": "france24",
     "nom": "France 24",
     "titre": "Serbie : après les explosions, Moscou et les Occidentaux en rivalité",
     "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Explosion d’une usine en Serbie : le bilan passe à 20 morts",
+    "en_tete": false
    }
   ],
   "titre": "Explosions en Serbie : vingt morts et des rivalités géopolitiques",
@@ -9713,7 +9734,8 @@
     "nom": "Euronews",
     "url": "https://fr.euronews.com/2026/12/22/explosions-en-serbie-le-bilan-salourdit-a-20-morts"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
  },
  {
   "id": 136,
@@ -9724,7 +9746,7 @@
   "score": 26,
   "couverture": {
    "medias": 5,
-   "articles": 16,
+   "articles": 17,
    "premieres_positions": 11
   },
   "reprises": [
@@ -9769,6 +9791,13 @@
     "nom": "France Info",
     "titre": "DIRECT. Présidentielle 2027 : le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+    "en_tete": false
    },
    {
     "url": "https://franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html",
@@ -9872,7 +9901,7 @@
     "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
+  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
  },
  {
   "id": 137,
@@ -9883,7 +9912,7 @@
   "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 4,
+   "articles": 5,
    "premieres_positions": 4
   },
   "reprises": [
@@ -9893,6 +9922,13 @@
     "nom": "France Info",
     "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/replay-radio/l-edito-politique/edito-david-lisnard-n-en-finit-pas-d-engranger-les-soutiens-pour-la-presidentielle_8314695.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
+    "en_tete": false
    },
    {
     "url": "https://lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html",
@@ -9943,7 +9979,7 @@
     "url": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/"
    }
   ],
-  "couverture_actualisee_le": "2026-12-22T22:51:46+01:00"
+  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
  },
  {
   "id": 138,
@@ -10461,13 +10497,20 @@
   "edition": "soir",
   "publie_le": "2026-12-22T22:51:46+01:00",
   "rubrique": "Géopolitique",
-  "score": 14,
+  "score": 20,
   "couverture": {
-   "medias": 4,
-   "articles": 4,
+   "medias": 6,
+   "articles": 8,
    "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/etats-unis-apres-sa-rencontre-avec-gadi-eisenkot-donald-trump-declare-n-avoir-aucun-projet-immediat-concernant-l-iran_297531",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Après sa rencontre avec Gadi Eisenkot, Donald Trump déclare n’avoir “aucun projet immédiat” concernant l’Iran",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
     "media": "france24",
@@ -10494,6 +10537,27 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Gadi Eisenkot met en garde l’Iran, Donald Trump écarte une reprise de la guerre",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261223-visite-de-gadi-eisenkot-aux-%C3%A9tats-unis-le-premier-ministre-isra%C3%A9lien-qualifie-donald-trump-de-meilleur-ami-d-isra%C3%ABl",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Visite de Gadi Eisenkot aux États-Unis: le Premier ministre israélien qualifie Donald Trump de «meilleur ami d'Israël»",
     "en_tete": false
    }
   ],
@@ -10527,7 +10591,8 @@
     "nom": "Le Figaro",
     "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
  },
  {
   "id": 147,
@@ -10750,6 +10815,411 @@
    {
     "nom": "01net",
     "url": "https://www.01net.com/actualites/google-traduction-a-du-souci-a-se-faire-proton-lance-son-propre-traducteur-ultra-confidentiel.html"
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "date": "2026-12-23",
+  "edition": "matin",
+  "publie_le": "2026-12-23T15:45:03+01:00",
+  "rubrique": "Politique européenne",
+  "score": 14,
+  "couverture": {
+   "medias": 3,
+   "articles": 11,
+   "premieres_positions": 5
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre en Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-kiev-frapp%C3%A9e-par-la-russie-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Kiev frappée par la Russie juste avant la trêve de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-la-russie-frappe-kiev-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/des-bombardements-russes-frappent-l-ukraine-a-quelques-heures-de-la-treve-de-noel_8341565.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Des bombardements russes frappent l'Ukraine à quelques heures de la trêve de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "DIRECT. Guerre en Ukraine : une nouvelle frappe sur Kiev fait quatre morts à la veille de la trêve de Noël",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-a-abattu-852-drones-ukrainiens-a-quelques-heures-de-l-entree-en-vigueur-de-la-treve-de-noel_8341088.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Russie a abattu 852 drones ukrainiens à quelques heures de l'entrée en vigueur de la trêve de Noël",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "En Russie, la méfiance avant le début de la trêve de Noël avec l'Ukraine",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-les-habitants-dans-l-espoir-d-une-treve_8341103.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Guerre en Ukraine : les habitants dans l'espoir d'une trêve",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "EN DIRECT - Ukraine: frappes russes meurtrières et Kiev privée d'électricité à la veille de la trêve de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Ukraine: nouvelles frappes russes sur Kiev et Zaporijjia à quelques heures de la trêve de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261223-tr%C3%AAve-de-no%C3%ABl-en-ukraine-par-la-russie-on-sait-qu-on-ne-peut-pas-croire-moscou",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Trêve de Noël en Ukraine par la Russie: «On sait qu'on ne peut pas croire» Moscou",
+    "en_tete": false
+   }
+  ],
+  "titre": "Frappes russes sur Kiev avant le cessez-le-feu de Noël",
+  "bref": "La Russie a mené de multiples frappes de missiles sur l'Ukraine dans la nuit du mardi 22 au mercredi 23 décembre 2026, à quelques heures de l'entrée en vigueur d'un cessez-le-feu. Ces bombardements ont provoqué des coupures de courant et fait au moins deux morts à Kiev, selon France 24, tandis que RFI fait état d'un mort à Kiev et de six morts à Zaporijjia.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Au cours de la nuit du mardi 22 au mercredi 23 décembre 2026, la Russie a tiré plusieurs vagues de missiles sur l'Ukraine. Selon France 24, ces attaques ont fait au moins deux morts à Kiev et entraîné d'importantes coupures de courant. Selon RFI, les bombardements ont fait un mort à Kiev et six autres à Zaporijjia, dans le sud du pays."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces frappes interviennent à quelques heures de l'entrée en vigueur d'un cessez-le-feu de Noël de deux jours, conclu entre Moscou et Kiev à la suite d'une médiation américaine."
+   },
+   {
+    "label": "La suite",
+    "texte": "La trêve de Noël, d'une durée de deux jours, doit débuter le mercredi 23 décembre 2026 à 21 h 01 TU."
+   }
+  ],
+  "retenir": "Un cessez-le-feu de deux jours négocié sous médiation américaine doit débuter le 23 décembre 2026 à 21 h 01 TU.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-frapp%C3%A9e-par-la-russie-juste-avant-la-tr%C3%AAve-de-no%C3%ABl"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
+ },
+ {
+  "id": 152,
+  "date": "2026-12-23",
+  "edition": "matin",
+  "publie_le": "2026-12-23T15:45:03+01:00",
+  "rubrique": "Géopolitique",
+  "score": 19,
+  "couverture": {
+   "medias": 5,
+   "articles": 10,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/pendant-que-vous-dormiez-mort-de-clint-eastwood-maradona-bolivie-les-informations-de-la-nuit_297532",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Mort de Clint Eastwood, Maradona, Bolivie : les informations de la nuit",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Clap de fin pour la légende du cinéma Clint Eastwood",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-g%C3%A9ant-du-cin%C3%A9ma-am%C3%A9ricain-est-mort-%C3%A0-96-ans-n%C3%A9crologie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Clint Eastwood, géant du cinéma américain, est mort à 96 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-le-g%C3%A9ant-de-hollywood-est-mort-%C3%A0-96-ans",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Clint Eastwood : le géant de Hollywood est mort à 96 ans",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-est-mort-a-96-ans_8341100.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Clint Eastwood, légende du cinéma, est mort à 96 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-radio/d-un-monde-a-l-autre/clint-eastwood-symbole-de-l-oncle-sam-protecteur_8314677.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Clint Eastwood, symbole de l'oncle Sam protecteur",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-radio/le-brief-eco/economiquement-clint-eastwood-a-revolutionne-l-industrie-du-cinema_8314551.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Économiquement, Clint Eastwood a révolutionné l’industrie du cinéma",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/culture/mort-de-clint-eastwood-la-presse-mondiale-salue-le-regne-de-plus-d-un-demi-siecle-d-une-legende-hollywoodienne-20261223",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Mort de Clint Eastwood : la presse mondiale salue le règne de plus «d’un demi-siècle d’une légende hollywoodienne»",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Clint Eastwood, l’hommage du monde du cinéma à l’un des siens",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/culture/20261223-clint-eastwood-mort-%C3%A0-96-ans-d-un-monument-de-l-histoire-du-cin%C3%A9ma",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Clint Eastwood: mort à 96 ans d’un monument de l’histoire du cinéma",
+    "en_tete": true
+   }
+  ],
+  "titre": "Mort de l'acteur et réalisateur américain Clint Eastwood à 96 ans",
+  "bref": "L'acteur, réalisateur et producteur américain Clint Eastwood est décédé à l'âge de 96 ans. Le monde du cinéma lui a rendu hommage après sa disparition.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'acteur et réalisateur américain Clint Eastwood est décédé à l'âge de 96 ans le 23 décembre 2026. Sa mort a été confirmée par une porte-parole de sa famille. De nombreuses personnalités du monde du cinéma lui ont rendu hommage à Hollywood et à travers l'industrie cinématographique."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Clint Eastwood était un géant du septième art américain, connu pour ses rôles de cow-boy dans des westerns de l'Ouest américain ainsi que pour son travail de réalisateur et de producteur qui a révolutionné l'industrie du cinéma."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Clint Eastwood est décédé le 23 décembre 2026 à l'âge de 96 ans.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/economiquement-clint-eastwood-a-revolutionne-l-industrie-du-cinema_8314551.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-g%C3%A9ant-du-cin%C3%A9ma-am%C3%A9ricain-est-mort-%C3%A0-96-ans-n%C3%A9crologie"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
+ },
+ {
+  "id": 153,
+  "date": "2026-12-23",
+  "edition": "matin",
+  "publie_le": "2026-12-23T15:45:03+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/des-puces-nvidia-dans-des-drones-iraniens-les-etats-unis-font-une-decouverte-glacante-apres-une-serie-dattaques.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Des puces Nvidia dans des drones iraniens : les États-Unis font une découverte glaçante après une série d’attaques",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon « The New York Times »",
+    "en_tete": true
+   }
+  ],
+  "titre": "Puces Nvidia découvertes dans des drones iraniens par les USA",
+  "bref": "Les autorités américaines ont découvert des puces électroniques de l'entreprise Nvidia dans des drones iraniens employés contre leurs forces au Moyen-Orient. Ces composants, soumis à des restrictions d'exportation, ont été acheminés en Iran en contournant les embargos.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des puces de l'entreprise américaine Nvidia, spécialisée dans la conception de semi-conducteurs et de processeurs graphiques, ont été trouvées dans des drones d'origine iranienne utilisés lors d'attaques visant les forces armées des États-Unis au Moyen-Orient. La découverte a été révélée par le journal \"The New York Times\" et rapportée en décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le gouvernement des États-Unis impose des restrictions et des embargos stricts sur l'exportation de technologies sensibles vers l'Iran. Les investigations ont déterminé que les puces ont transité par l'Asie du Sud-Est et la Chine en faisant appel à plusieurs intermédiaires afin de contourner ces interdictions."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites judiciaires ou politiques données à cette affaire, ni les mesures correctives envisagées pour renforcer le contrôle des exportations."
+   }
+  ],
+  "retenir": "Des puces Nvidia sous embargo américain ont été acheminées en Iran via la Chine et l'Asie du Sud-Est pour équiper des drones militaires.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/des-puces-nvidia-dans-des-drones-iraniens-les-etats-unis-font-une-decouverte-glacante-apres-une-serie-dattaques.html"
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "date": "2026-12-23",
+  "edition": "matin",
+  "publie_le": "2026-12-23T15:45:03+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/marques/google/3376105_google-lance-antigravity-sur-android-et-ios-pour-piloter-ses-agents-de-code-mais-pas-en-europe",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Google lance Antigravity sur Android et iOS pour piloter ses agents de code, mais pas en Europe",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "LM Studio lance Bionic, une application gratuite pour piloter des agents IA sur un Mac",
+    "en_tete": false
+   }
+  ],
+  "titre": "Lancement d'applications mobiles pour piloter des agents IA",
+  "bref": "Les entreprises LM Studio et Google ont publié en décembre 2026 des applications mobiles destinées à piloter et surveiller des agents intelligents à distance depuis un smartphone ou une tablette. Ces lancements concernent respectivement l'application Bionic pour les ordinateurs Mac et la plateforme Antigravity pour les agents de code.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "LM Studio a lancé l'application gratuite Bionic sur iPhone et iPad, permettant de confier du travail à un agent d'intelligence artificielle installé sur un ordinateur Mac et de le surveiller à distance. De son côté, Google a publié le lundi 21 décembre 2026 une application mobile pour Antigravity, sa plateforme d'agents de code, sur les systèmes d'exploitation Android et iOS."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "LM Studio est une application de référence pour faire tourner des intelligences artificielles en local sur les ordinateurs Mac. L'application mobile Antigravity de Google n'est proposée ni dans l'Union européenne, ni au Royaume-Uni, ni en Suisse."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le lundi 21 décembre 2026, Google a publié une application mobile pour Antigravity sur Android et iOS, indisponible dans l'Union européenne, au Royaume-Uni et en Suisse.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/marques/google/3376105_google-lance-antigravity-sur-android-et-ios-pour-piloter-ses-agents-de-code-mais-pas-en-europe"
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "date": "2026-12-23",
+  "edition": "matin",
+  "publie_le": "2026-12-23T15:45:03+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Kimi K3.2 Flash, moins puissant mais beaucoup moins cher",
+    "en_tete": false
+   },
+   {
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "media": "platform.kimi.ai",
+    "nom": "platform.kimi.ai",
+    "titre": "Moonshot Kimi 3.2 Flash",
+    "en_tete": true
+   }
+  ],
+  "titre": "Moonshot AI lance Kimi K3.2 Flash, modèle plus léger et moins cher",
+  "bref": "L'entreprise chinoise Moonshot AI lance Kimi K3.2 Flash, une variante de son modèle d'intelligence artificielle conçue pour être plus légère, plus rapide et moins coûteuse. Ce modèle présente toutefois une efficacité moindre sur les tâches complexes par rapport aux versions précédentes.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'entreprise chinoise Moonshot AI a mis en ligne le modèle d'intelligence artificielle Kimi K3.2 Flash. Cette variante se caractérise par une exécution plus rapide et un coût d'exploitation réduit, au détriment de l'efficacité sur les tâches complexes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce lancement intervient après la sortie du modèle initial Kimi K3 durant l'été et de sa déclinaison Kimi K3.1 Pro en octobre de la même année par la même entreprise."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Moonshot AI commercialise Kimi K3.2 Flash en décembre 2026 en tant qu'alternative plus légère et économique à ses modèles précédents.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/"
+   },
+   {
+    "nom": "platform.kimi.ai",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
    }
   ]
  }
