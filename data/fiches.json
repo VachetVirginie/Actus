@@ -9601,13 +9601,27 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Écologie",
-  "score": 9,
+  "score": 13,
   "couverture": {
-   "medias": 2,
-   "articles": 4,
-   "premieres_positions": 3
+   "medias": 3,
+   "articles": 7,
+   "premieres_positions": 4
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-p%C3%A9rou-au-moins-34-morts-dans-une-nouvelle-coul%C3%A9e-de-boue-dans-les-andes",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Pérou : au moins 34 morts dans une nouvelle coulée de boue dans les Andes",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-31-morts-dans-une-nouvelle-coulee-de-boue-au-perou_8341622.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au moins 31 morts dans une nouvelle coulée de boue au Pérou",
+    "en_tete": false
+   },
    {
     "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html",
     "media": "franceinfo",
@@ -9634,6 +9648,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
     "en_tete": true
    }
   ],
@@ -9664,7 +9685,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
+  "couverture_actualisee_le": "2026-12-23T22:52:20+01:00"
  },
  {
   "id": 135,
@@ -10043,19 +10064,33 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Géopolitique",
-  "score": 14,
+  "score": 21,
   "couverture": {
-   "medias": 4,
-   "articles": 4,
-   "premieres_positions": 2
+   "medias": 5,
+   "articles": 8,
+   "premieres_positions": 6
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
     "media": "france24",
     "nom": "France 24",
     "titre": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html",
@@ -10072,10 +10107,24 @@
     "en_tete": false
    },
    {
+    "url": "https://lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
     "media": "rfi",
     "nom": "RFI",
     "titre": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
     "en_tete": true
    }
   ],
@@ -10109,7 +10158,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-23T22:52:20+01:00"
  },
  {
   "id": 140,
@@ -10824,18 +10874,32 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 14,
+  "score": 21,
   "couverture": {
-   "medias": 3,
-   "articles": 11,
-   "premieres_positions": 5
+   "medias": 4,
+   "articles": 16,
+   "premieres_positions": 9
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine en direct : la trêve de Noël avec la Russie entre en vigueur",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
     "media": "france24",
     "nom": "France 24",
     "titre": "Guerre en Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-kiev-des-ukrainiens-se-r%C3%A9fugient-dans-le-m%C3%A9tro-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
     "en_tete": true
    },
    {
@@ -10851,6 +10915,13 @@
     "nom": "France 24",
     "titre": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Russie pilonne l'Ukraine juste avant la trêve de Noël",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/des-bombardements-russes-frappent-l-ukraine-a-quelques-heures-de-la-treve-de-noel_8341565.html",
@@ -10874,6 +10945,13 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel_8342033.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -10886,6 +10964,13 @@
     "nom": "France Info",
     "titre": "Guerre en Ukraine : les habitants dans l'espoir d'une trêve",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+    "en_tete": true
    },
    {
     "url": "https://rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
@@ -10936,7 +11021,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
+  "couverture_actualisee_le": "2026-12-23T22:52:20+01:00"
  },
  {
   "id": 152,
@@ -10947,7 +11032,7 @@
   "score": 19,
   "couverture": {
    "medias": 5,
-   "articles": 10,
+   "articles": 11,
    "premieres_positions": 4
   },
   "reprises": [
@@ -10978,6 +11063,13 @@
     "nom": "France 24",
     "titre": "Clint Eastwood : le géant de Hollywood est mort à 96 ans",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-les-relations-du-cin%C3%A9aste-avec-la-france",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Clint Eastwood : les relations du cinéaste avec la France",
+    "en_tete": false
    },
    {
     "url": "https://franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-est-mort-a-96-ans_8341100.html",
@@ -11053,7 +11145,7 @@
     "url": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens"
    }
   ],
-  "couverture_actualisee_le": "2026-12-23T15:45:03+01:00"
+  "couverture_actualisee_le": "2026-12-23T22:52:20+01:00"
  },
  {
   "id": 153,
@@ -11220,6 +11312,322 @@
    {
     "nom": "platform.kimi.ai",
     "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "date": "2026-12-23",
+  "edition": "soir",
+  "publie_le": "2026-12-23T22:52:20+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/23/espagne-le-nouveau-parlement-sinstalle-les-negociations-avec-lextreme-droite-se-poursuiven",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Espagne : le nouveau Parlement s'installe, les négociations avec l'extrême droite se poursuivent",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+    "en_tete": true
+   }
+  ],
+  "titre": "Espagne : le Parlement fait sa rentrée sous domination de droite",
+  "bref": "Le nouveau Parlement espagnol fait sa rentrée après avoir élu un nouveau président à la suite des élections tenues en novembre 2026. Les partis conservateurs et d'extrême droite mènent des négociations discrètes pour former une coalition gouvernementale.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Parlement espagnol, appelé les Cortes, effectue sa rentrée sous le contrôle des conservateurs du Parti populaire et du parti d'extrême droite Vox. Ces deux formations politiques ont conclu un premier accord de partage du pouvoir qui a permis l'élection d'un nouveau président du Parlement."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette installation du Parlement et ces pourparlers font suite aux élections qui se sont déroulées en novembre 2026 en Espagne. Le Parti populaire et Vox poursuivent leurs tractations sur les conditions de leur coalition dans la plus grande discrétion."
+   },
+   {
+    "label": "La suite",
+    "texte": "La droite espagnole espère obtenir une investiture à la mi-janvier 2027, soit avant la tenue du prochain Conseil européen. Les articles ne précisent pas d'autres détails sur l'issue des négociations."
+   }
+  ],
+  "retenir": "La droite espagnole espère une investiture à la mi-janvier 2027, avant le prochain Conseil européen.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/23/espagne-le-nouveau-parlement-sinstalle-les-negociations-avec-lextreme-droite-se-poursuiven"
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "date": "2026-12-23",
+  "edition": "soir",
+  "publie_le": "2026-12-23T22:52:20+01:00",
+  "rubrique": "Politique française",
+  "score": 17,
+  "couverture": {
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 5
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271881-20261223-presidentielle-2027-premier-tour-avance-11-avril-second-lieu-25-avril?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Le premier tour avance au 11 avril, le second aura lieu le 25 avril",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour au 25 avril",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+    "en_tete": true
+   }
+  ],
+  "titre": "Présidentielle française 2027 : les tours fixés aux 11 et 25 avril",
+  "bref": "L'Élysée a annoncé le 23 décembre 2026 que les deux tours de l'élection présidentielle française sont avancés aux 11 et 25 avril 2027. Cette modification d'une semaine a été décidée pour éviter que le second tour ne se tienne au lendemain des manifestations du 1er-Mai.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'Élysée a officialisé le 23 décembre 2026 le calendrier de l'élection présidentielle française, fixant le premier tour au 11 avril 2027 et le second tour au 25 avril 2027. Ces dates avancent le scrutin d'une semaine par rapport aux prévisions initiales qui visaient les 18 avril et 2 mai 2027."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les dates initialement envisagées des 18 avril et 2 mai 2027 avaient été contestées par une grande majorité des partis politiques et plusieurs responsables. De plus, les nouvelles dates fixées en avril 2027 chevauchent la période des vacances scolaires des trois zones françaises, qui s'étalent du 3 avril au 2 mai 2027."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas d'autres suites ou échéances à venir."
+   }
+  ],
+  "retenir": "Le premier tour de l'élection présidentielle française 2027 se tiendra le 11 avril et le second tour le 25 avril.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril"
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "date": "2026-12-23",
+  "edition": "soir",
+  "publie_le": "2026-12-23T22:52:20+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+    "en_tete": true
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/cqgkk722013zo?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+    "en_tete": false
+   }
+  ],
+  "titre": "Frappes russes en Ukraine : au moins 14 à 19 morts avant Noël",
+  "bref": "Des frappes de missiles et de drones russes ont tué entre 14 et 19 personnes à travers l'Ukraine le 23 décembre 2026. Ces attaques surviennent à quelques heures du début prévu d'un cessez-le-feu de Noël entre Moscou et Kiev.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Selon la BBC, les frappes russes ont tué au moins 14 personnes, dont une mère et ses deux filles à Zaporijjia, tandis qu'une attaque soutenue a coupé l'électricité à des milliers de foyers à Kiev. The Guardian fait état d'au moins 19 morts à travers le pays lors de ces bombardements menés dans la nuit et l'après-midi du mercredi 23 décembre 2026, plongeant la capitale ukrainienne dans l'obscurité. Al Jazeera rapporte pour sa part la mort d'au moins 7 personnes à Kiev et indique que le Canada a convoqué l'ambassadeur de Moscou à Ottawa après qu'un drone russe a touché un bâtiment résidentiel diplomatique canadien."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces attaques interviennent à quelques heures du moment où Moscou et Kiev étaient programmés pour commencer le premier de trois cessez-le-feu de vacances."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Au moins 14 à 19 personnes ont été tuées par des frappes russes en Ukraine le 23 décembre 2026, juste avant l'entrée en vigueur prévue d'un cessez-le-feu de Noël.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "date": "2026-12-23",
+  "edition": "soir",
+  "publie_le": "2026-12-23T22:52:20+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+    "media": "arstechnica",
+    "nom": "Ars Technica",
+    "titre": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "en_tete": true
+   }
+  ],
+  "titre": "SpaceX détaille ses restrictions sur le réseau Starlink en Ukraine",
+  "bref": "L'entreprise américaine SpaceX a fourni des explications sur le ralentissement du service Internet par satellite Starlink appliqué en Ukraine en octobre. Cette mesure ciblait les connexions aux appareils à déplacement rapide.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "SpaceX a indiqué avoir volontairement ralenti le fonctionnement de Starlink en Ukraine pour empêcher ce qu'elle qualifie d'utilisation abusive, en limitant les connexions pour les appareils rapides. L'entreprise a précisé que l'armée de l'air américaine (Air Force) était en accord avec ces restrictions portant sur les communications de drones ukrainiens. Ces révélations interviennent alors que SpaceX fait face à des enquêtes de la part du Congrès américain. L'entreprise n'a pas fourni de précisions sur l'implication éventuelle du dirigeant Elon Musk ou du président Donald Trump dans cette décision."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Starlink est un service d'accès à Internet par satellite développé par l'entreprise SpaceX, largement utilisé en Ukraine dans le cadre du conflit en cours. Les articles ne précisent pas le contexte géopolitique global ni les détails des enquêtes menées par le Congrès américain."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni les prochaines échéances concernant ces enquêtes parlementaires ou l'évolution des restrictions sur le réseau."
+   }
+  ],
+  "retenir": "En décembre 2026, SpaceX a détaillé les restrictions imposées sur le réseau Starlink en Ukraine pour limiter son utilisation sur des appareils rapides.",
+  "sources": [
+   {
+    "nom": "The Verge",
+    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+   },
+   {
+    "nom": "Ars Technica",
+    "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "date": "2026-12-23",
+  "edition": "soir",
+  "publie_le": "2026-12-23T22:52:20+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/pseudonymes-adresses-photos-le-piratage-de-la-carte-de-presse-expose-des-milliers-de-journalistes-en-france.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Piratage de la carte de presse : la France arrête un pirate de 19 ans",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
+    "en_tete": true
+   }
+  ],
+  "titre": "Piratage de la carte de presse : un jeune de 19 ans arrêté à Tours",
+  "bref": "Un jeune homme de dix-neuf ans a été interpellé à Tours le 23 décembre 2026, soupçonné d'être à l'origine d'une cyberattaque contre la Commission de la carte d'identité des journalistes professionnels. Cette fuite de données a compromis les informations de 156 839 comptes de professionnels de l'information.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La Commission de la carte d'identité des journalistes professionnels, l'instance qui délivre chaque année leur carte aux journalistes professionnels, a été victime d'un piratage informatique. Un homme de dix-neuf ans a été interpellé à Tours par les autorités françaises sous le soupçon d'être l'auteur de cette fuite de données intervenue un lundi de décembre 2026. La cyberattaque a entraîné le vol de données personnelles comprenant des identités, des adresses, des photos et des pseudonymes liés à 156 839 comptes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Commission de la carte d'identité des journalistes professionnels est l'organisme français chargé de délivrer chaque année leur carte d'identification aux journalistes professionnels. Cette fuite de données personnelles est qualifiée de particulièrement sensible en raison des risques qu'elle fait peser sur la sécurité des professionnels de l'information."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles sources ne précisent pas la suite de la procédure judiciaire ni les mesures correctives prises par l'institution."
+   }
+  ],
+  "retenir": "156 839 comptes de journalistes ont été compromis lors de ce piratage.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/pseudonymes-adresses-photos-le-piratage-de-la-carte-de-presse-expose-des-milliers-de-journalistes-en-france.html"
    }
   ]
  }
