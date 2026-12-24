@@ -9604,7 +9604,7 @@
   "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 7,
+   "articles": 8,
    "premieres_positions": 4
   },
   "reprises": [
@@ -9627,6 +9627,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-de-la-coulee-de-boue-dans-les-andes-au-perou-s-alourdit-a-61-morts_8342432.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le bilan de la coulée de boue dans les Andes, au Pérou, s'alourdit à 61 morts",
     "en_tete": false
    },
    {
@@ -9685,7 +9692,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-23T22:52:20+01:00"
+  "couverture_actualisee_le": "2026-12-24T15:44:44+01:00"
  },
  {
   "id": 135,
@@ -10064,13 +10071,20 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Géopolitique",
-  "score": 21,
+  "score": 24,
   "couverture": {
-   "medias": 5,
-   "articles": 8,
+   "medias": 6,
+   "articles": 10,
    "premieres_positions": 6
   },
   "reprises": [
+   {
+    "url": "https://courrierinternational.com/une/une-du-jour-catherine-pollard-devient-la-premiere-femme-secretaire-generale-de-l-onu-par-interim_297762",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Catherine Pollard devient la première femme secrétaire générale de l’ONU (par intérim)",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
     "media": "france24",
@@ -10112,6 +10126,13 @@
     "nom": "Le Monde",
     "titre": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
     "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/24/en-images-la-nouvelle-secretaire-generale-de-l-onu-par-interim-la-diplomate-guyanienne-catherine-pollard_6825080_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En images, la nouvelle secrétaire générale par intérim de l’ONU, la diplomate guyanienne Catherine Pollard",
+    "en_tete": false
    },
    {
     "url": "https://rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
@@ -10159,7 +10180,7 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim"
    }
   ],
-  "couverture_actualisee_le": "2026-12-23T22:52:20+01:00"
+  "couverture_actualisee_le": "2026-12-24T15:44:44+01:00"
  },
  {
   "id": 140,
@@ -10874,18 +10895,39 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 21,
+  "score": 34,
   "couverture": {
-   "medias": 4,
-   "articles": 16,
-   "premieres_positions": 9
+   "medias": 6,
+   "articles": 29,
+   "premieres_positions": 16
   },
   "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/geopolitique-debut-de-la-treve-de-noel-en-ukraine-apres-24-heures-de-bombardements-russes-intensifs_297729",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Début de la trêve de Noël en Ukraine, après vingt-quatre heures de bombardements russes intensifs",
+    "en_tete": false
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/24/ukraine-une-fragile-treve-de-noel-entre-en-vigueur-apres-de-meurtrieres-frappes-russes",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Ukraine : une fragile trêve de Noël entre en vigueur après de meurtrières frappes russes",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
     "media": "france24",
     "nom": "France 24",
     "titre": "Ukraine en direct : la trêve de Noël avec la Russie entre en vigueur",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
     "en_tete": false
    },
    {
@@ -10924,6 +10966,41 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le cessez-le-feu de Noël en place entre la Russie et l'Ukraine",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-noel-une-treve-fragile-dans-la-capitale-ukrainienne_8342891.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Avant Noël, une trêve fragile dans la capitale ukrainienne",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/des-bombardements-russes-frappent-l-ukraine-a-quelques-heures-de-la-treve-de-noel_8341565.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -10952,6 +11029,27 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/peut-etre-que-ce-sera-plus-calme-que-d-habitude-une-treve-de-noel-fragile-en-ukraine_8342672.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Peut-être que ce sera plus calme que d'habitude\" : une trêve de Noël fragile en Ukraine",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/ukraine-russie-la-treve-de-noel-va-t-elle-durer_8343002.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "UKRAINE / RUSSIE : la trève de Noël va-t-elle durer ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Russie et l'Ukraine s'accusent mutuellement de \"violations\" de la trêve de Noël",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/monde/russie/en-russie-la-mefiance-avant-le-debut-de-la-treve-de-noel-avec-l-ukraine_8341292.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -10973,6 +11071,13 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-treve-de-noel-entree-en-vigueur-mercredi-soir_6823647_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : Kiev et Moscou s’accusent mutuellement de violer la trêve de Noël, entrée en vigueur mercredi soir",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
     "media": "rfi",
     "nom": "RFI",
@@ -10984,6 +11089,13 @@
     "media": "rfi",
     "nom": "RFI",
     "titre": "Ukraine: nouvelles frappes russes sur Kiev et Zaporijjia à quelques heures de la trêve de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "EN DIRECT - Ukraine: Kiev et Moscou s'accusent mutuellement de violer la trêve de Noël malgré une situation «calme»",
     "en_tete": true
    },
    {
@@ -11021,7 +11133,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-23T22:52:20+01:00"
+  "couverture_actualisee_le": "2026-12-24T15:44:44+01:00"
  },
  {
   "id": 152,
@@ -11321,11 +11433,11 @@
   "edition": "soir",
   "publie_le": "2026-12-23T22:52:20+01:00",
   "rubrique": "Politique européenne",
-  "score": 8,
+  "score": 9,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "articles": 3,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -11333,6 +11445,13 @@
     "media": "euronews",
     "nom": "Euronews",
     "titre": "Espagne : le nouveau Parlement s'installe, les négociations avec l'extrême droite se poursuivent",
+    "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/24/espagne-la-droite-veut-imposer-le-castillan-au-parlement-les-langues-regionales-menacees",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Espagne : la droite veut imposer le castillan au Parlement, les langues régionales menacées",
     "en_tete": true
    },
    {
@@ -11369,7 +11488,8 @@
     "nom": "Euronews",
     "url": "https://fr.euronews.com/2026/12/23/espagne-le-nouveau-parlement-sinstalle-les-negociations-avec-lextreme-droite-se-poursuiven"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-24T15:44:44+01:00"
  },
  {
   "id": 157,
@@ -11628,6 +11748,396 @@
    {
     "nom": "01net",
     "url": "https://www.01net.com/actualites/pseudonymes-adresses-photos-le-piratage-de-la-carte-de-presse-expose-des-milliers-de-journalistes-en-france.html"
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "date": "2026-12-24",
+  "edition": "matin",
+  "publie_le": "2026-12-24T15:44:44+01:00",
+  "rubrique": "Politique française",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Comment les candidats réagissent-ils au changement de date ?",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Présidentielle : parrainages, candidatures, campagne, temps de parole… Tout ce qui évolue avec le changement de date",
+    "en_tete": true
+   }
+  ],
+  "titre": "Élection présidentielle 2027 avancée aux 11 et 25 avril",
+  "bref": "Le président de la République Emmanuel Macron a décidé d'avancer d'une semaine le scrutin de l'élection présidentielle de 2027. Les votes se dérouleront désormais les 11 et 25 avril 2027.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'Élysée a annoncé le changement des dates de l'élection présidentielle 2027, fixant le premier tour le 11 avril et le second tour le 25 avril 2027. Cette modification de calendrier entraîne des changements sur toute l'organisation de la campagne, notamment concernant les parrainages, les candidatures et les temps de parole, et suscite des réactions mitigées parmi les principaux candidats."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas d'éléments de contexte supplémentaires concernant cette décision."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de cet événement."
+   }
+  ],
+  "retenir": "Les élections présidentielles de 2027 sont fixées aux 11 et 25 avril 2027.",
+  "sources": [
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "date": "2026-12-24",
+  "edition": "matin",
+  "publie_le": "2026-12-24T15:44:44+01:00",
+  "rubrique": "Politique française",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Election présidentielle 2027 : les dates avancées par l'Élysée",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/presidentielle-2027-les-dates-de-lelection-avancees-dune-semaine-les-11-et-25-avril-20261223_KSCHZGF7MRFFDBFLM2L7FQF2AQ",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Présidentielle 2027 : les dates du vote avancées, une décision encore contestée",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/les-dates-importantes-de-lelection-presidentielle-2027-20260720_OPOG36RJAREFRNMYZIKJJ2E6JM",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Les dates importantes de l’élection présidentielle 2027",
+    "en_tete": true
+   }
+  ],
+  "titre": "Présidentielle 2027 : l'Élysée avance les dates des deux tours",
+  "bref": "L'institution présidentielle française a annoncé le 23 décembre 2026 avancer les dates de l'élection présidentielle aux 11 et 25 avril 2027. Ce changement d'une semaine vise à éviter que le second tour ne se tienne au lendemain des défilés du 1er-Mai.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'Élysée a décidé d'avancer d'une semaine les deux tours de l'élection présidentielle de 2027, qui se tiendront désormais les 11 et 25 avril au lieu des 18 avril et 2 mai initialement prévus. Cette décision, annoncée le 23 décembre 2026, suscite des contestations et ne fait pas l'unanimité parmi les partis politiques, bien qu'une majorité d'entre eux contestait les choix initiaux."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les dates initialement envisagées pour le scrutin coïncidaient avec la période du 1er-Mai, dont les défilés revêtent une dimension politique marquée, ce qui a motivé ce changement de calendrier de la part de l'exécutif."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements concernant ce calendrier électoral."
+   }
+  ],
+  "retenir": "L'élection présidentielle française de 2027 est fixée aux 11 et 25 avril 2027 par l'Élysée.",
+  "sources": [
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/les-dates-importantes-de-lelection-presidentielle-2027-20260720_OPOG36RJAREFRNMYZIKJJ2E6JM/"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e"
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "date": "2026-12-24",
+  "edition": "matin",
+  "publie_le": "2026-12-24T15:44:44+01:00",
+  "rubrique": "Géopolitique",
+  "score": 12,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/asie/un-attentat-suicide-dans-le-nord-ouest-du-pakistan-fait-au-moins-27-morts_8342588.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Un attentat-suicide fait au moins 27 morts dans le nord-ouest du Pakistan",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
+    "en_tete": false
+   }
+  ],
+  "titre": "Attentat-suicide au Pakistan : au moins 27 morts",
+  "bref": "Un attentat-suicide a causé la mort d'au moins 27 personnes lors d'une prière funéraire dans le nord-ouest du Pakistan. L'attaque a également fait 37 blessés selon un porte-parole du gouvernement provincial.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un attentat-suicide s'est produit le jeudi 24 décembre 2026 pendant des funérailles dans la province de Khyber Pakhtunkhwa, située dans le nord-ouest du Pakistan (certains médias mentionnent le nord-est). L'explosion a fait au moins 27 morts et 37 blessés, d'après les annonces d'un porte-parole du gouvernement provincial. Le ministre de l'Intérieur pakistanais a condamné l'attaque."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La province du Khyber Pakhtunkhwa a été placée en état d'urgence en novembre 2026 en raison de l'incapacité du gouvernement local à endiguer une insurrection dont la violence s'accroît."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Au moins 27 personnes ont été tuées et 37 blessées dans un attentat-suicide le 24 décembre 2026 au Pakistan.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/asie/un-attentat-suicide-dans-le-nord-ouest-du-pakistan-fait-au-moins-27-morts_8342588.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts"
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "date": "2026-12-24",
+  "edition": "matin",
+  "publie_le": "2026-12-24T15:44:44+01:00",
+  "rubrique": "Tech",
+  "score": 16,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Sale of Meta smart glasses banned in Netherlands",
+    "en_tete": true
+   },
+   {
+    "url": "https://thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "media": "thefirewall.eu",
+    "nom": "www.thefirewall.eu",
+    "titre": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "en_tete": true
+   },
+   {
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
+    "media": "uitspraken.rechtspraak.nl",
+    "nom": "uitspraken.rechtspraak.nl",
+    "titre": "Meta Glasses Banned in the Netherlands",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "en_tete": true
+   }
+  ],
+  "titre": "Interdiction de vente des lunettes connectées Meta aux Pays-Bas",
+  "bref": "Un tribunal néerlandais a ordonné le 24 décembre 2026 l'arrêt immédiat de la vente des lunettes connectées de l'entreprise Meta sur le territoire national. Cette décision fait suite à un constat de non-conformité avec les règles de protection de la vie privée.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 24 décembre 2026, un juge néerlandais a prononcé une interdiction de vente des lunettes connectées de l'entreprise américaine Meta dans tout le pays. Selon la juridiction, l'entreprise n'a pas mis en place les dispositifs nécessaires pour protéger la vie privée des tiers, violant ainsi le Règlement général sur la protection des données (RGPD) en traitant les images capturées par les caméras des appareils."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'affaire a été portée devant la justice par les organisations Offlimits et The Firewall, qui ont obtenu gain de cause lors d'une procédure en référé. Le RGPD est la réglementation européenne en matière de protection des données personnelles et de la vie privée."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'entreprise Meta a annoncé son intention de faire appel de cette décision, qu'elle qualifie de reposant sur une évaluation incorrecte de ses produits et de ses mesures de protection de la vie privée."
+   }
+  ],
+  "retenir": "La vente des lunettes connectées de Meta a été interdite aux Pays-Bas à effet immédiat le 24 décembre 2026 par décision de justice.",
+  "sources": [
+   {
+    "nom": "The Verge",
+    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+   },
+   {
+    "nom": "uitspraken.rechtspraak.nl",
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+   },
+   {
+    "nom": "www.thefirewall.eu",
+    "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "date": "2026-12-24",
+  "edition": "matin",
+  "publie_le": "2026-12-24T15:44:44+01:00",
+  "rubrique": "Tech",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/renverser-par-un-bus-jensen-huang-prepare-nvidia-au-pire.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "« Renverser par un bus » : Jensen Huang prépare Nvidia au pire",
+    "en_tete": false
+   },
+   {
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "media": "vectorwire.ai",
+    "nom": "vectorwire.ai",
+    "titre": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "en_tete": true
+   },
+   {
+    "url": "https://zdnet.fr/actualites/sous-le-flot-des-affaires-comment-nvidia-prepare-lapres-jensen-huang-510927.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "Sous le flot des affaires, comment Nvidia prépare l'après-Jensen Huang",
+    "en_tete": true
+   }
+  ],
+  "titre": "Nvidia devient une entreprise de modèles d'intelligence artificielle",
+  "bref": "Jensen Huang a annoncé que l'entreprise de technologie Nvidia se positionne désormais comme une société concevant des modèles d'intelligence artificielle de pointe. Il a également officialisé la mise en place d'une équipe de crise intérimaire et d'un plan de succession.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Jensen Huang, dirigeant de l'entreprise spécialisée dans les puces électroniques Nvidia, a déclaré que la firme allait désormais concevoir des modèles d'intelligence artificielle frontaliers. Parallèlement, l'entreprise a formalisé la création d'une équipe de direction intérimaire prête à prendre le relais en cas de disparition soudaine de sa direction, s'entourant d'un responsable de la conformité et d'anciens spécialistes du renseignement, tout en modifiant son modèle économique pour louer ses puces plutôt que les vendre."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Nvidia est une grande entreprise technologique mondialement connue pour la fabrication de semi-conducteurs et de processeurs graphiques, devenus centraux dans le développement des technologies d'intelligence artificielle au cours des années 2020."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas les échéances ou les suites détaillées de ces décisions."
+   }
+  ],
+  "retenir": "En décembre 2026, Nvidia officialise sa transition vers la création de modèles d'intelligence artificielle et met en place une équipe de succession et de crise.",
+  "sources": [
+   {
+    "nom": "vectorwire.ai",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/renverser-par-un-bus-jensen-huang-prepare-nvidia-au-pire.html"
+   },
+   {
+    "nom": "ZDNet",
+    "url": "https://www.zdnet.fr/actualites/sous-le-flot-des-affaires-comment-nvidia-prepare-lapres-jensen-huang-510927.htm#xtor=RSS-1"
+   }
+  ]
+ },
+ {
+  "id": 166,
+  "date": "2026-12-24",
+  "edition": "matin",
+  "publie_le": "2026-12-24T15:44:44+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/marques/meta/3377311_coup-dur-pour-meta-en-europe-ses-lunettes-connectees-ray-ban-et-oakley-bannies-aux-pays-bas-et-son-ia-bloquee",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Coup dur pour Meta en Europe : ses lunettes connectées Ray-Ban et Oakley bannies aux Pays-Bas et son IA bloquée",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+    "en_tete": true
+   }
+  ],
+  "titre": "Interdiction de vente des lunettes connectées Meta aux Pays-Bas",
+  "bref": "Le tribunal d'Amsterdam a prononcé une interdiction immédiate de la vente des lunettes connectées de l'entreprise américaine Meta. Cette décision provisoire concerne notamment les modèles des marques Ray-Ban et Oakley.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 24 décembre 2026, la justice néerlandaise a rendu une décision en référé interdisant à Meta de vendre ses lunettes connectées aux Pays-Bas avec effet immédiat. Les modèles visés incluent ceux développés avec Ray-Ban et Oakley, et l'intelligence artificielle associée est également bloquée."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La juridiction néerlandaise a motivé sa décision par des atteintes jugées massives et systématiques à la vie privée par les défenseurs de cette cause, ouvrant potentiellement la voie à d'autres actions similaires au sein de l'Union européenne."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'entreprise Meta a annoncé son intention de faire appel, bien que cette démarche ne suspende pas l'application immédiate de l'interdiction de vente."
+   }
+  ],
+  "retenir": "Le 24 décembre 2026, la justice néerlandaise a interdit à Meta la vente de ses lunettes connectées aux Pays-Bas.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/marques/meta/3377311_coup-dur-pour-meta-en-europe-ses-lunettes-connectees-ray-ban-et-oakley-bannies-aux-pays-bas-et-son-ia-bloquee"
    }
   ]
  }
