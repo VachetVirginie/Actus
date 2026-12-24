@@ -9601,10 +9601,10 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Écologie",
-  "score": 13,
+  "score": 16,
   "couverture": {
-   "medias": 3,
-   "articles": 8,
+   "medias": 4,
+   "articles": 10,
    "premieres_positions": 4
   },
   "reprises": [
@@ -9613,6 +9613,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Pérou : au moins 34 morts dans une nouvelle coulée de boue dans les Andes",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
     "en_tete": false
    },
    {
@@ -9663,6 +9670,13 @@
     "nom": "Le Monde",
     "titre": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
+    "en_tete": false
    }
   ],
   "titre": "Fin des recherches après une coulée de boue meurtrière au Pérou",
@@ -9692,7 +9706,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-24T15:44:44+01:00"
+  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
  },
  {
   "id": 135,
@@ -10895,11 +10909,11 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 34,
+  "score": 35,
   "couverture": {
    "medias": 6,
-   "articles": 29,
-   "premieres_positions": 16
+   "articles": 33,
+   "premieres_positions": 17
   },
   "reprises": [
    {
@@ -10929,6 +10943,13 @@
     "nom": "France 24",
     "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+    "en_tete": true
    },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
@@ -10973,6 +10994,13 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
+    "en_tete": false
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
     "media": "france24",
     "nom": "France 24",
@@ -11012,6 +11040,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "DIRECT. Guerre en Ukraine : une nouvelle frappe sur Kiev fait quatre morts à la veille de la trêve de Noël",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Guerre en Ukraine : un Noël particulier sur le front",
     "en_tete": false
    },
    {
@@ -11099,6 +11134,13 @@
     "en_tete": true
    },
    {
+    "url": "https://rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Guerre en Ukraine: dans le Donbass, une trêve de Noël pour évacuer les civils sous la menace russe",
+    "en_tete": false
+   },
+   {
     "url": "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261223-tr%C3%AAve-de-no%C3%ABl-en-ukraine-par-la-russie-on-sait-qu-on-ne-peut-pas-croire-moscou",
     "media": "rfi",
     "nom": "RFI",
@@ -11133,7 +11175,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-24T15:44:44+01:00"
+  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
  },
  {
   "id": 152,
@@ -11813,10 +11855,10 @@
   "edition": "matin",
   "publie_le": "2026-12-24T15:44:44+01:00",
   "rubrique": "Politique française",
-  "score": 7,
+  "score": 10,
   "couverture": {
-   "medias": 2,
-   "articles": 3,
+   "medias": 3,
+   "articles": 5,
    "premieres_positions": 1
   },
   "reprises": [
@@ -11825,6 +11867,20 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Election présidentielle 2027 : les dates avancées par l'Élysée",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
     "en_tete": false
    },
    {
@@ -11868,7 +11924,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
  },
  {
   "id": 163,
@@ -11876,13 +11933,20 @@
   "edition": "matin",
   "publie_le": "2026-12-24T15:44:44+01:00",
   "rubrique": "Géopolitique",
-  "score": 12,
+  "score": 15,
   "couverture": {
-   "medias": 4,
-   "articles": 4,
+   "medias": 5,
+   "articles": 5,
    "premieres_positions": 0
   },
   "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/terrorisme-au-pakistan-un-attentat-suicide-visant-des-funerailles-fait-au-moins-27-morts_297796",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Au Pakistan, un attentat suicide visant des funérailles fait au moins 27 morts",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
     "media": "france24",
@@ -11942,7 +12006,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
  },
  {
   "id": 164,
@@ -11950,18 +12015,39 @@
   "edition": "matin",
   "publie_le": "2026-12-24T15:44:44+01:00",
   "rubrique": "Tech",
-  "score": 16,
+  "score": 26,
   "couverture": {
-   "medias": 4,
-   "articles": 4,
-   "premieres_positions": 4
+   "medias": 7,
+   "articles": 7,
+   "premieres_positions": 5
   },
   "reprises": [
+   {
+    "url": "https://aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+    "en_tete": false
+   },
    {
     "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
     "media": "feeds.bbci.co.uk",
     "nom": "BBC News",
     "titre": "Sale of Meta smart glasses banned in Netherlands",
+    "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+    "en_tete": false
+   },
+   {
+    "url": "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+    "media": "reuters.com",
+    "nom": "www.reuters.com",
+    "titre": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
     "en_tete": true
    },
    {
@@ -12016,7 +12102,8 @@
     "nom": "www.thefirewall.eu",
     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
  },
  {
   "id": 165,
@@ -12138,6 +12225,271 @@
    {
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/marques/meta/3377311_coup-dur-pour-meta-en-europe-ses-lunettes-connectees-ray-ban-et-oakley-bannies-aux-pays-bas-et-son-ia-bloquee"
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "date": "2026-12-24",
+  "edition": "soir",
+  "publie_le": "2026-12-24T22:54:05+01:00",
+  "rubrique": "Politique française",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+    "en_tete": true
+   }
+  ],
+  "titre": "Rasonque en France : accord pour un accès accéléré au traitement",
+  "bref": "Le président français Emmanuel Macron annonce le 24 décembre 2026 qu'un accord a été conclu avec le laboratoire américain pour un accès accéléré au médicament Rasonque en France. Cette décision intervient après l'appel médiatique et la saisine de la justice par Valérie Paecht, une patiente atteinte d'un cancer du pancréas.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 24 décembre 2026, Emmanuel Macron annonce l'obtention d'un engagement du laboratoire américain commercialisant le Rasonque, un traitement innovant contre le cancer du pancréas à base de daraxonrasib. Cette annonce fait suite à l'appel lancé le lundi 21 décembre 2026 dans le journal télévisé de 20 Heures par Valérie Paecht, une patiente française atteinte de cette maladie, et à sa saisine le 22 décembre 2026 de la Cour de justice de la République pour non-assistance à personne en péril."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le médicament Rasonque, à base de daraxonrasib, avait reçu une autorisation au niveau de l'Union européenne à la mi-novembre 2026, mais il n'était pas encore disponible en France. Le gouvernement français a accentué sa pression sur le laboratoire pour permettre l'utilisation de ce traitement, que la patiente réclamait pour vivre quelques mois supplémentaires."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'accès accéléré au médicament Rasonque en France doit devenir une réalité dès janvier 2027."
+   }
+  ],
+  "retenir": "Un accord a été annoncé le 24 décembre 2026 pour un accès accéléré en France au traitement Rasonque dès janvier 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque"
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "date": "2026-12-24",
+  "edition": "soir",
+  "publie_le": "2026-12-24T22:54:05+01:00",
+  "rubrique": "Politique française",
+  "score": 16,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
+    "en_tete": true
+   }
+  ],
+  "titre": "Macron demande à l'Iran de cesser ses actions hostiles",
+  "bref": "Le président français Emmanuel Macron s'est entretenu par téléphone le 24 décembre 2026 avec le président iranien Massoud Pezeshkian pour lui demander de faire cesser les actions hostiles contre la France. Massoud Pezeshkian a rejeté fermement les accusations françaises de cyberattaque.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Lors d'un entretien téléphonique, le président français Emmanuel Macron a condamné des actions hostiles de l'Iran à l'encontre de la France et a exigé qu'elles cessent impérativement. Les discussions ont également porté sur la situation dans le détroit d'Ormuz. Le président iranien, Massoud Pezeshkian, a rejeté fermement les accusations de la France."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Paris avait attribué à une unité relevant des gardiens de la révolution, une institution iranienne, la responsabilité d'une cyberattaque ayant ciblé dans la nuit du 11 au 12 octobre des contrôleurs de réfrigération de supermarchés."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cet entretien."
+   }
+  ],
+  "retenir": "Le 24 décembre 2026, Emmanuel Macron a demandé au président iranien de faire cesser les actions hostiles contre la France, ce que ce dernier a rejeté.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
+ },
+ {
+  "id": 169,
+  "date": "2026-12-24",
+  "edition": "soir",
+  "publie_le": "2026-12-24T22:54:05+01:00",
+  "rubrique": "Géopolitique",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Donald Trump affirme qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+    "en_tete": true
+   }
+  ],
+  "titre": "Trump décidera d'une intervention militaire contre Cuba sous peu",
+  "bref": "Le président américain Donald Trump a affirmé qu'il déciderait au cours des prochaines semaines d'une éventuelle intervention militaire contre Cuba. Cette déclaration intervient alors que Washington intensifie sa pression sur l'île communiste.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président des États-Unis, Donald Trump, a déclaré qu'il déterminerait dans les « prochaines semaines » s'il convient de mener une intervention militaire contre Cuba. Interrogé sur la possibilité de renverser les dirigeants de La Havane, il a affirmé qu'« quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, voire plus rapidement."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette situation s'inscrit dans un contexte de pression accrue de Washington sur Cuba, marqué notamment par la capture du président vénézuélien Nicolas Maduro au début de l'année 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "Donald Trump décidera au cours des prochaines semaines d'une éventuelle intervention militaire des États-Unis contre Cuba.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
+   }
+  ]
+ },
+ {
+  "id": 170,
+  "date": "2026-12-24",
+  "edition": "soir",
+  "publie_le": "2026-12-24T22:54:05+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
+    "en_tete": true
+   },
+   {
+    "url": "https://zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "Mistral Discovery, l'offensive scientifique de Mistral AI qui pose question",
+    "en_tete": true
+   }
+  ],
+  "titre": "Mistral AI lance Discovery, son laboratoire de recherche scientifique",
+  "bref": "L'entreprise française Mistral AI annonce le lancement de Mistral Discovery, un nouveau laboratoire de recherche scientifique. Cette structure vise à développer des modèles d'intelligence artificielle ouverts, souverains et de pointe.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Mistral AI a officialisé la création de Mistral Discovery, une équipe de recherche inspirée des Bell Labs. Ce projet ambitionne de repousser les limites informatiques à travers des partenariats internationaux et de séduire des chercheurs issus d'institutions telles que le Centre national de la recherche scientifique, l'Institut national de recherche en informatique et en automatique et le Conseil européen pour la recherche nucléaire, en proposant une intelligence artificielle scientifique ouverte et économique face aux acteurs dominants que sont OpenAI et Anthropic."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Mistral AI est une entreprise spécialisée dans le développement de modèles d'intelligence artificielle. Les Bell Labs, qui servent de référence à ce nouveau laboratoire, constituent un centre historique de recherche et de développement américain célèbre pour ses innovations technologiques majeures au XXe siècle."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Mistral AI a lancé en décembre 2026 le laboratoire Mistral Discovery pour faire progresser la recherche scientifique grâce à l'intelligence artificielle.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/"
+   },
+   {
+    "nom": "ZDNet",
+    "url": "https://www.zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm#xtor=RSS-1"
    }
   ]
  }
