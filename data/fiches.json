@@ -9601,13 +9601,20 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Écologie",
-  "score": 16,
+  "score": 18,
   "couverture": {
    "medias": 4,
-   "articles": 10,
-   "premieres_positions": 4
+   "articles": 12,
+   "premieres_positions": 6
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261223-p%C3%A9rou-au-moins-34-morts-dans-une-nouvelle-coul%C3%A9e-de-boue-dans-les-andes",
     "media": "france24",
@@ -9672,6 +9679,13 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes",
     "media": "rfi",
     "nom": "RFI",
@@ -9706,7 +9720,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
+  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
  },
  {
   "id": 135,
@@ -10909,11 +10923,11 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 37,
+  "score": 40,
   "couverture": {
    "medias": 6,
-   "articles": 39,
-   "premieres_positions": 19
+   "articles": 42,
+   "premieres_positions": 22
   },
   "reprises": [
    {
@@ -11029,11 +11043,25 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-en-ukraine-les-48-heures-de-tr%C3%AAve-pour-no%C3%ABl-touchent-%C3%A0-leur-fin",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin",
+    "en_tete": true
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
     "media": "france24",
     "nom": "France 24",
     "titre": "La trêve fragile entre Kiev et Moscou tient malgré des violations évoquées de part et d'autre",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-noel-une-treve-fragile-dans-la-capitale-ukrainienne_8342891.html",
@@ -11148,6 +11176,13 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : la trêve de quarante-huit heures à l’occasion de Noël a pris fin",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
     "media": "rfi",
     "nom": "RFI",
@@ -11217,7 +11252,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-25T15:37:57+01:00"
+  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
  },
  {
   "id": 152,
@@ -12722,11 +12757,11 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Politique européenne",
-  "score": 12,
+  "score": 17,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -12737,10 +12772,24 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
     "en_tete": true
    },
    {
@@ -12781,7 +12830,8 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
  },
  {
   "id": 174,
@@ -12920,11 +12970,11 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Géopolitique",
-  "score": 9,
+  "score": 14,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 0
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -12942,10 +12992,24 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
     "en_tete": false
    }
   ],
@@ -12979,7 +13043,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
  },
  {
   "id": 177,
@@ -13043,13 +13108,20 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Tech",
-  "score": 7,
+  "score": 8,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 1
+   "articles": 3,
+   "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://frandroid.com/guide-dachat/guides-dachat-gaming/1302315_les-meilleures-manettes-pour-nintendo-switch",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Quelles sont les meilleures manettes pour Nintendo Switch 2 ?",
+    "en_tete": true
+   },
    {
     "url": "https://frandroid.com/produits-android/2914919_nintendo-switch-2-nos-conseils-pour-debuter-et-profiter-de-sa-nouvelle-console",
     "media": "frandroid",
@@ -13090,6 +13162,133 @@
    {
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/produits-android/2914919_nintendo-switch-2-nos-conseils-pour-debuter-et-profiter-de-sa-nouvelle-console"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
+ },
+ {
+  "id": 179,
+  "date": "2026-12-25",
+  "edition": "soir",
+  "publie_le": "2026-12-25T22:53:46+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
+    "en_tete": true
+   }
+  ],
+  "titre": "Inondations mortelles à Kinshasa et au Paraguay en décembre",
+  "bref": "De fortes pluies ont provoqué des inondations meurtrières à Kinshasa, capitale de la République démocratique du Congo, et au Paraguay. Ces intempéries ont causé la mort de 115 personnes à Kinshasa et d'au moins 28 personnes au Paraguay.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "À Kinshasa, capitale de la République démocratique du Congo, au moins 115 personnes ont péri dans des inondations et des glissements de terrain causés par de fortes précipitations qui ont fait déborder la rivière Ndjili et son affluent, touchant au moins 5 600 foyers. Au Paraguay, au moins 28 personnes sont mortes et plus de 45 000 familles ont été touchées par de très fortes pluies."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "À Kinshasa, ces inondations surviennent dans un contexte d'urbanisation rapide qui a contraint des habitants à s'installer le long des berges, combiné à un système de drainage urbain défaillant. Au Paraguay, ces intempéries sont provoquées par le phénomène climatique El Niño."
+   },
+   {
+    "label": "La suite",
+    "texte": "Au Paraguay, les fortes pluies ne vont pas cesser avant la fin de l'année 2026. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "Au moins 115 morts ont été recensés à Kinshasa et 28 au Paraguay à la suite de fortes inondations en décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 180,
+  "date": "2026-12-25",
+  "edition": "soir",
+  "publie_le": "2026-12-25T22:53:46+01:00",
+  "rubrique": "Politique française",
+  "score": 9,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+    "en_tete": true
+   }
+  ],
+  "titre": "Le Rasonque arrive en France dès janvier contre le cancer",
+  "bref": "Le traitement Rasonque contre le cancer du pancréas sera disponible en France dès janvier 2027. Cette décision fait suite à un accord obtenu par le président français auprès du laboratoire américain Revolution Medicines.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Emmanuel Macron a annoncé jeudi 24 décembre 2026 avoir obtenu un engagement du laboratoire pharmaceutique américain Revolution Medicines pour accélérer l'accès au Rasonque, un médicament destiné aux patients atteints d'un cancer du pancréas métastatique."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le Rasonque est un traitement anticancéreux qui a reçu une autorisation dans l'Union européenne à la mi-novembre 2026. L'annonce de sa mise à disposition rapide en France fait suite à un appel public lancé dans un journal télévisé par une patiente atteinte de cette pathologie, Valérie Paecht, qui sollicitait un accès au médicament pour prolonger son espérance de vie."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le traitement doit faire son entrée sur le marché français dès le mois de janvier 2027."
+   }
+  ],
+  "retenir": "Le traitement Rasonque sera disponible en France dès janvier 2027 à la suite d'un accord conclu en décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier"
    }
   ]
  }
