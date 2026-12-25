@@ -10909,11 +10909,11 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 35,
+  "score": 37,
   "couverture": {
    "medias": 6,
-   "articles": 33,
-   "premieres_positions": 17
+   "articles": 39,
+   "premieres_positions": 19
   },
   "reprises": [
    {
@@ -10950,6 +10950,13 @@
     "nom": "France 24",
     "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
+    "en_tete": false
    },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
@@ -11022,6 +11029,13 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La trêve fragile entre Kiev et Moscou tient malgré des violations évoquées de part et d'autre",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-noel-une-treve-fragile-dans-la-capitale-ukrainienne_8342891.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -11036,11 +11050,32 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "DIRECT. L'Ukraine et la Russie dénoncent des violations de la trêve de Noël, qui prend fin dans quelques heures",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "DIRECT. Guerre en Ukraine : une nouvelle frappe sur Kiev fait quatre morts à la veille de la trêve de Noël",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "En Ukraine, la trêve de Noël menacée",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html",
@@ -11141,6 +11176,13 @@
     "en_tete": false
    },
    {
+    "url": "https://rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "EN DIRECT - Guerre en Ukraine: Moscou et Kiev dénoncent des violations à l'approche de la fin de la trêve de Noël",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261223-tr%C3%AAve-de-no%C3%ABl-en-ukraine-par-la-russie-on-sait-qu-on-ne-peut-pas-croire-moscou",
     "media": "rfi",
     "nom": "RFI",
@@ -11175,7 +11217,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
+  "couverture_actualisee_le": "2026-12-25T15:37:57+01:00"
  },
  {
   "id": 152,
@@ -12301,11 +12343,11 @@
   "edition": "soir",
   "publie_le": "2026-12-24T22:54:05+01:00",
   "rubrique": "Politique française",
-  "score": 16,
+  "score": 17,
   "couverture": {
    "medias": 4,
-   "articles": 4,
-   "premieres_positions": 4
+   "articles": 5,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -12313,6 +12355,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
     "en_tete": true
    },
    {
@@ -12368,7 +12417,7 @@
     "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france"
    }
   ],
-  "couverture_actualisee_le": "2026-12-24T22:54:05+01:00"
+  "couverture_actualisee_le": "2026-12-25T15:37:57+01:00"
  },
  {
   "id": 169,
@@ -12490,6 +12539,557 @@
    {
     "nom": "ZDNet",
     "url": "https://www.zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm#xtor=RSS-1"
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Écologie",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "EN IMAGES. Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/usa/neige-vent-et-pluies-torrentielles-la-fete-de-noel-perturbee-par-les-intemperies-aux-etats-unis_8344055.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Neige, vent et pluies torrentielles : la fête de Noël perturbée par les intempéries aux Etats-Unis",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année",
+    "en_tete": true
+   }
+  ],
+  "titre": "Intempéries aux Etats-Unis : fortes pluies et neige pour Noël",
+  "bref": "Les fêtes de fin d'année aux États-Unis sont perturbées par d'importantes intempéries marquant le pays de part et d'autre. De fortes chutes de neige, du blizzard et des pluies torrentielles provoquent des coupures d'électricité et des perturbations des transports.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le pays se trouve coupé en deux avec des chutes de neige et du blizzard dans le Nord-Ouest et le Midwest, tandis que l'Est subit des pluies intenses et des vents violents. Dans l'après-midi du jeudi 24 décembre 2026, plus de 254 000 foyers et entreprises sont privés d'électricité."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces perturbations météorologiques surviennent pendant la période des fêtes de fin d'année, bouleversant les déplacements des Américains à travers le pays."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Plus de 254 000 foyers et entreprises se sont retrouvés privés d'électricité dans l'après-midi du jeudi 24 décembre 2026 en raison des intempéries.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-25T15:37:57+01:00"
+ },
+ {
+  "id": 172,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Politique européenne",
+  "score": 21,
+  "couverture": {
+   "medias": 5,
+   "articles": 8,
+   "premieres_positions": 6
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/25/leon-xiv-prie-pour-gaza-lukraine-et-le-soudan-lors-de-sa-benediction-de-noel",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Dans sa bénédiction de Noël, le pape prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/vatican/pape-leon-xiv/dans-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344298.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Dans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En images : le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+    "en_tete": true
+   }
+  ],
+  "titre": "Le pape Léon XIV appelle à la paix à Gaza, au Soudan et en Ukraine",
+  "bref": "Le 25 décembre 2026, lors de sa traditionnelle bénédiction de Noël « Urbi et Orbi » depuis le Vatican, le pape Léon XIV a appelé à la paix face aux conflits en cours. Il a également mis en garde contre les risques associés à l'intelligence artificielle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le souverain pontife s'est exprimé depuis le balcon de la basilique Saint-Pierre pour demander la fin des « ténèbres » dans les zones de guerre. Il a dénoncé l'augmentation des victimes civiles en Ukraine, l'insuffisance de l'aide humanitaire à Gaza et une « guerre apparemment sans fin » au Soudan, tout en appelant à un « réveil des consciences » et en évoquant les dangers de l'intelligence artificielle."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette prise de parole papale intervient lors de la célébration de Noël en décembre 2026, alors que la situation est marquée par une trêve temporaire et fragile entre Moscou et Kiev. Les deux pays s'accusent mutuellement de violations lors de la première des trois trêves de quarante-huit heures prévues."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le pape Léon XIV a prononcé la bénédiction de Noël « Urbi et Orbi » le 25 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/25/leon-xiv-prie-pour-gaza-lukraine-et-le-soudan-lors-de-sa-benediction-de-noel"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-25T15:37:57+01:00"
+ },
+ {
+  "id": 173,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Politique européenne",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Finlande: l'engin abattu mercredi était «probablement» un missile russe transportant des explosifs",
+    "en_tete": true
+   }
+  ],
+  "titre": "Missile russe abattu en Finlande : un engin chargé d'explosifs",
+  "bref": "Un engin volant abattu le 23 décembre 2026 dans le centre de la Finlande était probablement un missile de croisière russe transportant des explosifs. Le président finlandais a indiqué qu'aucun élément n'indiquait un acte délibéré visant spécifiquement le pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un engin volant a été abattu le mercredi 23 décembre 2026 dans le centre de la Finlande. Le vendredi 25 décembre 2026, le président finlandais Alexander Stubb a déclaré qu'il s'agissait « très probablement » d'un missile de croisière russe transportant des explosifs. Le président a précisé que rien ne laissait penser à un acte délibéré visant spécifiquement la Finlande. En réaction, la Finlande a convoqué l'ambassadeur russe pour obtenir des explications."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas d'éléments de contexte supplémentaires concernant cet incident."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'ambassadeur russe a été convoqué par la ministre des affaires étrangères de la Finlande afin d'obtenir des explications. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "L'engin volant abattu le 23 décembre 2026 dans le centre de la Finlande était un missile de croisière russe transportant des explosifs, selon les déclarations du président finlandais le 25 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Politique européenne",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/25/finlande-lengin-volant-abattu-mercredi-serait-un-missile-russe",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "La Finlande convoque l'ambassadeur russe après la violation de son espace aérien",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
+    "en_tete": true
+   }
+  ],
+  "titre": "Violation de l'espace aérien finlandais par un missile",
+  "bref": "La Finlande a convoqué l'ambassadeur de la Russie pour s'expliquer après qu'un engin volant, identifié comme un probable missile de croisière russe transportant des explosifs, a été abattu dans son espace aérien. Cet incident, qualifié de très grave et exceptionnel par le gouvernement finlandais, s'est produit le 23 décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le représentant de Moscou en Finlande a été convoqué par la ministre finlandaise des Affaires étrangères, Elina Valtonen. Cette convocation fait suite à l'interception et à la destruction d'un engin volant dans l'espace aérien finlandais le 23 décembre 2026, considéré par le gouvernement comme un missile de croisière russe muni d'explosifs."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Plusieurs capitales européennes ont exprimé leur solidarité avec Helsinki à la suite de cet événement jugé exceptionnel par les autorités finlandaises."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cet incident diplomatique et militaire."
+   }
+  ],
+  "retenir": "Le 23 décembre 2026, un probable missile de croisière russe a été abattu dans l'espace aérien finlandais, entraînant la convocation de l'ambassadeur de Russie.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/25/finlande-lengin-volant-abattu-mercredi-serait-un-missile-russe"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-25T15:37:57+01:00"
+ },
+ {
+  "id": 175,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Politique française",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "« Retour pour un meilleur futur »… Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne",
+    "en_tete": true
+   }
+  ],
+  "titre": "François Hollande publie une vidéo de vœux aux airs de campagne",
+  "bref": "L'ancien président de la République François Hollande a publié une vidéo de vœux sur les réseaux sociaux le 25 décembre 2026. Cette séquence utilise l'intelligence artificielle et reprend les codes de la saga cinématographique Retour vers le futur.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 25 décembre 2026, l'ancien chef de l'État François Hollande a partagé un court métrage généré par intelligence artificielle sur les réseaux sociaux. Intitulée « Retour pour un meilleur futur », la vidéo le met en scène dans une mission de sauvetage de la France et le montre s'adressant à son double de l'année 2017."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "François Hollande n'a pas encore officialisé de candidature à l'élection présidentielle de 2027, bien que cette publication aux allures de clip de campagne suscite des interrogations sur ses intentions politiques."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni si l'intéressé officialisera une candidature."
+   }
+  ],
+  "retenir": "Le 25 décembre 2026, François Hollande a publié une vidéo de vœux conçue par intelligence artificielle aux allures de clip de campagne pour la présidentielle de 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 176,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Géopolitique",
+  "score": 9,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+    "en_tete": false
+   }
+  ],
+  "titre": "Inondations mortelles à Kinshasa : 115 décès et 12 disparus",
+  "bref": "Des pluies diluviennes ont entraîné la mort d'au moins 115 personnes et la disparition de 12 autres à Kinshasa, capitale de la République démocratique du Congo. Le bilan a été annoncé le 25 décembre 2026 par Daniel Bumba, gouverneur de la province de Kinshasa.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des intempéries ont frappé Kinshasa, mégalopole d'environ 17 millions d'habitants en République démocratique du Congo, au cours de deux épisodes nocturnes. Un premier bilan a fait état de 34 morts après la nuit de lundi à mardi, suivi d'un second bilan de 81 morts après la nuit de mercredi à jeudi, portant le total à au moins 115 décès et 12 personnes portées disparues, selon les déclarations du gouverneur de la province Daniel Bumba."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les voies d'évacuation des eaux de Kinshasa sont généralement bouchées par des immondices en raison d'un manque d'entretien et de réseaux d'assainissement adéquats dans la capitale de la République démocratique du Congo."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Au moins 115 personnes sont mortes et 12 ont disparu à la suite de pluies diluviennes à Kinshasa, selon le bilan communiqué le 25 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo"
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/produits-android/3153155_comment-activer-le-controle-parental-sur-la-ps5-notre-tutoriel",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Comment activer le contrôle parental sur la PS5 ? Notre tutoriel",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "iPhone, iPad, Android : comment bien configurer le contrôle parental pour un enfant ?",
+    "en_tete": true
+   }
+  ],
+  "titre": "Configuration du contrôle parental sur appareils et consoles",
+  "bref": "Les entreprises technologiques Apple, Google et Sony proposent des outils de contrôle parental sur leurs systèmes d'exploitation et consoles de jeux. Ces fonctionnalités permettent de sécuriser l'expérience des enfants, de filtrer les contenus et de limiter les achats.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les entreprises Apple et Google ont revu leurs systèmes d'exploitation mobiles, respectivement dénommés iOS 27 et Android 17, pour intégrer des options de contrôle parental. De son côté, la console de jeux PlayStation 5, fabriquée par Sony, intègre également un système de contrôle parental accessible dans ses menus pour limiter le temps de jeu, filtrer les jeux selon l'âge et bloquer les achats."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces outils de sécurisation sont mis en avant à la période de Noël, moment où de nombreux enfants reçoivent des tablettes, des smartphones ou des consoles de jeux."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Apple et Google intègrent des contrôles parentaux revus dans iOS 27 et Android 17.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/produits-android/3153155_comment-activer-le-controle-parental-sur-la-ps5-notre-tutoriel"
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "date": "2026-12-25",
+  "edition": "matin",
+  "publie_le": "2026-12-25T15:37:57+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/produits-android/2914919_nintendo-switch-2-nos-conseils-pour-debuter-et-profiter-de-sa-nouvelle-console",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Nintendo Switch 2 : nos conseils pour débuter et profiter de sa nouvelle console",
+    "en_tete": false
+   },
+   {
+    "url": "https://numerama.com/tech/1984501-nos-6-conseils-pour-bien-demarrer-avec-votre-nintendo-switch-2.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Nintendo Switch 2 : nos 8 conseils pour bien démarrer avec la console",
+    "en_tete": true
+   }
+  ],
+  "titre": "Nintendo Switch 2 : conseils pour démarrer avec la nouvelle console",
+  "bref": "Des articles de presse proposent des recommandations aux utilisateurs pour bien débuter avec la nouvelle console Nintendo Switch 2. Ces conseils portent notamment sur le transfert de données, les réglages et l'utilisation de jeux de la génération précédente.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 25 décembre 2026, les sites Numerama et Frandroid ont publié des guides pratiques destinés aux personnes ayant reçu ou acheté la console Nintendo Switch 2, afin de les aider à configurer leur appareil et à en optimiser l'utilisation."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Nintendo Switch 2 est une console de jeux vidéo proposant des fonctionnalités telles que le transfert de données depuis les anciens modèles et la prise en charge de versions améliorées de jeux de la console précédente."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "La parution de conseils pour la prise en main de la console Nintendo Switch 2 le 25 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/1984501-nos-6-conseils-pour-bien-demarrer-avec-votre-nintendo-switch-2.html"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/produits-android/2914919_nintendo-switch-2-nos-conseils-pour-debuter-et-profiter-de-sa-nouvelle-console"
    }
   ]
  }
