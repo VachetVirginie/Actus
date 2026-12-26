@@ -10923,11 +10923,11 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 40,
+  "score": 42,
   "couverture": {
    "medias": 6,
-   "articles": 42,
-   "premieres_positions": 22
+   "articles": 45,
+   "premieres_positions": 24
   },
   "reprises": [
    {
@@ -10971,6 +10971,20 @@
     "nom": "France 24",
     "titre": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine : fin de la trêve de Noël après 48 heures sans attaque majeure",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine en direct : Kiev ciblée par des frappes russes peu après la fin de la trêve de Noël",
+    "en_tete": true
    },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
@@ -11113,6 +11127,13 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-a-abattu-852-drones-ukrainiens-a-quelques-heures-de-l-entree-en-vigueur-de-la-treve-de-noel_8341088.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -11252,7 +11273,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
+  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
  },
  {
   "id": 152,
@@ -12255,13 +12276,20 @@
   "edition": "matin",
   "publie_le": "2026-12-24T15:44:44+01:00",
   "rubrique": "Tech",
-  "score": 8,
+  "score": 14,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
+   "medias": 4,
+   "articles": 4,
    "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les lunettes connectées Meta dans le viseur des justices européennes",
+    "en_tete": false
+   },
    {
     "url": "https://frandroid.com/marques/meta/3377311_coup-dur-pour-meta-en-europe-ses-lunettes-connectees-ray-ban-et-oakley-bannies-aux-pays-bas-et-son-ia-bloquee",
     "media": "frandroid",
@@ -12275,6 +12303,13 @@
     "nom": "Next.ink",
     "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+    "en_tete": false
    }
   ],
   "titre": "Interdiction de vente des lunettes connectées Meta aux Pays-Bas",
@@ -12303,7 +12338,8 @@
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/marques/meta/3377311_coup-dur-pour-meta-en-europe-ses-lunettes-connectees-ray-ban-et-oakley-bannies-aux-pays-bas-et-son-ia-bloquee"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
  },
  {
   "id": 167,
@@ -12757,13 +12793,20 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Politique européenne",
-  "score": 17,
+  "score": 21,
   "couverture": {
-   "medias": 4,
-   "articles": 5,
-   "premieres_positions": 5
+   "medias": 5,
+   "articles": 6,
+   "premieres_positions": 6
   },
   "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/geopolitique-un-engin-volant-abattu-le-23-decembre-en-finlande-etait-tres-probablement-un-missile-russe_297993",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Un engin volant abattu le 23 décembre en Finlande était “très probablement” un missile russe",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
     "media": "france24",
@@ -12831,7 +12874,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
+  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
  },
  {
   "id": 174,
@@ -12839,11 +12882,11 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Politique européenne",
-  "score": 12,
+  "score": 17,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -12865,6 +12908,20 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
     "en_tete": true
    }
   ],
@@ -12895,7 +12952,7 @@
     "url": "https://fr.euronews.com/2026/12/25/finlande-lengin-volant-abattu-mercredi-serait-un-missile-russe"
    }
   ],
-  "couverture_actualisee_le": "2026-12-25T15:37:57+01:00"
+  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
  },
  {
   "id": 175,
@@ -13172,13 +13229,27 @@
   "edition": "soir",
   "publie_le": "2026-12-25T22:53:46+01:00",
   "rubrique": "Écologie",
-  "score": 7,
+  "score": 13,
   "couverture": {
-   "medias": 2,
-   "articles": 3,
-   "premieres_positions": 1
+   "medias": 3,
+   "articles": 8,
+   "premieres_positions": 4
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au moins 17 morts en Equateur dans des glissements de terrain liés au phénomène El Niño",
+    "en_tete": true
+   },
    {
     "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html",
     "media": "franceinfo",
@@ -13187,11 +13258,32 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/inondations-au-moins-115-morts-a-kinshasa_8344694.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Inondations : au moins 115 morts à Kinshasa",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
@@ -13227,7 +13319,8 @@
     "nom": "France Info",
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-%5Benvironnement%5D"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
  },
  {
   "id": 180,
@@ -13289,6 +13382,62 @@
    {
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier"
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "date": "2026-12-26",
+  "edition": "matin",
+  "publie_le": "2026-12-26T08:21:56+01:00",
+  "rubrique": "Politique française",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+    "en_tete": true
+   }
+  ],
+  "titre": "François Hollande relaye une vidéo générée par intelligence…",
+  "bref": "L'ancien président français François Hollande a relayé le 25 décembre 2026 sur le réseau social X une vidéo énigmatique générée par intelligence artificielle. Cette publication intervient à quatre mois de l'élection présidentielle française.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans la nuit du 24 au 25 décembre 2026, un compte sur le réseau social X nommé « Un meilleur futur » a publié une vidéo réalisée à l'aide de l'intelligence artificielle et inspirée de la saga cinématographique « Retour vers le futur ». Dans ce clip, l'ancien président français François Hollande se met en scène face à lui-même dix ans plus tôt. François Hollande a relayé cette vidéo le 25 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette séquence visuelle est diffusée à quatre mois de l'élection présidentielle française. L'entourage de François Hollande a réagi à cette publication, sans que les articles ne précisent la teneur exacte de leur déclaration."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de cet événement."
+   }
+  ],
+  "retenir": "Le 25 décembre 2026, François Hollande a relayé sur le réseau social X un clip généré par intelligence artificielle le représentant face à lui-même.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique"
    }
   ]
  }
