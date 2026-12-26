@@ -10930,11 +10930,11 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 45,
+  "score": 46,
   "couverture": {
    "medias": 6,
-   "articles": 49,
-   "premieres_positions": 27
+   "articles": 50,
+   "premieres_positions": 28
   },
   "reprises": [
    {
@@ -11089,6 +11089,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
     "en_tete": true
    },
    {
@@ -11308,7 +11315,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
+  "couverture_actualisee_le": "2026-12-26T21:43:24+01:00"
  },
  {
   "id": 152,
@@ -13293,11 +13300,11 @@
   "edition": "soir",
   "publie_le": "2026-12-25T22:53:46+01:00",
   "rubrique": "Écologie",
-  "score": 16,
+  "score": 17,
   "couverture": {
    "medias": 4,
-   "articles": 12,
-   "premieres_positions": 4
+   "articles": 14,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -13350,6 +13357,13 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -13376,6 +13390,13 @@
     "nom": "Le Monde",
     "titre": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+    "en_tete": false
    },
    {
     "url": "https://rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
@@ -13412,7 +13433,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
+  "couverture_actualisee_le": "2026-12-26T21:43:24+01:00"
  },
  {
   "id": 180,
@@ -13539,11 +13560,11 @@
   "edition": "matin",
   "publie_le": "2026-12-26T15:02:05+01:00",
   "rubrique": "Géopolitique",
-  "score": 13,
+  "score": 15,
   "couverture": {
    "medias": 4,
-   "articles": 4,
-   "premieres_positions": 1
+   "articles": 7,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -13559,6 +13580,27 @@
     "nom": "France 24",
     "titre": "Tchad : au moins 56 militaires morts et 145 blessés lors d'une attaque de Boko Haram",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-dans-des-combats-avec-boko-haram-selon-l-arm%C3%A9e",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Tchad : 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Tchad : Déby promet de poursuivre les opérations contre Boko Haram",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html",
@@ -13605,7 +13647,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-26T21:43:24+01:00"
  },
  {
   "id": 183,
@@ -13671,6 +13714,185 @@
    {
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 184,
+  "date": "2026-12-26",
+  "edition": "soir",
+  "publie_le": "2026-12-26T21:43:24+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/26/serbie-une-presidentielle-dans-un-climat-de-bouleversement-politique",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Serbie : une présidentielle dans un climat de bouleversement politique",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Serbie : une présidentielle sous le choc des explosions meurtrières",
+    "en_tete": true
+   }
+  ],
+  "titre": "Élection présidentielle en Serbie sous le choc d'explosions",
+  "bref": "Les citoyens serbes élisent leur président lors d'un scrutin marqué par des explosions meurtrières survenues dans une usine d'armement. Le professeur Radomir Saicic, soutenu par la Liste étudiante majoritaire au Parlement, est le grand favori.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'élection présidentielle serbe se tient le dimanche 27 décembre 2026. Elle intervient après des explosions inexpliquées survenues le 12 décembre 2026 dans une usine d'armement, ayant entraîné la mort d'au moins vingt personnes. Trois candidats sont en lice pour ce scrutin, notamment Radomir Saicic, professeur âgé de 65 ans et adoubé par les étudiants."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce scrutin présidentiel se déroule dans un climat de bouleversement politique, la Liste étudiante étant devenue majoritaire au Parlement en octobre 2026. Le parti du président sortant, Aleksandar Vučić, n'a présenté aucun candidat à cette élection à la suite de sa large défaite aux élections législatives."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Vingt personnes au moins ont péri dans des explosions survenues le 12 décembre 2026 dans une usine d'armement en Serbie.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/26/serbie-une-presidentielle-dans-un-climat-de-bouleversement-politique"
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "date": "2026-12-26",
+  "edition": "soir",
+  "publie_le": "2026-12-26T21:43:24+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
+    "en_tete": true
+   }
+  ],
+  "titre": "Le Hezbollah bloque l'aéroport de Beyrouth au Liban",
+  "bref": "Le 26 décembre 2026, l'organisation politique et militaire libanaise du Hezbollah a repris le blocage des routes menant à l'aéroport international de Beyrouth. Cette action fait suite à une trêve observée pendant la période de Noël et proteste contre une décision gouvernementale.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le samedi 26 décembre 2026, les membres du Hezbollah ont bloqué les accès menant à l'aéroport de Beyrouth, la capitale du Liban. Cette mobilisation fait suite à une brève trêve observée à l'occasion de Noël, après des manifestations débutées au début du mois de décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces manifestations et blocages interviennent pour protester contre la décision du gouvernement libanais de porter l'affaire de la saisie d'une demi-tonne d'explosifs appartenant au mouvement chiite devant la plus haute juridiction pénale d'exception du pays. Le Hezbollah est une organisation libanaise proche du régime iranien."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à ce mouvement de protestation ni les décisions futures du gouvernement ou de l'organisation."
+   }
+  ],
+  "retenir": "Le 26 décembre 2026, le Hezbollah a bloqué les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"
+   }
+  ]
+ },
+ {
+  "id": 186,
+  "date": "2026-12-26",
+  "edition": "soir",
+  "publie_le": "2026-12-26T21:43:24+01:00",
+  "rubrique": "Tech",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/marques/alpine/3377985_nous-demandons-a-nos-clients-dimmobiliser-le-vehicule-renault-met-a-larret-1-152-alpine-a390-en-plein-noel",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "« Nous demandons à nos clients d’immobiliser le véhicule » : Renault met à l’arrêt 1 152 Alpine A390 en plein Noël",
+    "en_tete": false
+   },
+   {
+    "url": "https://numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "En plein Noël, Alpine demande l’arrêt immédiat de ses A390 pour un risque d’incendie",
+    "en_tete": false
+   }
+  ],
+  "titre": "Alpine immobilise ses A390 en urgence à Noël pour incendie",
+  "bref": "Le constructeur automobile Alpine a demandé aux propriétaires de ses voitures électriques A390 d'arrêter immédiatement de rouler. Cette mesure préventive fait suite à un défaut possible de l'onduleur arrière risquant de provoquer un incendie.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le constructeur Alpine, filiale du groupe Renault, a ordonné le 24 décembre l'immobilisation immédiate de 1 152 véhicules électriques Alpine A390. En cause, une pièce alimentant les moteurs arrière qui risque de surchauffer et de provoquer un départ de feu."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'Alpine A390 est une voiture électrique vendue au prix de 67 500 euros. Les premiers appels demandant aux clients de cesser d'utiliser leur véhicule sont intervenus le jour du réveillon de Noël."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas quand ces véhicules pourront reprendre du service."
+   }
+  ],
+  "retenir": "Alpine a demandé l'immobilisation immédiate de 1 152 véhicules Alpine A390 le 24 décembre en raison d'un risque d'incendie.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/marques/alpine/3377985_nous-demandons-a-nos-clients-dimmobiliser-le-vehicule-renault-met-a-larret-1-152-alpine-a390-en-plein-noel"
    }
   ]
  }
