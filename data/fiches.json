@@ -9601,11 +9601,11 @@
   "edition": "matin",
   "publie_le": "2026-12-22T15:53:00+01:00",
   "rubrique": "Écologie",
-  "score": 18,
+  "score": 19,
   "couverture": {
    "medias": 4,
-   "articles": 12,
-   "premieres_positions": 6
+   "articles": 13,
+   "premieres_positions": 7
   },
   "reprises": [
    {
@@ -9628,6 +9628,13 @@
     "nom": "France 24",
     "titre": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-73-morts-apr%C3%A8s-el-ni%C3%B1o",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-31-morts-dans-une-nouvelle-coulee-de-boue-au-perou_8341622.html",
@@ -9720,7 +9727,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-25T22:53:46+01:00"
+  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
  },
  {
   "id": 135,
@@ -10923,11 +10930,11 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 42,
+  "score": 45,
   "couverture": {
    "medias": 6,
-   "articles": 45,
-   "premieres_positions": 24
+   "articles": 49,
+   "premieres_positions": 27
   },
   "reprises": [
    {
@@ -10943,6 +10950,13 @@
     "nom": "Euronews",
     "titre": "Ukraine : une fragile trêve de Noël entre en vigueur après de meurtrières frappes russes",
     "en_tete": false
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/26/la-russie-frappe-kyiv-avec-des-missiles-balistiques-a-lexpiration-de-la-treve-de-noel",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "La Russie frappe Kyiv avec des missiles balistiques à l'expiration de la trêve de Noël",
+    "en_tete": true
    },
    {
     "url": "https://france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
@@ -11078,6 +11092,13 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-noel-une-treve-fragile-dans-la-capitale-ukrainienne_8342891.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -11176,6 +11197,13 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/replay-jt/france-2/13-heures/guerre-en-ukraine-une-heure-apres-la-treve-de-noel-les-bombardements-russes-reprennent_8345204.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Guerre en Ukraine : une heure après la trêve de Noël, les bombardements russes reprennent",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-les-habitants-dans-l-espoir-d-une-treve_8341103.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -11239,6 +11267,13 @@
     "en_tete": true
    },
    {
+    "url": "https://rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261223-tr%C3%AAve-de-no%C3%ABl-en-ukraine-par-la-russie-on-sait-qu-on-ne-peut-pas-croire-moscou",
     "media": "rfi",
     "nom": "RFI",
@@ -11273,7 +11308,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
+  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
  },
  {
   "id": 152,
@@ -12796,7 +12831,7 @@
   "score": 21,
   "couverture": {
    "medias": 5,
-   "articles": 6,
+   "articles": 7,
    "premieres_positions": 6
   },
   "reprises": [
@@ -12820,6 +12855,13 @@
     "nom": "France Info",
     "titre": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/russie/finlande-un-missile-de-croisiere-russe-kh-101-a-ete-abattu-en-plein-c-ur-du-pays_8345000.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Finlande : l'engin volant abattu en plein cœur du pays serait un missile de croisière russe",
+    "en_tete": false
    },
    {
     "url": "https://lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
@@ -12874,7 +12916,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
+  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
  },
  {
   "id": 174,
@@ -12882,11 +12924,11 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Politique européenne",
-  "score": 17,
+  "score": 19,
   "couverture": {
    "medias": 4,
-   "articles": 5,
-   "premieres_positions": 5
+   "articles": 7,
+   "premieres_positions": 7
   },
   "reprises": [
    {
@@ -12897,10 +12939,24 @@
     "en_tete": true
    },
    {
+    "url": "https://fr.euronews.com/2026/12/26/apres-lincident-du-missile-la-finlande-signale-une-nouvelle-incursion-presumee-dun-avion-m",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Après l'incident du missile, la Finlande signale une nouvelle incursion présumée d'un avion militaire russe",
+    "en_tete": true
+   },
+   {
     "url": "https://france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
     "media": "france24",
     "nom": "France 24",
     "titre": "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
     "en_tete": true
    },
    {
@@ -12952,7 +13008,7 @@
     "url": "https://fr.euronews.com/2026/12/25/finlande-lengin-volant-abattu-mercredi-serait-un-missile-russe"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
+  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
  },
  {
   "id": 175,
@@ -13109,13 +13165,20 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Tech",
-  "score": 8,
+  "score": 9,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "articles": 3,
+   "premieres_positions": 3
   },
   "reprises": [
+   {
+    "url": "https://frandroid.com/marques/nintendo/743512_nintendo-switch-comment-configurer-le-controle-parental",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Nintendo Switch 2 : comment configurer le contrôle parental ?",
+    "en_tete": true
+   },
    {
     "url": "https://frandroid.com/produits-android/3153155_comment-activer-le-controle-parental-sur-la-ps5-notre-tutoriel",
     "media": "frandroid",
@@ -13157,7 +13220,8 @@
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/produits-android/3153155_comment-activer-le-controle-parental-sur-la-ps5-notre-tutoriel"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
  },
  {
   "id": 178,
@@ -13229,13 +13293,27 @@
   "edition": "soir",
   "publie_le": "2026-12-25T22:53:46+01:00",
   "rubrique": "Écologie",
-  "score": 13,
+  "score": 16,
   "couverture": {
-   "medias": 3,
-   "articles": 8,
+   "medias": 4,
+   "articles": 12,
    "premieres_positions": 4
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Des glissements de terrain causés par El Niño font au moins 17 morts en Équateur",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
     "media": "france24",
@@ -13279,6 +13357,13 @@
     "en_tete": false
    },
    {
+    "url": "https://lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -13291,6 +13376,13 @@
     "nom": "Le Monde",
     "titre": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+    "en_tete": false
    }
   ],
   "titre": "Inondations mortelles à Kinshasa et au Paraguay en décembre",
@@ -13320,7 +13412,7 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T08:21:56+01:00"
+  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
  },
  {
   "id": 180,
@@ -13438,6 +13530,147 @@
    {
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique"
+   }
+  ]
+ },
+ {
+  "id": 182,
+  "date": "2026-12-26",
+  "edition": "matin",
+  "publie_le": "2026-12-26T15:02:05+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/terrorisme-au-tchad-une-attaque-de-boko-haram-fait-56-morts-dans-les-rangs-de-l-armee_298059",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Au Tchad, une attaque de Boko Haram fait 56 morts dans les rangs de l’armée",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Tchad : au moins 56 militaires morts et 145 blessés lors d'une attaque de Boko Haram",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+    "en_tete": false
+   }
+  ],
+  "titre": "Cinquante-six militaires tchadiens tués par Boko Haram",
+  "bref": "Cinquante-six militaires tchadiens ont été tués lors d'une attaque menée par le groupe jihadiste Boko Haram le 24 décembre 2026 dans la région du lac Tchad. L'armée tchadienne a également fait état de plus de 200 combattants de Boko Haram tués et de nombreux blessés dans les rangs des deux camps.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une attaque du groupe jihadiste Boko Haram, survenue le 24 décembre 2026 dans la province du Lac au Tchad, a causé la mort de 56 militaires tchadiens. Selon l'armée tchadienne, 145 ou environ 150 soldats ont également été blessés lors de ces affrontements. Du côté des assaillants, l'armée affirme que plus de 200 combattants de Boko Haram, dont quatre hauts responsables, ont été tués et 79 autres blessés. Le président français Emmanuel Macron a dénoncé un acte de terrorisme."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'attaque s'inscrit dans un contexte de recrudescence des offensives du groupe jihadiste Boko Haram dans la région du lac Tchad, une zone frontalière du Niger, du Nigeria et du Cameroun qui subit régulièrement des assauts répétés ces derniers mois."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites ni les décisions ou échéances à venir."
+   }
+  ],
+  "retenir": "Cinquante-six militaires ont péri le 24 décembre 2026 au Tchad dans une attaque de Boko Haram.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "date": "2026-12-26",
+  "edition": "matin",
+  "publie_le": "2026-12-26T15:02:05+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Chad says 56 soldiers killed in Boko Haram attack",
+    "en_tete": false
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/cm700e9dg8xwo?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+    "en_tete": true
+   }
+  ],
+  "titre": "56 soldats tchadiens tués par Boko Haram près du Niger",
+  "bref": "Cinquante-six soldats tchadiens ont été tués et 145 autres blessés lors d'une attaque menée par le groupe armé Boko Haram dans la région du lac Tchad. L'armée tchadienne a également affirmé avoir abattu plus de 200 combattants jihadistes au cours des affrontements.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un groupe armé Boko Haram a attaqué une patrouille militaire tchadienne près de la frontière nigérienne dans la région du lac Tchad. Selon l'armée tchadienne, l'affrontement a fait 56 morts et 145 blessés dans les rangs des forces armées, tandis que plus de 200 combattants jihadistes ont été tués."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette attaque survient dans un contexte de recrudescence des violences jihadistes dans le bassin du lac Tchad, une vaste zone marécageuse partagée entre le Nigeria, le Cameroun, le Tchad et le Niger."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites ni les décisions ou échéances à venir."
+   }
+  ],
+  "retenir": "Cinquante-six soldats tchadiens ont été tués par Boko Haram dans la région du lac Tchad lors d'une attaque survenue en décembre 2026.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
    }
   ]
  }
