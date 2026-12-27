@@ -12842,11 +12842,11 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Politique européenne",
-  "score": 21,
+  "score": 23,
   "couverture": {
    "medias": 5,
-   "articles": 7,
-   "premieres_positions": 6
+   "articles": 9,
+   "premieres_positions": 8
   },
   "reprises": [
    {
@@ -12871,6 +12871,13 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/monde/russie/finlande-un-missile-de-croisiere-russe-kh-101-a-ete-abattu-en-plein-c-ur-du-pays_8345000.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -12889,6 +12896,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
     "en_tete": true
    },
    {
@@ -12930,7 +12944,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T15:02:05+01:00"
+  "couverture_actualisee_le": "2026-12-27T22:20:06+01:00"
  },
  {
   "id": 174,
@@ -13989,11 +14003,11 @@
   "edition": "matin",
   "publie_le": "2026-12-27T15:21:16+01:00",
   "rubrique": "Politique française",
-  "score": 24,
+  "score": 25,
   "couverture": {
    "medias": 6,
-   "articles": 6,
-   "premieres_positions": 6
+   "articles": 7,
+   "premieres_positions": 7
   },
   "reprises": [
    {
@@ -14001,6 +14015,13 @@
     "media": "20minutes",
     "nom": "20 Minutes",
     "titre": "Présidentielle 2027 : « Dois-je m’excuser d’être noir, sportif et d’avoir réussi ? », interroge Riner en Guadeloupe",
+    "en_tete": true
+   },
+   {
+    "url": "https://20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
     "en_tete": true
    },
    {
@@ -14070,7 +14091,7 @@
     "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting"
    }
   ],
-  "couverture_actualisee_le": "2026-12-27T15:21:16+01:00"
+  "couverture_actualisee_le": "2026-12-27T22:20:06+01:00"
  },
  {
   "id": 189,
@@ -14078,11 +14099,11 @@
   "edition": "matin",
   "publie_le": "2026-12-27T15:21:16+01:00",
   "rubrique": "Politique française",
-  "score": 12,
+  "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "articles": 4,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -14090,6 +14111,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
     "en_tete": true
    },
    {
@@ -14137,7 +14165,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-27T22:20:06+01:00"
  },
  {
   "id": 190,
@@ -14201,11 +14230,11 @@
   "edition": "matin",
   "publie_le": "2026-12-27T15:21:16+01:00",
   "rubrique": "Géopolitique",
-  "score": 14,
+  "score": 15,
   "couverture": {
    "medias": 4,
-   "articles": 5,
-   "premieres_positions": 2
+   "articles": 8,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -14230,10 +14259,31 @@
     "en_tete": false
    },
    {
+    "url": "https://lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-21-personnes_6825862_3213.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins 21 personnes",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/afrique/20261227-cameroun-apr%C3%A8s-la-bousculade-meurtri%C3%A8re-au-concert-de-tiakola-les-spectateurs-font-part-de-leur-col%C3%A8re",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Cameroun: après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère",
     "en_tete": false
    },
    {
@@ -14274,7 +14324,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-27T22:20:06+01:00"
  },
  {
   "id": 192,
@@ -14329,6 +14380,204 @@
    {
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin"
+   }
+  ]
+ },
+ {
+  "id": 193,
+  "date": "2026-12-27",
+  "edition": "soir",
+  "publie_le": "2026-12-27T22:20:06+01:00",
+  "rubrique": "Politique européenne",
+  "score": 16,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 4
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Serbie : la Liste étudiante revendique la victoire, son candidat Radomir Saicic élu président",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Présidentielle en Serbie: le candidat des étudiants Radomir Saicic revendique la victoire",
+    "en_tete": true
+   }
+  ],
+  "titre": "Radomir Saicic élu président de la Serbie selon les étudiants",
+  "bref": "Radomir Saicic, candidat de la Liste étudiante et professeur de chimie, a revendiqué la victoire à l'élection présidentielle en Serbie le 27 décembre 2026. Selon les résultats préliminaires annoncés par son mouvement, il aurait remporté 86,6 % des voix lors d'un scrutin marqué par une faible participation.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 27 décembre 2026, la Liste étudiante a annoncé la victoire de son candidat Radomir Saicic à l'élection présidentielle serbe avec 86,6 % des voix selon des résultats préliminaires. La participation a été estimée entre 31,8 % et environ 33 % selon les sources. Les résultats officiels n'ont pas encore été communiqués par les autorités électorales."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette élection présidentielle fait suite aux élections législatives du 25 octobre 2026, qui avaient marqué la percée du mouvement de la Liste étudiante au parlement. La campagne électorale a par ailleurs été endeuillée par une série d'explosions inexpliquées ayant causé la mort de 20 personnes. Radomir Saicic est un novice en politique et exerce la profession de professeur de chimie."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la date de publication des résultats officiels définitifs ni celle de l'investiture du nouveau président."
+   }
+  ],
+  "retenir": "Radomir Saicic a remporté 86,6 % des voix à l'élection présidentielle serbe du 27 décembre 2026 selon son mouvement, la Liste étudiante.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-27T22:20:06+01:00"
+ },
+ {
+  "id": 194,
+  "date": "2026-12-27",
+  "edition": "soir",
+  "publie_le": "2026-12-27T22:20:06+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/27/presidentielle-en-serbie-le-mouvement-etudiant-veut-transformer-lessai",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Présidentielle en Serbie : le mouvement étudiant veut transformer l’essai",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+    "en_tete": false
+   }
+  ],
+  "titre": "Élection présidentielle en Serbie : premier test étudiant",
+  "bref": "La Serbie organise une élection présidentielle le dimanche 27 décembre 2026. Ce scrutin constitue le premier test électoral pour le mouvement étudiant, deux mois après sa victoire aux élections législatives.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le mouvement étudiant aborde le scrutin en grand favori avec la candidature du professeur Radomir Saicic. L'enjeu principal de cette élection à la fonction essentiellement représentative réside dans le niveau de participation."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce vote intervient deux semaines après une explosion mortelle dans une usine d'explosifs, qui a provoqué la mort d'au moins 20 personnes et fait plus de 1 700 blessés."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "L'élection présidentielle en Serbie se tient le dimanche 27 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/27/presidentielle-en-serbie-le-mouvement-etudiant-veut-transformer-lessai"
+   }
+  ]
+ },
+ {
+  "id": 195,
+  "date": "2026-12-27",
+  "edition": "soir",
+  "publie_le": "2026-12-27T22:20:06+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "DIRECT. Frappes israéliennes au Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - Liban: le Hezbollah promet de «dangereuses conséquences» après la mort de son commandant",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes israéliennes au Liban : le Hezbollah promet des représailles",
+  "bref": "L'armée israélienne a mené des frappes dans l'est du Liban le 27 décembre 2026, entraînant la mort du responsable militaire Bilal Abou Issa. En réaction, le mouvement pro-iranien Hezbollah a promis de poursuivre le combat et brandit la menace de dangereuses conséquences pour la région.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans la nuit du samedi 26 au dimanche 27 décembre 2026, une frappe israélienne a tué Bilal Abou Issa, présenté comme un haut responsable militaire ou chef militaire du mouvement pro-iranien Hezbollah. L'armée israélienne a ensuite procédé à de nouvelles frappes dans l'est du Liban le 27 décembre 2026. En fin de journée, après les funérailles, des partisans du Hezbollah ont bloqué d'importantes routes de la capitale libanaise."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces événements s'inscrivent dans le cadre du conflit opposant Israël au mouvement pro-iranien Hezbollah au Liban."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le Hezbollah promet de poursuivre le combat et ses mobilisations, et affirme que la mort de son commandant aura de dangereuses conséquences pour la région. Les articles ne précisent pas d'autres échéances ou décisions."
+   }
+  ],
+  "retenir": "Le 27 décembre 2026, la mort du chef militaire du Hezbollah Bilal Abou Issa dans des frappes israéliennes a déclenché des blocages de routes à Beyrouth et des menaces de représailles.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est"
    }
   ]
  }
