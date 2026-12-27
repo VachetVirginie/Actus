@@ -10930,11 +10930,11 @@
   "edition": "matin",
   "publie_le": "2026-12-23T15:45:03+01:00",
   "rubrique": "Politique européenne",
-  "score": 46,
+  "score": 47,
   "couverture": {
    "medias": 6,
-   "articles": 50,
-   "premieres_positions": 28
+   "articles": 51,
+   "premieres_positions": 29
   },
   "reprises": [
    {
@@ -11239,6 +11239,13 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
     "media": "rfi",
     "nom": "RFI",
@@ -11315,7 +11322,7 @@
     "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
    }
   ],
-  "couverture_actualisee_le": "2026-12-26T21:43:24+01:00"
+  "couverture_actualisee_le": "2026-12-27T15:21:16+01:00"
  },
  {
   "id": 152,
@@ -13723,11 +13730,11 @@
   "edition": "soir",
   "publie_le": "2026-12-26T21:43:24+01:00",
   "rubrique": "Politique européenne",
-  "score": 8,
+  "score": 9,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "articles": 3,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -13742,6 +13749,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Serbie : une présidentielle sous le choc des explosions meurtrières",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Election présidentielle en Serbie après l'explosion près de Belgrade",
     "en_tete": true
    }
   ],
@@ -13771,7 +13785,8 @@
     "nom": "Euronews",
     "url": "https://fr.euronews.com/2026/12/26/serbie-une-presidentielle-dans-un-climat-de-bouleversement-politique"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-27T15:21:16+01:00"
  },
  {
   "id": 185,
@@ -13779,13 +13794,20 @@
   "edition": "soir",
   "publie_le": "2026-12-26T21:43:24+01:00",
   "rubrique": "Géopolitique",
-  "score": 11,
+  "score": 14,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 4,
+   "articles": 4,
    "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
+    "en_tete": false
+   },
    {
     "url": "https://franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
     "media": "franceinfo",
@@ -13838,7 +13860,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-27T15:21:16+01:00"
  },
  {
   "id": 186,
@@ -13893,6 +13916,419 @@
    {
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/marques/alpine/3377985_nous-demandons-a-nos-clients-dimmobiliser-le-vehicule-renault-met-a-larret-1-152-alpine-a390-en-plein-noel"
+   }
+  ]
+ },
+ {
+  "id": 187,
+  "date": "2026-12-27",
+  "edition": "matin",
+  "publie_le": "2026-12-27T15:21:16+01:00",
+  "rubrique": "Politique européenne",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/politique-en-serbie-une-election-presidentielle-jouee-d-avance_294858",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "En Serbie, une élection présidentielle jouée d’avance",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-une-nouvelle-%C3%A9tape-de-la-transition-d%C3%A9mocratique",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Présidentielles en Serbie : \"une nouvelle étape de la transition démocratique\"",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Serbie: la transition démocratique au cœur de l'élection présidentielle",
+    "en_tete": true
+   }
+  ],
+  "titre": "Élection présidentielle en Serbie ce 27 décembre 2026",
+  "bref": "Une élection présidentielle se tient en Serbie le 27 décembre 2026. Ce scrutin marque une nouvelle étape dans la transition démocratique du pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une élection présidentielle est organisée en Serbie le 27 décembre 2026, selon les informations rapportées par les médias."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce scrutin fait suite à la démission de l'ancien président Aleksandar Vucic, intervenue juste avant les élections législatives du 25 octobre 2026, qui ont été largement perdues par son parti. Le Parlement est désormais dominé par la Liste étudiante, une formation anticorruption et pro-démocratie."
+   },
+   {
+    "label": "La suite",
+    "texte": "Un nouveau gouvernement est attendu en janvier 2027. Les articles ne précisent pas d'autres suites ou échéances."
+   }
+  ],
+  "retenir": "L'élection présidentielle en Serbie se tient le 27 décembre 2026 dans un contexte de transition démocratique.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-une-nouvelle-%C3%A9tape-de-la-transition-d%C3%A9mocratique"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-27T15:21:16+01:00"
+ },
+ {
+  "id": 188,
+  "date": "2026-12-27",
+  "edition": "matin",
+  "publie_le": "2026-12-27T15:21:16+01:00",
+  "rubrique": "Politique française",
+  "score": 24,
+  "couverture": {
+   "medias": 6,
+   "articles": 6,
+   "premieres_positions": 6
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : « Dois-je m’excuser d’être noir, sportif et d’avoir réussi ? », interroge Riner en Guadeloupe",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-tient-son-premier-meeting-20261227_MIC2RZ6V7FCOVPWBE7TW2IQGDY",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "«Je veux une France qui n’oublie aucun de ses territoires» : en Guadeloupe, Teddy Riner tient son premier meeting",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
+    "en_tete": true
+   }
+  ],
+  "titre": "Teddy Riner tient son premier meeting de campagne en Guadeloupe",
+  "bref": "Le candidat à l'élection présidentielle Teddy Riner a tenu son premier meeting de campagne le samedi 26 décembre 2026 aux Abymes, en Guadeloupe. Devant plus de 400 personnes, le champion olympique de judo a cherché à relancer sa candidature et à répondre aux critiques.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le candidat à l'élection présidentielle Teddy Riner a organisé son premier meeting le samedi 26 décembre 2026 à Bouliqui, sur la commune des Abymes, en Guadeloupe, son archipel d'origine. Devant un public de plus de 400 personnes, il a déclaré vouloir « une France qui n'oublie aucun de ses territoires » et a défendu ses propos concernant un monde « méchant », tout en répondant aux critiques et aux sondages le plaçant en difficulté."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette intervention survient alors que la candidature du champion olympique de judo connaît des difficultés, marquées par des sondages en berne, des défections au sein de son équipe de campagne et un passage télévisé jugé raté au journal de 20 heures de la chaîne de télévision France 2. Les sources ne précisent pas d'autres éléments de contexte."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de la campagne."
+   }
+  ],
+  "retenir": "Le champion olympique de judo et candidat à l'élection présidentielle Teddy Riner a tenu son premier meeting de campagne le 26 décembre 2026 aux Abymes, en Guadeloupe.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-tient-son-premier-meeting-20261227_MIC2RZ6V7FCOVPWBE7TW2IQGDY/"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-27T15:21:16+01:00"
+ },
+ {
+  "id": 189,
+  "date": "2026-12-27",
+  "edition": "matin",
+  "publie_le": "2026-12-27T15:21:16+01:00",
+  "rubrique": "Politique française",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: le BHV, emblématique grand magasin de Paris, ferme définitivement ses portes",
+    "en_tete": true
+   }
+  ],
+  "titre": "Fermeture définitive du grand magasin parisien le BHV",
+  "bref": "Le Bazar de l'Hôtel de Ville, grand magasin parisien fondé en 1856, ferme définitivement ses portes après 170 ans d'existence. Cette fermeture concerne le site historique situé rue de Rivoli à Paris ainsi que la succursale BHV Parly 2 dans les Yvelines.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le BHV et son établissement situé au 52 rue de Rivoli à Paris, en face de la mairie, ainsi que le BHV Parly 2 dans les Yvelines, cessent définitivement leurs activités le dimanche 27 décembre 2026 à 19 heures. Cette décision intervient après plusieurs années de difficultés financières et de gestion décriée."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le Bazar de l'Hôtel de Ville était un grand magasin emblématique de la capitale française, particulièrement réputé pour son rayon bricolage, et cumulait 170 ans d'histoire depuis sa fondation en 1856."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le BHV et le BHV Parly 2 ont fermé définitivement leurs portes le 27 décembre 2026 à 19 heures après 170 ans d'histoire.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes"
+   }
+  ]
+ },
+ {
+  "id": 190,
+  "date": "2026-12-27",
+  "edition": "matin",
+  "publie_le": "2026-12-27T15:21:16+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4272201-20261227-reveillon-nouvel-an-sebastien-lecornu-guyane-aupres-militaires-engages-contre-orpaillage-illegal?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Réveillon du Nouvel An : Sébastien Lecornu en Guyane auprès des militaires engagés contre l’orpaillage illégal",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+    "en_tete": true
+   }
+  ],
+  "titre": "Sébastien Lecornu en Guyane pour le réveillon du Nouvel An",
+  "bref": "Le Premier ministre français Sébastien Lecornu se rendra en Guyane le 31 décembre 2026 pour passer la nuit du réveillon auprès des forces armées et des services de secours. Ce déplacement est consacré à la lutte contre l'orpaillage illégal dans le cadre de l'opération Harpie.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le cabinet du Premier ministre a annoncé le déplacement de Sébastien Lecornu en Guyane le 31 décembre 2026. Le chef du gouvernement rencontrera les régiments militaires mobilisés contre l'orpaillage illégal ainsi que les pompiers et les soignants à Cayenne le soir du réveillon."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette visite intervient dans le cadre de l'opération Harpie, une mission militaire française déployée en Guyane pour lutter contre l'orpaillage illégal. Selon les articles, la flambée des cours de l'or aggrave ce fléau."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de ce déplacement."
+   }
+  ],
+  "retenir": "Le Premier ministre Sébastien Lecornu se rendra en Guyane le 31 décembre 2026 auprès des militaires de l'opération Harpie.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4272201-20261227-reveillon-nouvel-an-sebastien-lecornu-guyane-aupres-militaires-engages-contre-orpaillage-illegal?at_medium=display&at_campaign=149"
+   }
+  ]
+ },
+ {
+  "id": 191,
+  "date": "2026-12-27",
+  "edition": "matin",
+  "publie_le": "2026-12-27T15:21:16+01:00",
+  "rubrique": "Géopolitique",
+  "score": 14,
+  "couverture": {
+   "medias": 4,
+   "articles": 5,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cameroun : une bousculade fait au moins neuf morts avant un concert du rappeur Tiakola à Yaoundé",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au moins neuf morts au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Cameroun: de nombreux morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+    "en_tete": true
+   }
+  ],
+  "titre": "Neuf morts au Cameroun dans une bousculade à un concert",
+  "bref": "Une bousculade survenue à l'entrée d'un concert du rappeur français Tiakola à Yaoundé, au Cameroun, a provoqué la mort d'au moins neuf personnes. Le drame s'est produit au stade militaire de la ville alors que des milliers de spectateurs tentaient d'accéder au site.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un mouvement de foule et des bousculades ont eu lieu à l'entrée d'un concert du rappeur français Tiakola le samedi 26 décembre 2026 à Yaoundé, au Cameroun. Selon le ministère de l'Administration territoriale et les autorités sanitaires, le drame a causé la mort d'au moins neuf personnes, majoritairement des jeunes filles, et fait plusieurs blessés parmi les milliers de spectateurs qui tentaient d'accéder au stade militaire. Une source du ministère de la Défense a toutefois évoqué un bilan d'au moins 20 morts."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cet événement survient une semaine après l'interruption d'un précédent spectacle du même artiste à Abidjan."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Neuf personnes au moins sont mortes le 26 décembre 2026 dans une bousculade à Yaoundé avant un concert du rappeur Tiakola.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert"
+   }
+  ]
+ },
+ {
+  "id": 192,
+  "date": "2026-12-27",
+  "edition": "matin",
+  "publie_le": "2026-12-27T15:21:16+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Chine, un monumental village de glace érigé pour le festival de Harbin",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "125 hectares de bâtiments en glace : en Chine, le festival de Harbin dresse un village enchanté aux airs de conte de fées",
+    "en_tete": false
+   }
+  ],
+  "titre": "Festival de Harbin : un village de glace de 125 hectares en Chine",
+  "bref": "Le festival de sculptures sur glace et de neige de Harbin a ouvert ses portes en Chine. Ce chantier monumental présente un village féerique de 125 hectares composé de bâtiments, de palais, de toboggans géants et de sculptures entièrement en glace.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le festival de sculptures sur glace et de neige de Harbin, situé en Chine, a ouvert ses portes. L'événement propose un village enchanté s'étendant sur 125 hectares de bâtiments, de palais, de toboggans géants et de sculptures entièrement réalisés en glace."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas le contexte historique ou institutionnel de cet événement."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ou la date de clôture du festival."
+   }
+  ],
+  "retenir": "125 hectares de bâtiments en glace ont été dressés pour l'ouverture du festival de Harbin en Chine.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin"
    }
   ]
  }
