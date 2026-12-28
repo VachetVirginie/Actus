@@ -14389,13 +14389,20 @@
   "edition": "soir",
   "publie_le": "2026-12-27T22:20:06+01:00",
   "rubrique": "Politique européenne",
-  "score": 16,
+  "score": 21,
   "couverture": {
-   "medias": 4,
-   "articles": 4,
-   "premieres_positions": 4
+   "medias": 5,
+   "articles": 7,
+   "premieres_positions": 6
   },
   "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/28/serbie-radomir-saicic-candidat-de-la-liste-etudiante-elu-president",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Serbie : Radomir Saičić, candidat de la Liste étudiante, élu président",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
     "media": "france24",
@@ -14404,11 +14411,25 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/radomir-saicic-candidat-de-la-liste-etudiante-elu-president-de-la-serbie-au-premier-tour_8346698.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Radomir Saičić, candidat de la liste étudiante, élu président de la Serbie au premier tour",
+    "en_tete": false
    },
    {
     "url": "https://lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
@@ -14456,7 +14477,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-27T22:20:06+01:00"
+  "couverture_actualisee_le": "2026-12-28T12:26:22+01:00"
  },
  {
   "id": 194,
@@ -14578,6 +14599,252 @@
    {
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est"
+   }
+  ]
+ },
+ {
+  "id": 196,
+  "date": "2026-12-28",
+  "edition": "matin",
+  "publie_le": "2026-12-28T12:26:22+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261227-racisme-en-france-de-marseille-%C3%A0-trappes-la-marche-contre-les-discriminations-prend-fin",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Racisme en France: de Marseille à Trappes, la marche contre les discriminations prend fin",
+    "en_tete": true
+   }
+  ],
+  "titre": "Fin de la marche contre le racisme de Marseille à Trappes",
+  "bref": "Une marche contre le racisme et pour le vivre-ensemble, partie de Marseille, est arrivée à Trappes le 27 décembre 2026. Cette mobilisation de plus de 800 kilomètres s'est achevée un mois après l'attentat commis dans les Yvelines.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des participants ont parcouru plus de 800 kilomètres à pied depuis Marseille pour arriver le dimanche 27 décembre 2026 à Trappes, dans les Yvelines. Cette initiative, baptisée \"marche pour le vivre-ensemble\" ou \"marche pour l'égalité\", visait à rendre hommage à Pengo Bossio Wangi, victime d'un meurtre raciste fin octobre, ainsi qu'à toutes les victimes de discriminations."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette mobilisation fait suite à l'attentat raciste survenu à Trappes et La Verrière. Elle s'inspire historiquement de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "La marche de plus de 800 kilomètres contre le racisme s'est achevée le 27 décembre 2026 à Trappes.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261227-racisme-en-france-de-marseille-%C3%A0-trappes-la-marche-contre-les-discriminations-prend-fin"
+   }
+  ]
+ },
+ {
+  "id": 197,
+  "date": "2026-12-28",
+  "edition": "matin",
+  "publie_le": "2026-12-28T12:26:22+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/liban/trois-explosions-et-un-immeuble-incendie-au-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel_8346644.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Trois explosions et un immeuble incendié au sud de Beyrouth, le Hezbollah évoque un accident industriel",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Liban: des explosions retentissent au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+    "en_tete": true
+   }
+  ],
+  "titre": "Explosions au sud de Beyrouth : le Hezbollah évoque un accident",
+  "bref": "Trois explosions ont secoué la banlieue sud de Beyrouth le 28 décembre 2026. Le Hezbollah a invoqué un accident industriel tandis qu'Israël a démenti toute frappe dans ce secteur.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Trois puissantes explosions ont retenti le matin du 28 décembre 2026 dans la banlieue sud de Beyrouth, un bastion du mouvement islamiste Hezbollah. Un immeuble a été incendié et d'importantes routes de la capitale libanaise ont été bloquées."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces explosions surviennent deux jours après une attaque menée par l'armée israélienne qui a tué le chef de la branche militaire du Hezbollah, mouvement soutenu par l'Iran."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 28 décembre 2026, trois explosions ont touché le sud de Beyrouth, le Hezbollah évoquant un accident industriel dans une usine de chaussures et Israël démentant toute frappe.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/proche-orient/liban/trois-explosions-et-un-immeuble-incendie-au-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel_8346644.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel"
+   }
+  ]
+ },
+ {
+  "id": 198,
+  "date": "2026-12-28",
+  "edition": "matin",
+  "publie_le": "2026-12-28T12:26:22+01:00",
+  "rubrique": "Géopolitique",
+  "score": 9,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L'ex-dirigeante exilée Sheikh Hasina dit s'être vu refuser l'entrée au Bangladesh",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'ex-Première ministre bangladaise Sheikh Hasina dit s'être vu refuser l'entrée dans le pays",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+    "en_tete": false
+   }
+  ],
+  "titre": "Sheikh Hasina refoulée aux frontières du Bangladesh en exil",
+  "bref": "Sheikh Hasina, ancienne Première ministre du Bangladesh âgée de 79 ans et exilée en Inde, a affirmé s'être vu refuser l'entrée dans son pays d'origine. Elle est apparue publiquement à un poste-frontière pour la première fois depuis qu'elle a quitté le pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Sheikh Hasina, exilée en Inde depuis plus de deux ans, s'est présentée à un poste-frontière pour rentrer au Bangladesh et a affirmé s'être vu refuser l'entrée sur le territoire."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Sheikh Hasina avait fui le Bangladesh en août 2024 après le renversement de son gouvernement lors d'un soulèvement mené par des étudiants. Depuis son exil, elle a été condamnée à mort par contumace pour crimes contre l'humanité par la justice de son pays."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements concernant la situation de Sheikh Hasina."
+   }
+  ],
+  "retenir": "Sheikh Hasina, ex-Première ministre bangladaise condamnée à mort, s'est vu refuser l'entrée dans son pays le 28 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere"
+   }
+  ]
+ },
+ {
+  "id": 199,
+  "date": "2026-12-28",
+  "edition": "matin",
+  "publie_le": "2026-12-28T12:26:22+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3378487_claude-desktop-inspectait-en-douce-certains-pc-anthropic-sexplique",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Claude Desktop inspectait en douce certains PC : Anthropic s’explique",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "« C’était un test » : un ingénieur d’Anthropic admet que Claude Desktop inspectait en douce le PC de certains utilisateurs",
+    "en_tete": false
+   }
+  ],
+  "titre": "Anthropic admet que Claude Desktop inspectait les PC en douce",
+  "bref": "L'entreprise Anthropic a reconnu que son application Claude Desktop intégrait un module caché pour inspecter les ordinateurs de certains utilisateurs. Cette opération visait à identifier les fermes de comptes et les revendeurs d'accès selon les explications de la société.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un module chiffré intégré à l'application Claude Desktop, nommé Umber Finch, a relevé jusqu'à 136 informations sur l'ordinateur de certains utilisateurs à leur insu. Un ingénieur de l'entreprise Anthropic a admis qu'il s'agissait d'un test."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Anthropic est une entreprise spécialisée dans l'intelligence artificielle, qui développe notamment l'assistant conversationnel Claude et son application de bureau Claude Desktop. L'utilisation de ce module cachable visait à repérer les fermes de comptes et les revendeurs d'accès non autorisés."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite, hormis le fait que l'entreprise affirme avoir mis fin à cette expérience le dimanche 27 décembre 2026."
+   }
+  ],
+  "retenir": "Le 27 décembre 2026, Anthropic a confirmé la fin d'un test mené via un module caché dans Claude Desktop qui collectait jusqu'à 136 informations sur les ordinateurs.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3378487_claude-desktop-inspectait-en-douce-certains-pc-anthropic-sexplique"
    }
   ]
  }
