@@ -12842,11 +12842,11 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Politique européenne",
-  "score": 23,
+  "score": 25,
   "couverture": {
    "medias": 5,
-   "articles": 9,
-   "premieres_positions": 8
+   "articles": 12,
+   "premieres_positions": 10
   },
   "reprises": [
    {
@@ -12854,6 +12854,13 @@
     "media": "courrierinternational",
     "nom": "Courrier international",
     "titre": "Un engin volant abattu le 23 décembre en Finlande était “très probablement” un missile russe",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Finlande : Poutine admet une \"défaillance technique\" après qu'un missile russe a été abattu",
     "en_tete": true
    },
    {
@@ -12885,6 +12892,13 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
     "media": "lemonde",
     "nom": "Le Monde",
@@ -12903,6 +12917,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-a-reconnu-une-defaillance-technique-affirme-la-presidence-finlandaise_6826073_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Missile russe abattu en Finlande : Vladimir Poutine a reconnu une « défaillance technique », affirme la présidence finlandaise",
     "en_tete": true
    },
    {
@@ -12944,7 +12965,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-27T22:20:06+01:00"
+  "couverture_actualisee_le": "2026-12-28T18:38:28+01:00"
  },
  {
   "id": 174,
@@ -14734,7 +14755,7 @@
   "score": 13,
   "couverture": {
    "medias": 4,
-   "articles": 4,
+   "articles": 5,
    "premieres_positions": 1
   },
   "reprises": [
@@ -14750,6 +14771,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "L'ex-Première ministre bangladaise Sheikh Hasina dit s'être vu refuser l'entrée dans le pays",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Au Bangladesh, la tentative de retour avortée de Sheikh Hasina, ancienne première ministre",
     "en_tete": false
    },
    {
@@ -14798,7 +14826,7 @@
     "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere"
    }
   ],
-  "couverture_actualisee_le": "2026-12-28T13:17:58+01:00"
+  "couverture_actualisee_le": "2026-12-28T18:38:28+01:00"
  },
  {
   "id": 199,
@@ -14865,10 +14893,17 @@
   "score": 10,
   "couverture": {
    "medias": 3,
-   "articles": 4,
+   "articles": 5,
    "premieres_positions": 1
   },
   "reprises": [
+   {
+    "url": "https://aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+    "en_tete": false
+   },
    {
     "url": "https://aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
     "media": "aljazeera",
@@ -14927,6 +14962,242 @@
    {
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-28T18:38:28+01:00"
+ },
+ {
+  "id": 201,
+  "date": "2026-12-28",
+  "edition": "soir",
+  "publie_le": "2026-12-28T18:38:28+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : le prochain échange de prisonniers entre la Russie et l’Ukraine aura lieu le 30 décembre, selon Kiev",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappe russe diurne à Kiev : un mort et des représailles ukrainiennes",
+  "bref": "Une frappe aérienne russe a tué une personne à Kiev en plein jour le 27 décembre 2026. En retour, l'Ukraine a visé une usine produisant des composants militaires pour la Russie avec des missiles balistiques.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le dimanche 27 décembre 2026, une frappe aérienne russe menée en plein jour a causé la mort d'au moins une personne dans la capitale ukrainienne, Kiev, selon les autorités municipales. De son côté, l'Ukraine a ciblé à l'aide de missiles balistiques une usine qui fabrique des composants pour l'armée russe."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces attaques s'inscrivent dans le cadre du conflit armé en cours entre la Russie et l'Ukraine, marqué par des frappes régulières de part et d'autre sur des infrastructures et des zones urbaines."
+   },
+   {
+    "label": "La suite",
+    "texte": "Un échange de prisonniers prévoyant le retour de 700 personnes est annoncé par le négociateur ukrainien David Arakhamia pour le 30 décembre 2026. Par ailleurs, l'armée ukrainienne estime qu'une nouvelle salve de frappes russes de grande ampleur pourrait survenir dans les quarante-huit heures suivant le 28 décembre 2026."
+   }
+  ],
+  "retenir": "Un échange de 700 prisonniers entre la Russie et l'Ukraine est prévu pour le 30 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 202,
+  "date": "2026-12-28",
+  "edition": "soir",
+  "publie_le": "2026-12-28T18:38:28+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Présidentielle en France: comment David Lisnard envisage son mandat s'il est élu",
+    "en_tete": true
+   }
+  ],
+  "titre": "David Lisnard propose le retour du septennat pour 2027",
+  "bref": "Le candidat de Nouvelle Énergie et maire de Cannes, David Lisnard, a proposé le retour du mandat présidentiel de sept ans, renouvelable une fois. Cette annonce a été formulée dans un entretien publié le 28 décembre 2026 dans la revue Le Grand Continent.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans un entretien accordé à la revue Le Grand Continent le 28 décembre 2026, David Lisnard a détaillé sa feuille de route politique en vue de l'élection présidentielle française de 2027. Sa proposition phare consiste à rétablir le septennat, un mandat présidentiel de sept ans renouvelable une fois. Son programme prévoit également d'interdire le Syndicat de la magistrature ainsi que le port du voile pour les jeunes mineures."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "À la fin de l'année 2026, David Lisnard se positionne comme le troisième homme pressenti pour l'élection présidentielle de 2027, derrière Marine Le Pen et Jean-Luc Mélenchon qui sont alors donnés favoris par les sondages. Il conduit le mouvement politique Nouvelle Énergie et exerce par ailleurs les fonctions de maire de Cannes."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles précisent que David Lisnard va devoir confirmer au mois de janvier suivant que sa progression dans les sondages n'est pas éphémère et donner à voir ses propositions aux Français. Le reste de la suite n'est pas précisé par les sources."
+   }
+  ],
+  "retenir": "David Lisnard a proposé le retour du septennat renouvelable une fois dans un entretien publié le 28 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu"
+   }
+  ]
+ },
+ {
+  "id": 203,
+  "date": "2026-12-28",
+  "edition": "soir",
+  "publie_le": "2026-12-28T18:38:28+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/societe-bousculade-mortelle-au-concert-de-tiakola-au-cameroun-une-billetterie-parallele-pointee-du-doigt_298359",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Bousculade mortelle au concert de Tiakola au Cameroun : une “billetterie parallèle” pointée du doigt",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/afrique/cameroun/bousculade-mortelle-avant-le-concert-de-tiakola-ce-que-l-on-sait-du-drame_8347496.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Bousculade mortelle avant le concert de Tiakola : ce que l'on sait du drame",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/afrique/20261228-cameroun-la-recherche-des-responsables-se-poursuit-apr%C3%A8s-la-bousculade-mortelle-au-concert-de-tiakola",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Cameroun: la recherche des responsables se poursuit après la bousculade mortelle au concert de Tiakola",
+    "en_tete": false
+   }
+  ],
+  "titre": "Bousculade mortelle au concert de Tiakola au Cameroun",
+  "bref": "Une bousculade mortelle est survenue le 26 décembre 2026 avant un concert du rappeur Tiakola à Yaoundé, au Cameroun. Le drame a fait 21 morts et 31 blessés, selon un bilan communiqué le 27 décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 26 décembre 2026, une bousculade s'est produite avant le concert du rappeur Tiakola à Yaoundé, au Cameroun. Les autorités ont recensé 21 morts et 31 blessés. Les pistes étudiées pour expliquer le drame incluent une affluence supérieure à la capacité du stade, une billetterie parallèle et des tensions avec le service d'ordre aux abords des accès."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le concert concernait le rappeur Tiakola, décrit comme un artiste français ou franco-congolais selon les sources, se produisant à Yaoundé, la capitale du Cameroun. Ce drame a suscité de vives réactions dans les médias et sur les réseaux sociaux concernant la gestion de la sécurité et des foules."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les organisateurs du spectacle ont été appréhendés dans le cadre de l'enquête pour déterminer les responsabilités. L'artiste a annoncé la suspension de ses activités, selon les informations disponibles."
+   }
+  ],
+  "retenir": "Le bilan de la bousculade est de 21 morts et 31 blessés, et les organisateurs ont été appréhendés par les autorités.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/afrique/cameroun/bousculade-mortelle-avant-le-concert-de-tiakola-ce-que-l-on-sait-du-drame_8347496.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/afrique/20261228-cameroun-la-recherche-des-responsables-se-poursuit-apr%C3%A8s-la-bousculade-mortelle-au-concert-de-tiakola"
+   },
+   {
+    "nom": "Courrier international",
+    "url": "https://www.courrierinternational.com/article/societe-bousculade-mortelle-au-concert-de-tiakola-au-cameroun-une-billetterie-parallele-pointee-du-doigt_298359"
+   }
+  ]
+ },
+ {
+  "id": 204,
+  "date": "2026-12-28",
+  "edition": "soir",
+  "publie_le": "2026-12-28T18:38:28+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Le code source de Windows 3.1, truffé de blagues de dev’ de 1992, a fuité sur archive.org",
+    "en_tete": false
+   },
+   {
+    "url": "https://numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Déniché sur un vieux CD lié à IBM : un anonyme a publié le code source de Windows 3.1, 34 ans après sa sortie",
+    "en_tete": true
+   }
+  ],
+  "titre": "Publication du code source de Windows 3.1 sur Internet Archive",
+  "bref": "Le code source du système d'exploitation Windows 3.1 a été publié sur Internet Archive le 25 décembre 2026. Cette fuite provient d'un vieux CD lié à la technologie d'IBM, 34 ans après la sortie initiale du logiciel par Microsoft.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une copie brute d'un CD contenant le code source de Windows 3.1 a été mise en ligne le 25 décembre 2026 sur la plateforme Internet Archive par un utilisateur anonyme. Ce code, qui daterait de mars 1992, a été extrait d'un support associé au système d'exploitation IBM OS/2 v2.x et des passionnés ont déjà réussi à le faire fonctionner."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Windows 3.1 est un système d'exploitation développé par Microsoft et lancé initialement en avril 1992. Le CD à l'origine de cette publication était probablement destiné aux développeurs et intégrait le code source de l'implémentation de Windows 3.1 dans l'environnement d'IBM, le tout sans autorisation connue de Microsoft."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cette publication."
+   }
+  ],
+  "retenir": "Le code source de Windows 3.1 a été publié le 25 décembre 2026 sur Internet Archive, 34 ans après sa sortie.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html"
+   },
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org/"
    }
   ]
  }
