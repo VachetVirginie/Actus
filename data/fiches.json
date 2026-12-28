@@ -12842,11 +12842,11 @@
   "edition": "matin",
   "publie_le": "2026-12-25T15:37:57+01:00",
   "rubrique": "Politique européenne",
-  "score": 25,
+  "score": 31,
   "couverture": {
-   "medias": 5,
-   "articles": 12,
-   "premieres_positions": 10
+   "medias": 6,
+   "articles": 15,
+   "premieres_positions": 13
   },
   "reprises": [
    {
@@ -12854,6 +12854,13 @@
     "media": "courrierinternational",
     "nom": "Courrier international",
     "titre": "Un engin volant abattu le 23 décembre en Finlande était “très probablement” un missile russe",
+    "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/28/incursion-dun-missile-de-croisiere-en-finlande-poutine-reconnait-la-responsabilite-de-la-r",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Incursion d'un missile de croisière en Finlande : Poutine reconnaît la \"responsabilité\" de la Russie",
     "en_tete": true
    },
    {
@@ -12927,10 +12934,24 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs",
     "media": "rfi",
     "nom": "RFI",
     "titre": "Finlande: l'engin abattu mercredi était «probablement» un missile russe transportant des explosifs",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie",
     "en_tete": true
    }
   ],
@@ -12965,7 +12986,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-28T18:38:28+01:00"
+  "couverture_actualisee_le": "2026-12-28T21:27:27+01:00"
  },
  {
   "id": 174,
@@ -14755,7 +14776,7 @@
   "score": 13,
   "couverture": {
    "medias": 4,
-   "articles": 5,
+   "articles": 6,
    "premieres_positions": 1
   },
   "reprises": [
@@ -14785,6 +14806,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»",
     "en_tete": false
    },
    {
@@ -14826,7 +14854,7 @@
     "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere"
    }
   ],
-  "couverture_actualisee_le": "2026-12-28T18:38:28+01:00"
+  "couverture_actualisee_le": "2026-12-28T21:27:27+01:00"
  },
  {
   "id": 199,
@@ -15198,6 +15226,189 @@
    {
     "nom": "Next.ink",
     "url": "https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org/"
+   }
+  ]
+ },
+ {
+  "id": 205,
+  "date": "2026-12-28",
+  "edition": "soir",
+  "publie_le": "2026-12-28T21:27:27+01:00",
+  "rubrique": "Politique européenne",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/28/allemagne-au-moins-un-mort-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-a-l",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Allemagne : deux morts et plusieurs personnes portées disparues après l'effondrement d'un immeuble",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "A Leverkusen, en Allemagne, deux morts et plusieurs personnes portées disparues après l’effondrement d’un immeuble",
+    "en_tete": false
+   }
+  ],
+  "titre": "Effondrement d'un immeuble à Leverkusen en Allemagne : 2 morts",
+  "bref": "Un immeuble s'est effondré le 28 décembre 2026 à Leverkusen, en Allemagne, provoquant la mort de deux personnes. Plusieurs autres sont portées disparues et un important dispositif de secours a été déployé sur place.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 28 décembre 2026 tôt dans la matinée, un immeuble s'est écroulé à Leverkusen, en Allemagne. Le bilan provisoire fait état de deux morts, tandis que plusieurs personnes sont portées disparues et que les secours ont pu extraire trois survivants des décombres."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les autorités locales, par la voix du maire de Leverkusen, ont indiqué qu'il était impossible de se prononcer sur la cause de l'explosion à l'origine du sinistre."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Deux personnes sont décédées et plusieurs autres sont portées disparues après l'effondrement d'un immeuble à Leverkusen le 28 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/28/allemagne-au-moins-un-mort-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-a-l"
+   }
+  ]
+ },
+ {
+  "id": 206,
+  "date": "2026-12-28",
+  "edition": "soir",
+  "publie_le": "2026-12-28T21:27:27+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261228-frappes-sur-cuba-donald-trump-se-vante-d-un-succ%C3%A8s-total",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Frappes sur Cuba : Donald Trump se vante d'un succès total",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261228-replay-prise-de-parole-de-donald-trump-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-cuba",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "REPLAY - Prise de parole de Donald Trump après les frappes américaines sur Cuba",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Il ne s'agit pas d'un danger théorique\" : après les frappes américaines, Donald Trump évoque des négociations tout en menaçant l'île d'une nouvelle attaque \"dévastatrice\"",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes américaines sur Cuba : Donald Trump revendique un succès",
+  "bref": "Le président des États-Unis Donald Trump a qualifié de succès total les frappes aériennes menées contre une installation militaire à La Havane. Il a justifié cette action par la détention prétendue d'armes sophistiquées destinées à cibler les États-Unis, ce que Cuba dément.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Donald Trump a ordonné des bombardements sur une installation militaire à La Havane, affirmant que les Cubains se dotaient de nouveaux armements pour mener des actions contre les États-Unis, bien qu'il n'ait pas apporté de preuves. L'île communiste dément posséder des armes offensives. Le futur leader des démocrates au Sénat, Chuck Schumer, a qualifié cette intervention d'aventurisme militaire imprudent."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces frappes surviennent alors que les tensions persistent entre les États-Unis et Cuba, pays dirigé par un régime communiste. Les articles ne précisent pas d'autres éléments de contexte."
+   },
+   {
+    "label": "La suite",
+    "texte": "Donald Trump a affirmé que des discussions étaient ouvertes avec les dirigeants de Cuba et a menacé d'aller au bout contre l'île. Les articles ne précisent pas d'autres échéances ou décisions."
+   }
+  ],
+  "retenir": "Le président américain Donald Trump a affirmé le 28 décembre 2026 que des discussions étaient ouvertes avec Cuba tout en menaçant de poursuivre les actions militaires.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-frappes-sur-cuba-donald-trump-se-vante-d-un-succ%C3%A8s-total"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-28T21:27:27+01:00"
+ },
+ {
+  "id": 207,
+  "date": "2026-12-28",
+  "edition": "soir",
+  "publie_le": "2026-12-28T21:27:27+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+    "media": "arstechnica",
+    "nom": "Ars Technica",
+    "titre": "Big scientific publisher down for five days due to cybersecurity incident",
+    "en_tete": true
+   },
+   {
+    "url": "https://it.arizona.edu/incident",
+    "media": "it.arizona.edu",
+    "nom": "it.arizona.edu",
+    "titre": "University of Arizona Systems Down After Cybersecurity Incident",
+    "en_tete": false
+   }
+  ],
+  "titre": "Incidents de cybersécurité affectant des institutions",
+  "bref": "Plusieurs entités, dont l'Université d'Arizona et un grand éditeur scientifique, subissent des pannes de leurs systèmes informatiques à la suite d'incidents de cybersécurité. Ces perturbations entraînent une interruption de l'accès à leurs services.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'Université d'Arizona a connu une panne de ses systèmes informatiques en raison d'un incident de cybersécurité. Parallèlement, un grand éditeur scientifique est resté injoignable ou dysfonctionnel pendant cinq jours pour des raisons similaires."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les sources signalent ces pannes informatiques liées à des incidents de cybersécurité, sans fournir de détails supplémentaires sur la nature précise des attaques ou des défaillances techniques."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas de calendrier pour le rétablissement complet de l'accès aux services, ni les suites données à ces incidents."
+   }
+  ],
+  "retenir": "Un grand éditeur scientifique a été mis hors service pendant cinq jours en raison d'un incident de cybersécurité.",
+  "sources": [
+   {
+    "nom": "it.arizona.edu",
+    "url": "https://it.arizona.edu/incident"
+   },
+   {
+    "nom": "Ars Technica",
+    "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
    }
   ]
  }
