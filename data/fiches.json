@@ -14731,11 +14731,11 @@
   "edition": "matin",
   "publie_le": "2026-12-28T12:26:22+01:00",
   "rubrique": "Géopolitique",
-  "score": 9,
+  "score": 13,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 0
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 1
   },
   "reprises": [
    {
@@ -14758,6 +14758,13 @@
     "nom": "Le Monde",
     "titre": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
     "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - Interdite de territoire au Bangladesh, l'ex-Première ministre Sheikh Hasina promet de revenir «le mois prochain»",
+    "en_tete": true
    }
   ],
   "titre": "Sheikh Hasina refoulée aux frontières du Bangladesh en exil",
@@ -14790,7 +14797,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-28T13:17:58+01:00"
  },
  {
   "id": 199,
@@ -14845,6 +14853,80 @@
    {
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3378487_claude-desktop-inspectait-en-douce-certains-pc-anthropic-sexplique"
+   }
+  ]
+ },
+ {
+  "id": 200,
+  "date": "2026-12-28",
+  "edition": "matin",
+  "publie_le": "2026-12-28T13:17:58+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+    "en_tete": false
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/cm755z9y31plo?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "en_tete": false
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+    "en_tete": false
+   }
+  ],
+  "titre": "Sheikh Hasina bloquée à la frontière après un retour raté",
+  "bref": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, a été empêchée d'entrer dans son pays le lundi 28 décembre 2026 alors qu'elle tentait de revenir d'exil depuis l'Inde. Cette tentative de retour a coïncidé avec de nouvelles violences politiques qui ont fait au moins un mort et vingt blessés.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Sheikh Hasina, âgée de 79 ans et dirigeante déchue du Bangladesh, a fait sa première apparition publique depuis 2024 à la frontière avec l'Inde le lundi 28 décembre 2026. Ayant tenté de rentrer malgré une condamnation à mort prononcée à son encontre, elle s'est vu refuser l'entrée au Bangladesh alors que des heurts éclataient dans le pays."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Sheikh Hasina avait fui le Bangladesh en 2024 et s'était réfugiée en Inde à la suite d'un soulèvement mené par des étudiants qui avait renversé son gouvernement. Depuis lors, elle vivait en exil dans ce pays voisin."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements, si ce n'est que Sheikh Hasina a affirmé vouloir tenter à nouveau de rentrer au Bangladesh."
+   }
+  ],
+  "retenir": "L'ancienne Première ministre Sheikh Hasina a promis de tenter à nouveau de rentrer au Bangladesh après s'être vu refuser l'entrée à la frontière le 28 décembre 2026.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
    }
   ]
  }
