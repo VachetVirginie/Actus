@@ -15056,13 +15056,20 @@
   "edition": "soir",
   "publie_le": "2026-12-28T18:38:28+01:00",
   "rubrique": "Politique française",
-  "score": 8,
+  "score": 12,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
   },
   "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Présidentielle 2027 : David Lisnard envisage de démissionner s’il est élu à l’Élysée mais perd les législatives",
+    "en_tete": true
+   },
    {
     "url": "https://liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU",
     "media": "liberation",
@@ -15104,7 +15111,8 @@
     "nom": "RFI",
     "url": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-29T12:23:38+01:00"
  },
  {
   "id": 203,
@@ -15409,6 +15417,389 @@
    {
     "nom": "Ars Technica",
     "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+   }
+  ]
+ },
+ {
+  "id": 208,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T12:23:38+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/crise-climatique/la-majorite-des-catastrophes-naturelles-survenues-en-2026-ont-ete-causees-par-le-rechauffement-climatique-d-origine-humaine_8348276.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La majorité des catastrophes naturelles survenues en 2026 ont été causées par le réchauffement climatique d'origine humaine",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Davantage que le « super El Niño », le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026",
+    "en_tete": true
+   }
+  ],
+  "titre": "Réchauffement climatique et catastrophes de 2026 selon la WWA",
+  "bref": "Le réseau de scientifiques World Weather Attribution (WWA) a publié un rapport affirmant que la majorité des catastrophes climatiques de 2026 sont dues au réchauffement d'origine humaine. Les auteurs soulignent que ces phénomènes surpassent l'impact du phénomène climatique El Niño.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans son rapport annuel publié le mardi 29 décembre 2026, le réseau scientifique international World Weather Attribution (WWA) indique que les vagues de chaleur, inondations, tempêtes et sécheresses survenues en 2026 relèvent principalement du réchauffement climatique d'origine humaine et non du seul « super El Niño »."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le réseau World Weather Attribution rassemble des scientifiques de diverses institutions spécialisés dans l'analyse de l'attribution des événements météorologiques extrêmes au changement climatique."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas de suite particulière, hormis l'appel formulé par les scientifiques à stopper la consommation d'énergies fossiles pour éviter de futures morts et pertes économiques."
+   }
+  ],
+  "retenir": "Le rapport du réseau World Weather Attribution publié le 29 décembre 2026 attribue la majorité des catastrophes climatiques de l'année au réchauffement d'origine humaine.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-majorite-des-catastrophes-naturelles-survenues-en-2026-ont-ete-causees-par-le-rechauffement-climatique-d-origine-humaine_8348276.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 209,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T12:23:38+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers cette semaine",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
+    "en_tete": true
+   }
+  ],
+  "titre": "Échange de 700 prisonniers annoncé par Kiev et Moscou",
+  "bref": "L'Ukraine et la Russie ont annoncé un accord pour un nouvel échange portant sur un total de 700 prisonniers de guerre. Cet échange doit se dérouler dans le cadre du conflit armé qui oppose les deux pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des responsables ukrainiens et russes ont annoncé un accord sur les listes en vue de l'échange de 700 prisonniers de guerre. La partie ukrainienne prévoit l'opération pour mercredi 30 décembre 2026, tandis que Moscou l'échelonne entre mercredi 30 et jeudi 31 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cet événement survient dans le cadre de la guerre lancée par la Russie contre l'Ukraine en 2022, un conflit qui doit entrer dans sa sixième année en 2027, alors que le Kremlin ne montre aucun signe de vouloir y mettre fin."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'échange de prisonniers doit avoir lieu entre mercredi et jeudi selon les sources."
+   }
+  ],
+  "retenir": "Un nouvel échange de 700 prisonniers de guerre entre l'Ukraine et la Russie est prévu entre le mercredi 30 et le jeudi 31 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine"
+   }
+  ]
+ },
+ {
+  "id": 210,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T12:23:38+01:00",
+  "rubrique": "Géopolitique",
+  "score": 13,
+  "couverture": {
+   "medias": 4,
+   "articles": 6,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-cuba-sc%C3%A8nes-de-liesse-%C3%A0-miami-apr%C3%A8s-les-frappes-am%C3%A9ricaines",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cuba : scènes de liesse à Miami après les frappes américaines",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-coulisses-des-frappes-americaines-a-cuba_8348282.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les coulisses des frappes américaines à Cuba",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-jt/france-2/8-heures/personne-ne-capitule-le-president-cubain-defie-donald-trump-apres-les-frappes-americaines_8348300.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Personne ne capitule\" : le président cubain défie Donald Trump après les frappes américaines",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-presidentielle-2027-le-8h30-franceinfo-d-aleksandar-nikolic_8314809.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Derrière les frappes américaines sur Cuba, les motivations divergentes de Donald Trump et de Marco Rubio",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes américaines sur Cuba et réactions internationales",
+  "bref": "Le 28 décembre 2026, les États-Unis ont mené des frappes militaires contre un site militaire à La Havane, à Cuba. Cette offensive a entraîné la fermeture de l'espace aérien cubain et provoqué de vives tensions diplomatiques.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Lundi 28 décembre 2026, les États-Unis ont bombardé un site militaire cubain à La Havane. Le président américain Donald Trump a ensuite menacé de procéder à de nouvelles frappes, tandis que le président cubain a défié les autorités américaines en affirmant que personne ne capitulerait. Les autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain dès le lundi matin en raison des risques liés aux tirs de missiles, perturbant ainsi les routes aériennes dans les Caraïbes."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Il s'agit de la première offensive militaire de Washington contre Cuba depuis le débarquement raté de la baie des Cochons en 1961. Donald Trump avait déjà menacé Cuba de frappes à plusieurs reprises, et cette intervention met en lumière des motivations divergentes entre le président américain et Marco Rubio. Cette situation aggrave la crise que traverse l'aviation civile cubaine."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le Conseil de sécurité de l'Organisation des Nations unies doit se réunir en urgence le mardi 29 décembre 2026 à New York, à la demande de la Russie et de la Chine, pour réagir à ces bombardements."
+   }
+  ],
+  "retenir": "Le Conseil de sécurité de l'ONU se réunit en urgence le 29 décembre 2026 à la suite des frappes américaines sur Cuba.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/personne-ne-capitule-le-president-cubain-defie-donald-trump-apres-les-frappes-americaines_8348300.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-29T12:23:38+01:00"
+ },
+ {
+  "id": 211,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T12:23:38+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-des-%C3%A9tats-unis",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Frappes à Cuba : que dit le droit des États-Unis ?",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
+    "en_tete": true
+   },
+   {
+    "url": "https://lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Pourquoi les États-Unis ont toujours été obsédés par Cuba",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes américaines sur le port de Cuba et réaction de La Havane",
+  "bref": "Les États-Unis ont mené le lundi 28 décembre 2026 des frappes sur le port de La Havane à Cuba. Le président cubain Miguel Diaz-Canel a immédiatement dénoncé une violation du droit international.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Les États-Unis ont frappé le port de La Havane à Cuba le lundi 28 décembre 2026. Quelques heures après cette attaque, le président cubain Miguel Diaz-Canel s'est exprimé lors d'un rassemblement à La Havane pour affirmer que son pays ne céderait pas face aux États-Unis. L'Organisation des Nations unies a dénoncé une violation du droit international."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'île de Cuba est perçue de longue date comme d'intérêt vital par Washington en raison de sa position sur une route géostratégique et commerciale clé."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le lundi 28 décembre 2026, les États-Unis ont mené des frappes sur le port de La Havane à Cuba.",
+  "sources": [
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes"
+   }
+  ]
+ },
+ {
+  "id": 212,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T12:23:38+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/diplomatie-le-mexique-dans-une-position-delicate-apres-l-attaque-americaine-a-cuba_298521",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Le Mexique dans une position délicate après l’attaque américaine à Cuba",
+    "en_tete": true
+   },
+   {
+    "url": "https://courrierinternational.com/diaporama/diaporama-l-attaque-americaine-sur-cuba-a-la-une-de-la-presse-internationale_298719",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "L’attaque américaine sur Cuba à la une de la presse internationale",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cuba : des manifestations contre l'intervention américaine",
+    "en_tete": false
+   }
+  ],
+  "titre": "Attaque militaire des États-Unis contre Cuba et réactions",
+  "bref": "Des milliers de personnes ont manifesté aux États-Unis et en Europe pour dénoncer l'intervention militaire américaine à Cuba, ordonnée par le président Donald Trump. L'opération a partiellement détruit le port de La Havane et suscite une vive attention internationale ainsi que des condamnations.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le lundi 28 décembre 2026, les États-Unis ont mené une attaque militaire et des frappes contre Cuba, ordonnées par le président Donald Trump, qui ont partiellement détruit le port de La Havane. En réaction, des milliers de personnes ont manifesté dans plusieurs grandes villes des États-Unis et d'Europe pour dénoncer cette intervention, tandis que des Cubains exilés ont exprimé leur liesse."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette opération militaire américaine fait les gros titres de la presse internationale. La présidente mexicaine, Claudia Sheinbaum, a fermement condamné l'intervention de Washington et réaffirmé le soutien humanitaire de Mexico à La Havane, une prise de position qui risque d'accentuer les tensions entre le Mexique et les États-Unis."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni les décisions à venir."
+   }
+  ],
+  "retenir": "L'attaque militaire américaine contre Cuba a eu lieu le lundi 28 décembre 2026 sous l'ordre du président Donald Trump.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine"
+   },
+   {
+    "nom": "Courrier international",
+    "url": "https://www.courrierinternational.com/diaporama/diaporama-l-attaque-americaine-sur-cuba-a-la-une-de-la-presse-internationale_298719"
+   }
+  ]
+ },
+ {
+  "id": 213,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T12:23:38+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+    "en_tete": false
+   }
+  ],
+  "titre": "Nouvelle fuite de données et vol sur le plan cadastral à Bercy",
+  "bref": "Le ministère de l’Économie a révélé le 28 décembre 2026 qu’une intrusion informatique avait entraîné un vol de données sur son service de consultation du plan cadastral. L'accès au site internet concerné a été interrompu par les services du ministère à compter du 24 décembre 2026.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une attaque informatique a été perpétrée dans la nuit du 23 au 24 décembre 2026 au ministère de l’Économie, ciblant le service de consultation du plan cadastral accessible sur le site cadastre.gouv.fr. Cette intrusion a conduit à un vol de données, selon les informations révélées par Bercy et rapportées par l'Agence France-Presse et Le Monde."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le ministère de l’Économie avait déjà fait l'objet de précédentes intrusions par le passé, constituant une nouvelle cyberattaque ciblant les services de l'État français."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'ampleur exacte des informations dérobées ainsi que le nombre de personnes concernées sont en cours d'analyse par les services compétents, et l'accès au site est interrompu depuis le 24 décembre 2026."
+   }
+  ],
+  "retenir": "Le 28 décembre 2026, Bercy a annoncé une fuite de données suite à une intrusion sur cadastre.gouv.fr commise dans la nuit du 23 au 24 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
    }
   ]
  }
