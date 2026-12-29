@@ -15659,7 +15659,7 @@
   "score": 11,
   "couverture": {
    "medias": 3,
-   "articles": 7,
+   "articles": 8,
    "premieres_positions": 2
   },
   "reprises": [
@@ -15706,6 +15706,13 @@
     "en_tete": false
    },
    {
+    "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reunion-de-crise-a-l-onu-le-face-a-face-tendu-entre-les-etats-unis-et-cuba_8348981.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Réunion de crise à l'ONU : le face à face tendu entre les États-Unis et Cuba",
+    "en_tete": false
+   },
+   {
     "url": "https://lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
     "media": "lefigaro",
     "nom": "Le Figaro",
@@ -15740,7 +15747,7 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes"
    }
   ],
-  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
+  "couverture_actualisee_le": "2026-12-29T23:38:31+01:00"
  },
  {
   "id": 212,
@@ -15998,11 +16005,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T16:42:03+01:00",
   "rubrique": "Géopolitique",
-  "score": 7,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 1
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -16017,6 +16024,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Cuba : Manuel Cuesta, figure de la dissidence, arrêté après les bombardements américains, selon son organisation",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - Frappes américaines à Cuba: des ONG dénoncent l'arrestation de plusieurs opposants après l'attaque",
     "en_tete": true
    }
   ],
@@ -16046,7 +16060,8 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/international/article/2026/12/29/cuba-manuel-cuesta-figure-de-la-dissidence-arrete-apres-les-bombardements-americains-selon-son-organisation_6826262_3210.html"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-29T23:38:31+01:00"
  },
  {
   "id": 217,
@@ -16224,6 +16239,238 @@
    {
     "nom": "01net",
     "url": "https://www.01net.com/actualites/vos-airpods-pro-3-pourraient-devorer-le-stockage-de-votre-iphone-sans-que-vous-le-sachiez.html"
+   }
+  ]
+ },
+ {
+  "id": 220,
+  "date": "2026-12-29",
+  "edition": "soir",
+  "publie_le": "2026-12-29T23:38:31+01:00",
+  "rubrique": "Politique européenne",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/29/espagne-le-roi-felipe-vi-charge-le-conservateur-alberto-nunez-feijoo-de-former-un-gouverne",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Espagne : le roi Felipe VI charge le conservateur Alberto Nuñez Feijoo de former un gouvernement",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/espagne/en-espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_8348765.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "En Espagne, le chef de la droite, Alberto Nuñez Feijoo, chargé de former un gouvernement",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement",
+    "en_tete": true
+   }
+  ],
+  "titre": "Espagne : Alberto Núñez Feijóo chargé de former un gouvernement",
+  "bref": "Le roi d'Espagne Felipe VI a chargé le dirigeant du Parti populaire, Alberto Núñez Feijóo, de former un gouvernement. Cette désignation intervient après des négociations avec le parti d'extrême droite Vox en vue d'une investiture.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le roi Felipe VI a officiellement chargé le dirigeant conservateur Alberto Núñez Feijóo, chef du Parti populaire, de former un gouvernement en Espagne. Pour obtenir l'investiture, M. Núñez Feijóo s'appuie sur le soutien du parti d'extrême droite Vox, qui a annoncé qu'il le soutiendrait."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Lors des élections anticipées de novembre 2026, le Parti populaire est arrivé en tête en obtenant 132 sièges au Congrès des députés. Ce total n'a toutefois pas atteint les 176 sièges nécessaires pour obtenir la majorité absolue au sein de cette institution."
+   },
+   {
+    "label": "La suite",
+    "texte": "Le débat sur l'investiture d'Alberto Núñez Feijóo devant le Congrès des députés est programmé pour se dérouler les 12 et 13 janvier 2027."
+   }
+  ],
+  "retenir": "Le débat sur l'investiture d'Alberto Núñez Feijóo est prévu les 12 et 13 janvier 2027 au Congrès des députés.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/29/espagne-le-roi-felipe-vi-charge-le-conservateur-alberto-nunez-feijoo-de-former-un-gouverne"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-29T23:38:31+01:00"
+ },
+ {
+  "id": 221,
+  "date": "2026-12-29",
+  "edition": "soir",
+  "publie_le": "2026-12-29T23:38:31+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Pourquoi le Canada est l’autre victime des frappes américaines sur Cuba",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes américaines à Cuba : moyens militaires et impact au Canada",
+  "bref": "Des frappes militaires américaines ont été menées à La Havane par l'administration de Donald Trump, qui les a justifiées par une menace liée à des drones cubains. Ces attaques ont également des répercussions pour le Canada, lié de longue date à l'économie et à la diplomatie cubaines.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des frappes américaines ont touché La Havane le lundi 28 décembre 2026 selon la chronologie implicite, justifiées par Donald Trump en raison d'une menace des drones cubains. L'armée cubaine est décrite comme vieillissante et peu équipée. Les frappes touchent également les intérêts et les travailleurs canadiens présents sur l'île."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les États-Unis ont rompu leurs relations avec Cuba après la révolution castriste, contrairement au Canada qui les a maintenues et s'est imposé comme l'un des principaux investisseurs étrangers de l'île. Le Canada fournit notamment à Cuba plus de la moitié du blé qu'elle importe."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Des frappes américaines ont été menées à La Havane le lundi 28 décembre 2026, justifiées par la menace de drones cubains.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba"
+   }
+  ]
+ },
+ {
+  "id": 222,
+  "date": "2026-12-29",
+  "edition": "soir",
+  "publie_le": "2026-12-29T23:38:31+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/afrique/article/2026/12/29/la-cote-d-ivoire-envoie-a-son-tour-des-militaires-pour-la-lutte-contre-les-gangs-en-haiti_6826279_3212.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
+    "en_tete": false
+   }
+  ],
+  "titre": "La Côte d'Ivoire déploie des militaires en Haïti contre les gangs",
+  "bref": "La Côte d'Ivoire participe à la mission internationale de répression des gangs en Haïti en envoyant un contingent de militaires. Les premiers soldats doivent arriver le 29 décembre 2026 pour sécuriser le pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La Côte d'Ivoire envoie plus de 700 soldats en Haïti pour participer à la mission internationale de lutte contre les gangs armés. Les premiers militaires ont commencé à arriver le 29 décembre 2026 afin de sécuriser le pays aux côtés des forces déjà déployées depuis avril."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Haïti fait face à une situation d'insécurité marquée par l'emprise de gangs armés, ce qui a motivé le déploiement d'une mission internationale de répression débutée en avril. Pour l'armée ivoirienne, ce déploiement de plus de 700 hommes constitue le premier de cette ampleur hors d'Afrique, marquant une nouvelle étape dans son engagement international."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des opérations."
+   }
+  ],
+  "retenir": "Plus de 700 soldats ivoiriens sont déployés en Haïti pour lutter contre les gangs, avec une arrivée des premiers hommes le 29 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/29/la-cote-d-ivoire-envoie-a-son-tour-des-militaires-pour-la-lutte-contre-les-gangs-en-haiti_6826279_3212.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang"
+   }
+  ]
+ },
+ {
+  "id": 223,
+  "date": "2026-12-29",
+  "edition": "soir",
+  "publie_le": "2026-12-29T23:38:31+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frandroid.com/culture-tech/securite-applications/3380189_piratage-de-canal-voici-les-donnes-qui-ont-ete-volees",
+    "media": "frandroid",
+    "nom": "Frandroid",
+    "titre": "Piratage de Canal+ : voici les données qui ont été volées",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Mauvaise nouvelle pour les abonnés Canal+ : leurs données ont pu fuiter, voici ce que l’on sait",
+    "en_tete": false
+   }
+  ],
+  "titre": "Fuite de données chez Canal+ suite à une cyberattaque",
+  "bref": "La chaîne de télévision Canal+ a prévenu ses abonnés qu'un incident de sécurité chez un prestataire avait exposé leurs données personnelles. Des noms, adresses et numéros de téléphone figurent parmi les informations qui ont pu être consultées.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Canal+ a adressé des e-mails à ses abonnés pour les alerter qu'un incident de sécurité avait compromis leurs données personnelles. Les informations potentiellement consultées incluent les noms, prénoms, adresses postales, adresses e-mail et numéros de téléphone des clients."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La fuite provient de l'entreprise Isoskèle, une filiale de La Poste chargée de mettre à jour les coordonnées des abonnés de Canal+. Cette filiale a fait l'objet d'une cyberattaque dont la revendication a eu lieu le 22 décembre 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cet incident."
+   }
+  ],
+  "retenir": "Une cyberattaque contre le prestataire Isoskèle a entraîné une fuite de données personnelles concernant les abonnés de Canal+.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html"
+   },
+   {
+    "nom": "Frandroid",
+    "url": "https://www.frandroid.com/culture-tech/securite-applications/3380189_piratage-de-canal-voici-les-donnes-qui-ont-ete-volees"
    }
   ]
  }
