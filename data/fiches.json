@@ -14921,7 +14921,7 @@
   "score": 10,
   "couverture": {
    "medias": 3,
-   "articles": 5,
+   "articles": 6,
    "premieres_positions": 1
   },
   "reprises": [
@@ -14930,6 +14930,13 @@
     "media": "aljazeera",
     "nom": "Al Jazeera",
     "titre": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+    "en_tete": false
+   },
+   {
+    "url": "https://aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
     "en_tete": false
    },
    {
@@ -14992,7 +14999,7 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss"
    }
   ],
-  "couverture_actualisee_le": "2026-12-28T18:38:28+01:00"
+  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
  },
  {
   "id": 201,
@@ -15056,11 +15063,11 @@
   "edition": "soir",
   "publie_le": "2026-12-28T18:38:28+01:00",
   "rubrique": "Politique française",
-  "score": 12,
+  "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "articles": 4,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -15075,6 +15082,13 @@
     "media": "liberation",
     "nom": "Libération",
     "titre": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/presidentielle-sur-les-institutions-david-lisnard-dit-tout-et-son-contraire-et-plutot-deux-fois-quune-20261228_H7X2YVFZ7RBWPNJPTP5RQUG2QE",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une",
     "en_tete": true
    },
    {
@@ -15112,7 +15126,7 @@
     "url": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu"
    }
   ],
-  "couverture_actualisee_le": "2026-12-29T12:23:38+01:00"
+  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
  },
  {
   "id": 203,
@@ -15482,11 +15496,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Politique européenne",
-  "score": 8,
+  "score": 13,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -15501,6 +15515,20 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "L'Ukraine et la Russie annoncent un nouvel échange de 1400 prisonniers",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts",
     "en_tete": true
    }
   ],
@@ -15530,7 +15558,8 @@
     "nom": "Euronews",
     "url": "https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
  },
  {
   "id": 210,
@@ -15627,13 +15656,20 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Géopolitique",
-  "score": 8,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 3,
+   "medias": 3,
+   "articles": 7,
    "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-cuba-une-vraie-menace-pour-les-%C3%A9tats-unis",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cuba : une vraie menace pour les États-Unis ?",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-des-%C3%A9tats-unis",
     "media": "france24",
@@ -15642,11 +15678,32 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-international",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Frappes à Cuba : que dit le droit international ?",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-frappes-des-%C3%A9tats-unis-%C3%A0-cuba-le-jour-d-apr%C3%A8s",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Frappes des États-Unis à Cuba : le jour d'après",
+    "en_tete": false
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
     "media": "france24",
     "nom": "France 24",
     "titre": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/cuba/cuba-les-frappes-filmees-par-la-camera-de-surveillance-d-une-salle-de-sport_8348567.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Cuba : les frappes filmées par la caméra de surveillance d'une salle de sport",
+    "en_tete": false
    },
    {
     "url": "https://lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
@@ -15682,7 +15739,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
  },
  {
   "id": 212,
@@ -15690,10 +15748,10 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Géopolitique",
-  "score": 8,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 3,
+   "medias": 3,
+   "articles": 4,
    "premieres_positions": 2
   },
   "reprises": [
@@ -15716,6 +15774,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Cuba : des manifestations contre l'intervention américaine",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain",
     "en_tete": false
    }
   ],
@@ -15745,7 +15810,8 @@
     "nom": "Courrier international",
     "url": "https://www.courrierinternational.com/diaporama/diaporama-l-attaque-americaine-sur-cuba-a-la-une-de-la-presse-internationale_298719"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
  },
  {
   "id": 213,
@@ -15800,6 +15866,364 @@
    {
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
+   }
+  ]
+ },
+ {
+  "id": 214,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T16:42:03+01:00",
+  "rubrique": "Politique européenne",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://rapporteur.com/fr/news/espagne-vox-soutient-les-frappes-americaines-contre-cuba-ce-qui-complique-les-negociations-de-coalition",
+    "media": "euractiv.fr",
+    "nom": "Rapporteur FR",
+    "titre": "Espagne : Vox soutient les frappes américaines contre Cuba, ce qui complique les négociations de coalition",
+    "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/28/frappes-americaines-sur-cuba-lue-appelle-trump-a-la-retenue",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Frappes américaines sur Cuba : l'UE appelle Trump à la retenue",
+    "en_tete": false
+   }
+  ],
+  "titre": "Frappes américaines sur Cuba : réactions internationales et tensions",
+  "bref": "Les États-Unis ont mené des frappes contre Cuba, suscitant une réaction de l'Union européenne qui appelle à la retenue. En Espagne, ce soutien de Vox aux frappes complique les négociations de coalition.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des frappes américaines ont été menées contre Cuba. En Espagne, le parti Vox a exprimé son soutien à ces frappes, ce qui a pour conséquence de compliquer les négociations en cours pour la formation d'une coalition politique. Par ailleurs, l'Union européenne, par la voix d'Ursula von der Leyen et d'António Costa, a appelé à la retenue, le président du Conseil européen mettant en garde contre toute violation du droit international."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le parti politique espagnol Vox cherche à se forger une identité propre en matière de politique étrangère, ce qui se manifeste notamment à travers ses prises de position sur la scène internationale."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Les frappes américaines contre Cuba ont entraîné un appel à la retenue de l'Union européenne en décembre 2026.",
+  "sources": [
+   {
+    "nom": "Rapporteur FR",
+    "url": "https://www.rapporteur.com/fr/news/espagne-vox-soutient-les-frappes-americaines-contre-cuba-ce-qui-complique-les-negociations-de-coalition/"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/28/frappes-americaines-sur-cuba-lue-appelle-trump-a-la-retenue"
+   }
+  ]
+ },
+ {
+  "id": 215,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T16:42:03+01:00",
+  "rubrique": "Géopolitique",
+  "score": 9,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261229-guerre-en-ukraine-au-moins-trois-personnes-tu%C3%A9es-%C3%A0-soumy",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre en Ukraine : au moins trois personnes tuées à Soumy",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+    "en_tete": false
+   }
+  ],
+  "titre": "Bilan à Gaza : 75 000 morts recensés depuis le début du conflit",
+  "bref": "Le bilan de la guerre dans la bande de Gaza a atteint 75 000 morts, selon le ministère de la Santé du Hamas. Cette statistique est publiée un peu plus d'un an après l'entrée en vigueur d'un cessez-le-feu négocié par les États-Unis en octobre 2025.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le ministère de la Santé du Hamas a dressé un bilan de 75 000 personnes tuées depuis le début de la guerre dans la bande de Gaza. Les bombardements israéliens sur le territoire palestinien ont diminué sans jamais cesser malgré le cessez-le-feu entré en vigueur en octobre 2025. Par ailleurs, des frappes russes par drones ont tué au moins trois personnes dans la localité de Chostka, dans la région de Soumy au nord-est de l'Ukraine, selon les autorités locales."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce bilan à Gaza s'établit plus d'un an après le cessez-le-feu négocié par les États-Unis en octobre 2025. Le décompte reste incomplet en raison de milliers de personnes portées disparues et du manque de moyens des secours pour fouiller les décombres. En Ukraine, ces attaques surviennent alors que Kiev redoute une offensive d'envergure avant une trêve planifiée pour le Nouvel an."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le ministère de la Santé de Gaza a annoncé le 28 décembre 2026 un bilan de 75 000 morts depuis le début du conflit.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-guerre-en-ukraine-au-moins-trois-personnes-tu%C3%A9es-%C3%A0-soumy"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+   }
+  ]
+ },
+ {
+  "id": 216,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T16:42:03+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Manuel Cuesta Morua, une figure de la dissidence cubaine, emprisonné après l'attaque américaine",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/29/cuba-manuel-cuesta-figure-de-la-dissidence-arrete-apres-les-bombardements-americains-selon-son-organisation_6826262_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Cuba : Manuel Cuesta, figure de la dissidence, arrêté après les bombardements américains, selon son organisation",
+    "en_tete": true
+   }
+  ],
+  "titre": "Arrestation de Manuel Cuesta Morua, opposant cubain",
+  "bref": "Manuel Cuesta Morua, dirigeant d'une organisation d'opposition cubaine, a été arrêté à son domicile par la sécurité d'État. Cette interpellation intervient à la suite de bombardements américains sur le pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Manuel Cuesta Morua, âgé de 63 ans et président du Conseil pour la transition démocratique à Cuba, a été interpellé à son domicile d’Alamar, situé à l'est de La Havane, par des agents de la sécurité d'État cubaine. L'arrestation a été dénoncée par l'organisation qu'il préside et s'est déroulée après des bombardements et une attaque américaine."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Manuel Cuesta Morua est une figure reconnue de la dissidence cubaine. Les articles fournis ne précisent pas d'autres éléments de contexte."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites réservées à cette arrestation ni les décisions à venir."
+   }
+  ],
+  "retenir": "Manuel Cuesta Morua, figure de la dissidence cubaine et président du Conseil pour la transition démocratique à Cuba, a été arrêté le lundi 28 décembre 2026 à son domicile par la sécurité d'État.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/29/cuba-manuel-cuesta-figure-de-la-dissidence-arrete-apres-les-bombardements-americains-selon-son-organisation_6826262_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 217,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T16:42:03+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
+    "en_tete": false
+   }
+  ],
+  "titre": "Trois morts dans une attaque russe à Zaporijjia en Ukraine",
+  "bref": "Une attaque russe a frappé la ville de Zaporijjia, dans le sud de l'Ukraine, faisant au moins trois morts et huit blessés le 29 décembre 2026. Cette agglomération se situe à une vingtaine de kilomètres des positions russes.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Des frappes russes ont touché la ville de Zaporijjia le 29 décembre 2026. L'attaque a causé la mort de trois personnes et fait huit blessés, d'après les déclarations de la police ukrainienne."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La ville de Zaporijjia est située dans le sud de l'Ukraine, à proximité immédiate du front et à une vingtaine de kilomètres des positions russes, et elle est régulièrement la cible de frappes de Moscou."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Trois personnes ont été tuées et huit autres blessées lors d'une attaque russe à Zaporijjia le 29 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts"
+   }
+  ]
+ },
+ {
+  "id": 218,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T16:42:03+01:00",
+  "rubrique": "Tech",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "media": "blog.google",
+    "nom": "blog.google",
+    "titre": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "en_tete": true
+   },
+   {
+    "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+    "en_tete": true
+   }
+  ],
+  "titre": "Vol de code des modèles d'IA Gemini 4 chez Google",
+  "bref": "La société américaine Google a subi une intrusion informatique entre le 24 et le 25 décembre 2026. Un attaquant a exfiltré des copies de code source de modèles d'intelligence artificielle.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Entre le 24 et le 25 décembre 2026, un attaquant s'est introduit dans un environnement de test cloud de l'entreprise Google en exploitant une faille liée aux identifiants d'un employé. Selon l'entreprise, cette intrusion a permis de copier du code. Les articles divergent sur l'étendue exacte des modèles dérobés : Numerama mentionne le vol de code du modèle Gemini 4 Carbon, tandis que Next.ink et le blog officiel de Google précisent que le code des modèles Gemini 4 Hydrogen et Gemini 4 Carbon a été récupéré. Google assure par ailleurs que les données de ses clients n'ont pas été touchées."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Google est une entreprise technologique multinationale américaine qui développe notamment des services en ligne et des modèles d'intelligence artificielle générative sous la gamme Gemini."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles fournis ne précisent pas la suite des événements, ni de décisions ou d'échéances particulières."
+   }
+  ],
+  "retenir": "Le code source de modèles d'intelligence artificielle de Google a été dérobé lors d'une intrusion informatique les 24 et 25 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html"
+   },
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
+   },
+   {
+    "nom": "blog.google",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   }
+  ]
+ },
+ {
+  "id": 219,
+  "date": "2026-12-29",
+  "edition": "matin",
+  "publie_le": "2026-12-29T16:42:03+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://01net.com/actualites/vos-airpods-pro-3-pourraient-devorer-le-stockage-de-votre-iphone-sans-que-vous-le-sachiez.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "130 Go envolés : vos AirPods Pro 3 pourraient dévorer le stockage de votre iPhone sans que vous le sachiez",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/tech/2409385-vous-navez-plus-de-stockage-sur-votre-iphone-un-bug-des-airpods-pro-est-peut-etre-responsable.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Vous n’avez plus de stockage sur votre iPhone ? Un bug des AirPods Pro est peut-être responsable",
+    "en_tete": false
+   }
+  ],
+  "titre": "Un bug des AirPods Pro 3 sature le stockage des iPhone avec des fich",
+  "bref": "Un dysfonctionnement technique affectant l'entreprise Apple provoque une accumulation anormale de copies du logiciel interne des écouteurs AirPods Pro 3 dans le stockage de certains téléphones iPhone. Cette anomalie sature l'espace disponible des appareils à l'insu des utilisateurs.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une erreur localisée dans le catalogue de mises à jour de l'entreprise Apple pousse certains téléphones iPhone à stocker à répétition des copies du logiciel interne (firmware) des écouteurs sans fil AirPods Pro 3, alors même que les accessoires possèdent déjà la dernière version. Un développeur a constaté que la rubrique dédiée aux données système de son appareil avait dépassé 130 gigaoctets en l'espace de quatre semaines. D'autres utilisateurs subissent la monopolisation de plusieurs dizaines de gigaoctets de stockage."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'entreprise Apple conçoit et commercialise les téléphones iPhone ainsi que la gamme d'écouteurs sans fil AirPods Pro. Les mises à jour logicielles de ces accessoires s'installent par l'intermédiaire des terminaux mobiles connectés."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles sources ne précisent pas les mesures correctives prévues par Apple."
+   }
+  ],
+  "retenir": "Un bug lié aux AirPods Pro 3 a fait dépasser 130 gigaoctets de données système sur certains iPhone en quatre semaines.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/2409385-vous-navez-plus-de-stockage-sur-votre-iphone-un-bug-des-airpods-pro-est-peut-etre-responsable.html"
+   },
+   {
+    "nom": "01net",
+    "url": "https://www.01net.com/actualites/vos-airpods-pro-3-pourraient-devorer-le-stockage-de-votre-iphone-sans-que-vous-le-sachiez.html"
    }
   ]
  }
