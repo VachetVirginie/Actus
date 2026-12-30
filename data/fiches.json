@@ -15257,11 +15257,11 @@
   "edition": "soir",
   "publie_le": "2026-12-28T21:27:27+01:00",
   "rubrique": "Politique européenne",
-  "score": 6,
+  "score": 10,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 0
+   "medias": 3,
+   "articles": 5,
+   "premieres_positions": 1
   },
   "reprises": [
    {
@@ -15272,11 +15272,32 @@
     "en_tete": false
    },
    {
+    "url": "https://fr.euronews.com/2026/12/30/allemagne-huit-morts-dans-leffondrement-dun-immeuble-pres-de-cologne",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Allemagne : huit morts dans l’effondrement d’un immeuble près de Cologne",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "A Leverkusen, en Allemagne, deux morts et plusieurs personnes portées disparues après l’effondrement d’un immeuble",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/30/allemagne-le-bilan-de-l-effondrement-d-un-immeuble-a-leverkusen-s-alourdit-a-huit-morts-une-enquete-ouverte-contre-un-habitant_6826569_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
+    "en_tete": true
    }
   ],
   "titre": "Effondrement d'un immeuble à Leverkusen en Allemagne : 2 morts",
@@ -15305,7 +15326,8 @@
     "nom": "Euronews",
     "url": "https://fr.euronews.com/2026/12/28/allemagne-au-moins-un-mort-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-a-l"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
  },
  {
   "id": 206,
@@ -15496,11 +15518,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Politique européenne",
-  "score": 13,
+  "score": 14,
   "couverture": {
    "medias": 3,
-   "articles": 4,
-   "premieres_positions": 4
+   "articles": 5,
+   "premieres_positions": 5
   },
   "reprises": [
    {
@@ -15515,6 +15537,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
     "en_tete": true
    },
    {
@@ -15559,7 +15588,7 @@
     "url": "https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine"
    }
   ],
-  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
+  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
  },
  {
   "id": 210,
@@ -15567,11 +15596,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Géopolitique",
-  "score": 13,
+  "score": 14,
   "couverture": {
    "medias": 4,
-   "articles": 6,
-   "premieres_positions": 1
+   "articles": 8,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -15580,6 +15609,13 @@
     "nom": "France 24",
     "titre": "Cuba : scènes de liesse à Miami après les frappes américaines",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-coulisses-des-frappes-americaines-a-cuba_8348282.html",
@@ -15600,6 +15636,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-radio/d-un-monde-a-l-autre/derriere-les-frappes-americaines-sur-cuba-les-ambitions-economiques-de-donald-trump_8314824.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Derrière les frappes américaines sur Cuba, les ambitions économiques de Donald Trump",
     "en_tete": false
    },
    {
@@ -15648,7 +15691,7 @@
     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio"
    }
   ],
-  "couverture_actualisee_le": "2026-12-29T12:23:38+01:00"
+  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
  },
  {
   "id": 211,
@@ -15755,11 +15798,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Géopolitique",
-  "score": 11,
+  "score": 15,
   "couverture": {
-   "medias": 3,
-   "articles": 4,
-   "premieres_positions": 2
+   "medias": 4,
+   "articles": 8,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -15768,6 +15811,13 @@
     "nom": "Courrier international",
     "titre": "Le Mexique dans une position délicate après l’attaque américaine à Cuba",
     "en_tete": true
+   },
+   {
+    "url": "https://courrierinternational.com/article/geopolitique-les-etats-unis-isoles-a-l-onu-apres-leur-attaque-contre-cuba_298818",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Les États-Unis isolés à l’ONU après leur attaque contre Cuba",
+    "en_tete": false
    },
    {
     "url": "https://courrierinternational.com/diaporama/diaporama-l-attaque-americaine-sur-cuba-a-la-une-de-la-presse-internationale_298719",
@@ -15784,10 +15834,31 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-des-canaux-de-discussions-entre-les-%C3%A9tats-unis-et-cuba",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Des canaux de discussions entre les États-Unis et Cuba",
+    "en_tete": false
+   },
+   {
     "url": "https://franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Pourquoi les États-Unis ont toujours été obsédés par Cuba",
     "en_tete": false
    }
   ],
@@ -15818,7 +15889,7 @@
     "url": "https://www.courrierinternational.com/diaporama/diaporama-l-attaque-americaine-sur-cuba-a-la-une-de-la-presse-internationale_298719"
    }
   ],
-  "couverture_actualisee_le": "2026-12-29T16:42:03+01:00"
+  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
  },
  {
   "id": 213,
@@ -16248,11 +16319,11 @@
   "edition": "soir",
   "publie_le": "2026-12-29T23:38:31+01:00",
   "rubrique": "Politique européenne",
-  "score": 11,
+  "score": 15,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 2
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -16274,6 +16345,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261230-espagne-charg%C3%A9-de-former-un-gouvernement-par-le-roi-le-conservateur-alberto-nu%C3%B1ez-feijoo-lance-les-n%C3%A9gociations-avec-vox",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Espagne: chargé de former un gouvernement par le roi, le conservateur Alberto Nuñez Feijoo lance les négociations avec Vox",
     "en_tete": true
    }
   ],
@@ -16304,7 +16382,7 @@
     "url": "https://fr.euronews.com/2026/12/29/espagne-le-roi-felipe-vi-charge-le-conservateur-alberto-nunez-feijoo-de-former-un-gouverne"
    }
   ],
-  "couverture_actualisee_le": "2026-12-29T23:38:31+01:00"
+  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
  },
  {
   "id": 221,
@@ -16471,6 +16549,326 @@
    {
     "nom": "Frandroid",
     "url": "https://www.frandroid.com/culture-tech/securite-applications/3380189_piratage-de-canal-voici-les-donnes-qui-ont-ete-volees"
+   }
+  ]
+ },
+ {
+  "id": 224,
+  "date": "2026-12-30",
+  "edition": "matin",
+  "publie_le": "2026-12-30T12:49:18+01:00",
+  "rubrique": "Politique française",
+  "score": 23,
+  "couverture": {
+   "medias": 6,
+   "articles": 6,
+   "premieres_positions": 5
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les sites de l'Assemblée nationale et des élections législatives piratés",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/cyberguerre/2410099-page-noire-et-cheveux-roses-un-hacker-a-defigure-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-et-revendique-aussi-le-vol-du-cadastre.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "Page noire et cheveux roses : un hacker a défiguré les sites de l’Assemblée nationale et des élections législatives, et revendique aussi le vol du cadastre",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
+    "en_tete": true
+   }
+  ],
+  "titre": "Cyberattaque contre l'Assemblée nationale et les législatives",
+  "bref": "Les sites internet de l'Assemblée nationale et des élections législatives ont été visés par une cyberattaque dans la nuit du 29 au 30 décembre 2026. Cette intrusion informatique a rendu ces deux plateformes inaccessibles dès le mercredi matin.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans la nuit du 29 au 30 décembre 2026, les sites web officiels de l'Assemblée nationale française et des élections législatives ont subi une cyberattaque. Repérée par le site spécialisé dans les fuites de données FrenchBreaches, l'attaque a provoqué l'inaccessibilité prolongée des deux plateformes durant la matinée de mercredi. Selon FrenchBreaches, l'auteur serait le même pirate informatique que celui ayant visé la direction générale des finances publiques lors d'un précédent piratage survenu dans la nuit du 23 au 24 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'Assemblée nationale est la chambre basse du Parlement français, exerçant le pouvoir législatif aux côtés du Sénat. Les sites ciblés constituent des points de contact institutionnels majeurs, l'un pour l'activité parlementaire et l'autre pour les scrutins législatifs. Cette attaque s'inscrit dans une séquence rapprochée d'incidents informatiques touchant des services publics français, après celui ayant affecté la direction générale des finances publiques fin décembre 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Les sites de l'Assemblée nationale et des élections législatives ont été piratés dans la nuit du 29 au 30 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
+ },
+ {
+  "id": 225,
+  "date": "2026-12-30",
+  "edition": "matin",
+  "publie_le": "2026-12-30T12:49:18+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les derniers vœux d'Emmanuel Macron aux Français",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Vœux du président : imaginons plutôt les «avœux» d’Emmanuel Macron",
+    "en_tete": true
+   }
+  ],
+  "titre": "Les derniers vœux d'Emmanuel Macron en tant que président",
+  "bref": "Le chef de l'État français Emmanuel Macron s'apprête à présenter ses derniers vœux aux Français. Cette allocution de fin d'année est prévue le jeudi 31 décembre au soir.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Emmanuel Macron doit prononcer sa dernière allocution de fin d'année le jeudi 31 décembre au soir. À l'âge de 49 ans, il doit défendre le bilan de ses deux mandats présidentiels sans tomber dans la nostalgie et songer à son avenir après l'Élysée."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Emmanuel Macron exerce les fonctions de président de la République française et arrive au terme de ses deux mandats à la tête de l'institution présidentielle française, située au palais de l'Élysée."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Emmanuel Macron prononce ses derniers vœux présidentiels le jeudi 31 décembre au soir.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/"
+   }
+  ]
+ },
+ {
+  "id": 226,
+  "date": "2026-12-30",
+  "edition": "matin",
+  "publie_le": "2026-12-30T12:49:18+01:00",
+  "rubrique": "Géopolitique",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel An",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
+    "en_tete": false
+   }
+  ],
+  "titre": "Frappes mutuelles entre la Russie et l'Ukraine avant le Nouvel An",
+  "bref": "La Russie et l'Ukraine se sont mutuellement attaquées le mercredi 30 décembre 2026, quelques heures avant le début de la trêve du Nouvel An. Ces bombardements ont fait au total onze morts et de nombreux blessés dans les deux camps.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le mercredi 30 décembre 2026, une frappe ukrainienne dans la région russe de Koursk a fait dix morts et 27 blessés, selon les autorités locales. Simultanément, des frappes russes menées dans la nuit et dans la matinée sur Kiev et sa région ont provoqué la mort d'une personne et en ont blessé deux autres, tout en causant une panne d'électricité dans le centre du pays qui a piégé plus de 200 mineurs sous terre."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces attaques surviennent alors que le président ukrainien, Volodymyr Zelensky, avait mis en garde contre un risque d'offensive massive de la Russie avant le début de la trêve du Nouvel An."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Une trêve du Nouvel An entre la Russie et la Ukraine devait débuter peu après les frappes du mercredi 30 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an"
+   }
+  ]
+ },
+ {
+  "id": 227,
+  "date": "2026-12-30",
+  "edition": "matin",
+  "publie_le": "2026-12-30T12:49:18+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "605 satellites pour connecter la Lune : SpaceX dévoile Lunarlink, un Starlink lunaire qui écrase le projet européen et ses 5 satellites",
+    "en_tete": true
+   },
+   {
+    "url": "https://zdnet.fr/actualites/lunarlink-spacex-veut-deployer-605-satellites-pour-connecter-la-lune-511089.htm",
+    "media": "zdnet",
+    "nom": "ZDNet",
+    "titre": "Lunarlink : SpaceX veut déployer 605 satellites pour connecter la Lune",
+    "en_tete": false
+   }
+  ],
+  "titre": "SpaceX dévoile Lunarlink, projet de 605 satellites pour la Lune",
+  "bref": "L'entreprise américaine SpaceX a demandé au régulateur américain l'autorisation de déployer Lunarlink, une constellation de 605 satellites. Ce projet vise à connecter la surface de la Lune ainsi que le trajet pour s'y rendre.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "SpaceX a dévoilé le projet Lunarlink et a sollicité le régulateur américain pour obtenir l'autorisation de déployer une constellation de 605 satellites. Le système prévoit d'assurer une couverture de communication pour la Lune et la route qui y mène, tout en intégrant des caméras pour observer le sol lunaire en temps réel."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le secteur spatial s'intéresse à la connectivité lunaire, à l'instar d'un programme européen nommé Moonlight, qui prévoit le déploiement de 5 satellites."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas le calendrier de déploiement ni la date d'examen de la demande par le régulateur américain."
+   }
+  ],
+  "retenir": "Lunarlink est un projet de constellation de 605 satellites destiné à connecter la Lune et ses trajets spatiaux.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html"
+   },
+   {
+    "nom": "ZDNet",
+    "url": "https://www.zdnet.fr/actualites/lunarlink-spacex-veut-deployer-605-satellites-pour-connecter-la-lune-511089.htm#xtor=RSS-1"
+   }
+  ]
+ },
+ {
+  "id": 228,
+  "date": "2026-12-30",
+  "edition": "matin",
+  "publie_le": "2026-12-30T12:49:18+01:00",
+  "rubrique": "Tech",
+  "score": 7,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le patron de l’IA de Meta, Alexandr Wang, s’excuse après avoir qualifié les humains d’« attardés »",
+    "en_tete": true
+   },
+   {
+    "url": "https://numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "« C’était complètement idiot » : le patron de l’IA chez Meta s’excuse après avoir traité les humains d’« attardés » face à l’IA",
+    "en_tete": false
+   }
+  ],
+  "titre": "Excuses du directeur de l'intelligence artificielle de Meta",
+  "bref": "Alexandr Wang, directeur de l'intelligence artificielle de la société Meta, a présenté ses excuses le 29 décembre 2026 après la publication d'un enregistrement privé. Dans cet audio, il affirmait que l'intelligence artificielle allait remplacer les humains et qualifiait ces derniers d'« attardés ».",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le journal américain The New York Times a publié un enregistrement privé dans lequel Alexandr Wang, directeur de l'intelligence artificielle de l'entreprise Meta (géant technologique propriétaire notamment de Facebook et Instagram), s'exprime devant des fondateurs de start-up de la Silicon Valley. Il y déclarait que l'intelligence artificielle serait meilleure que les humains pour monter des entreprises et qualifiait ces derniers d'« attardés ». Le 29 décembre 2026, il a présenté ses excuses en qualifiant ses propos de « complètement idiots », tout en dénonçant des extraits sortis de leur contexte."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces propos ont été tenus initialement lors d'un échange avec des entrepreneurs de la Silicon Valley, le pôle mondial des technologies situé en Californie, avant d'être révélés par la presse en décembre 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de cet événement."
+   }
+  ],
+  "retenir": "Le 29 décembre 2026, le directeur de l'intelligence artificielle de Meta, Alexandr Wang, a présenté ses excuses après la diffusion de propos tenus devant des fondateurs de start-up.",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html"
    }
   ]
  }
