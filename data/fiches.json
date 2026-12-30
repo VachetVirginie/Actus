@@ -15257,11 +15257,11 @@
   "edition": "soir",
   "publie_le": "2026-12-28T21:27:27+01:00",
   "rubrique": "Politique européenne",
-  "score": 10,
+  "score": 14,
   "couverture": {
-   "medias": 3,
-   "articles": 5,
-   "premieres_positions": 1
+   "medias": 4,
+   "articles": 6,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -15277,6 +15277,13 @@
     "nom": "Euronews",
     "titre": "Allemagne : huit morts dans l’effondrement d’un immeuble près de Cologne",
     "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html",
@@ -15327,7 +15334,7 @@
     "url": "https://fr.euronews.com/2026/12/28/allemagne-au-moins-un-mort-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-a-l"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
+  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
  },
  {
   "id": 206,
@@ -15518,11 +15525,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Politique européenne",
-  "score": 20,
+  "score": 22,
   "couverture": {
    "medias": 4,
-   "articles": 8,
-   "premieres_positions": 8
+   "articles": 10,
+   "premieres_positions": 10
   },
   "reprises": [
    {
@@ -15530,6 +15537,13 @@
     "media": "euronews",
     "nom": "Euronews",
     "titre": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers cette semaine",
+    "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/30/russie-ukraine-700-prisonniers-echanges-de-chaque-cote-avant-la-treve",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Russie-Ukraine : 350 prisonniers de chaque camp échangés mercredi",
     "en_tete": true
    },
    {
@@ -15551,6 +15565,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
     "en_tete": true
    },
    {
@@ -15609,7 +15630,7 @@
     "url": "https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
+  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
  },
  {
   "id": 210,
@@ -15620,10 +15641,17 @@
   "score": 18,
   "couverture": {
    "medias": 5,
-   "articles": 9,
+   "articles": 10,
    "premieres_positions": 3
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261229-cuba-sc%C3%A8nes-de-liesse-%C3%A0-miami-apr%C3%A8s-les-frappes-am%C3%A9ricaines",
     "media": "france24",
@@ -15719,7 +15747,7 @@
     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
+  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
  },
  {
   "id": 211,
@@ -16697,11 +16725,11 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Politique française",
-  "score": 8,
+  "score": 12,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -16709,6 +16737,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Les derniers vœux d'Emmanuel Macron aux Français",
+    "en_tete": true
+   },
+   {
+    "url": "https://lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
     "en_tete": true
    },
    {
@@ -16745,7 +16780,8 @@
     "nom": "Libération",
     "url": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
  },
  {
   "id": 226,
@@ -16753,13 +16789,20 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Géopolitique",
-  "score": 8,
+  "score": 18,
   "couverture": {
-   "medias": 2,
-   "articles": 4,
-   "premieres_positions": 2
+   "medias": 4,
+   "articles": 9,
+   "premieres_positions": 6
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Début de la trêve du Nouvel An entre la Russie et l'Ukraine après de nouvelles frappes meurtrières",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
     "media": "france24",
@@ -16775,10 +16818,24 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Guerre en Ukraine : de nouvelles frappes mortelles à quelques heures de la trêve du Nouvel An.",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
     "en_tete": true
    },
    {
@@ -16787,6 +16844,20 @@
     "nom": "France Info",
     "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou",
+    "en_tete": true
    }
   ],
   "titre": "Frappes mutuelles entre la Russie et l'Ukraine avant le Nouvel An",
@@ -16816,7 +16887,7 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
+  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
  },
  {
   "id": 227,
@@ -17039,6 +17110,270 @@
    {
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an"
+   }
+  ]
+ },
+ {
+  "id": 231,
+  "date": "2026-12-30",
+  "edition": "soir",
+  "publie_le": "2026-12-30T23:43:07+01:00",
+  "rubrique": "Politique française",
+  "score": 20,
+  "couverture": {
+   "medias": 5,
+   "articles": 7,
+   "premieres_positions": 5
+  },
+  "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Le Conseil constitutionnel valide le budget de l’État et de la Sécu, la « taxe Lapin » censurée",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
+    "en_tete": true
+   }
+  ],
+  "titre": "Conseil constitutionnel : budget 2027 validé et taxe lapin censurée",
+  "bref": "Le Conseil constitutionnel a validé l'essentiel des budgets de l'État et de la Sécurité sociale pour 2027, tout en censurant la mesure dite de la « taxe lapin ». Il a également validé la loi élargissant l'indemnisation des victimes d'essais nucléaires français.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le Conseil constitutionnel, institution chargée de veiller à la conformité des lois à la Constitution française, a rendu ses décisions le 30 décembre 2026. Saisi par le premier ministre et plusieurs parlementaires après l'adoption des textes par l'article 49.3 de la Constitution, il a validé la majeure partie du projet de loi de finances (PLF) et du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027, en censurant toutefois onze mesures au total dont la « taxe lapin », une pénalité financière qui devait s'appliquer aux patients n'honorant pas leurs rendez-vous médicaux. Par ailleurs, l'institution a validé l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français, notamment la disposition instaurant une présomption incontestable d'exposition aux rayonnements pour les personnes ayant séjourné dans des zones et périodes déterminées."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les textes budgétaires pour 2027 avaient été adoptés fin décembre 2026 par le gouvernement en recourant à l'article 49.3, une procédure constitutionnelle permettant l'adoption d'un texte sans vote à l'Assemblée nationale, ce qui avait conduit le premier ministre et des parlementaires à saisir le Conseil constitutionnel. Concernant les essais nucléaires, la disposition validée par les sages de la rue de Montpensier concernait le point le plus critiqué par le gouvernement relatif à l'indemnisation des personnes exposées."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements."
+   }
+  ],
+  "retenir": "Le 30 décembre 2026, le Conseil constitutionnel a validé l'essentiel des budgets 2027 et la loi sur l'indemnisation des victimes d'essais nucléaires, tout en censurant la taxe sur les rendez-vous médicaux non honorés.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027"
+   },
+   {
+    "nom": "20 Minutes",
+    "url": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree?at_medium=display&at_campaign=149"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
+ },
+ {
+  "id": 232,
+  "date": "2026-12-30",
+  "edition": "soir",
+  "publie_le": "2026-12-30T23:43:07+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission",
+    "en_tete": true
+   }
+  ],
+  "titre": "Démission de Sabrina Roubache, ministre déléguée à l'Apprentissage",
+  "bref": "Sabrina Roubache, ministre déléguée chargée de l'Apprentissage, a présenté sa démission à Emmanuel Macron, le président de la République française. Elle quitte ses fonctions gouvernementales pour retourner à la vie civile, à son métier de chef d'entreprise et à sa vie de maman.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission au chef de l'État, Emmanuel Macron. Dans sa lettre de départ, elle le remercie pour la confiance qu'il lui a accordée et indique retourner à la vie civile, à son métier de chef d'entreprise et à sa vie de maman."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les articles ne précisent pas le contexte politique ou les motifs précis de cette démission au sein du gouvernement français, se limitant à l'annonce du départ de la ministre déléguée chargée de l'Apprentissage."
+   },
+   {
+    "label": "La suite",
+    "texte": "La démission de Sabrina Roubache sera effective le jeudi 31 décembre 2026, selon l'entourage d'Emmanuel Macron."
+   }
+  ],
+  "retenir": "La démission de Sabrina Roubache de son poste de ministre déléguée chargée de l'Apprentissage sera effective le jeudi 31 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
+   }
+  ]
+ },
+ {
+  "id": 233,
+  "date": "2026-12-30",
+  "edition": "soir",
+  "publie_le": "2026-12-30T23:43:07+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au Liban, Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Liban: l'armée israélienne frappe un car, l'accusant de transporter des armes pour le Hezbollah",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappe israélienne sur un car au Liban le 30 décembre 2026",
+  "bref": "L'armée israélienne a frappé un véhicule civil au nord du Liban le 30 décembre 2026, affirmant qu'il transportait des armes du Hezbollah. Le mouvement pro-iranien, l'armée libanaise et une source sécuritaire ont quant à eux démenti la présence d'armes à bord.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 30 décembre 2026, l'armée israélienne a mené une frappe contre un véhicule civil, décrit comme un car, dans la région de Tripoli au nord du Liban. Selon l'armée israélienne, la cargaison visée contenait des armes destinées à renforcer les capacités opérationnelles du Hezbollah. En revanche, le Hezbollah a démenti ces accusations, et l'armée libanaise, après inspection, a déclaré n'avoir trouvé aucune arme ni munition à l'intérieur du véhicule."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'événement se déroule au Liban et implique l'armée israélienne ainsi que le Hezbollah, un mouvement politique et armé pro-iranien. Les forces armées libanaises et des sources sécuritaires locales sont également intervenues pour inspecter le véhicule touché."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites données à cet événement."
+   }
+  ],
+  "retenir": "Le 30 décembre 2026, l'armée israélienne a frappé un car au nord du Liban en l'accusant de transporter des armes du Hezbollah, ce que l'armée libanaise et le mouvement ont démenti.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah"
+   }
+  ]
+ },
+ {
+  "id": 234,
+  "date": "2026-12-30",
+  "edition": "soir",
+  "publie_le": "2026-12-30T23:43:07+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://bbc.co.uk/news/articles/cwm22x8rrjvgo?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "en_tete": true
+   }
+  ],
+  "titre": "Snapchat : accord à 350 millions de dollars pour la sécurité",
+  "bref": "Snapchat a conclu un accord amiable avec 39 États et territoires américains concernant la sécurité des mineurs. L'entreprise versera une somme financière importante et introduira de nouvelles restrictions.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'entreprise Snap, propriétaire de l'application de messagerie et de partage de médias Snapchat, a accepté de verser 350 millions de dollars selon The Verge, tandis que la BBC News mentionne un montant pouvant aller jusqu'à 500 millions de dollars, dans le cadre d'un accord sur la sécurité des enfants conclu avec 39 États et territoires américains. Cet accord prévoit l'instauration d'une limite de temps quotidienne de 90 minutes pour les adolescents, des restrictions nocturnes et de nouveaux contrôles sur le fil d'actualité algorithmique."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cet accord fait suite à des poursuites et à des enquêtes menées par des procureurs généraux d'États américains concernant l'impact des fonctionnalités de l'application mobile sur les mineurs."
+   },
+   {
+    "label": "La suite",
+    "texte": "Snapchat doit mettre en place les nouvelles fonctionnalités annoncées, incluant les limites de temps d'écran quotidiennes pour les adolescents dans certains États américains et le versement des indemnités financières prévues par l'accord."
+   }
+  ],
+  "retenir": "Snapchat verse 350 millions de dollars et instaure une limite de 90 minutes par jour pour les adolescents dans un accord aux États-Unis.",
+  "sources": [
+   {
+    "nom": "The Verge",
+    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+   },
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
    }
   ]
  }
