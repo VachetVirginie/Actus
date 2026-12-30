@@ -15518,11 +15518,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Politique européenne",
-  "score": 14,
+  "score": 20,
   "couverture": {
-   "medias": 3,
-   "articles": 5,
-   "premieres_positions": 5
+   "medias": 4,
+   "articles": 8,
+   "premieres_positions": 8
   },
   "reprises": [
    {
@@ -15540,10 +15540,31 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+    "en_tete": true
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
     "media": "france24",
     "nom": "France 24",
     "titre": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - La Russie dit avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
     "en_tete": true
    },
    {
@@ -15588,7 +15609,7 @@
     "url": "https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
+  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
  },
  {
   "id": 210,
@@ -15596,11 +15617,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T12:23:38+01:00",
   "rubrique": "Géopolitique",
-  "score": 14,
+  "score": 18,
   "couverture": {
-   "medias": 4,
-   "articles": 8,
-   "premieres_positions": 2
+   "medias": 5,
+   "articles": 9,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -15644,6 +15665,13 @@
     "nom": "France Info",
     "titre": "Derrière les frappes américaines sur Cuba, les ambitions économiques de Donald Trump",
     "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/frappes-americaines-a-cuba-qu-est-ce-que-le-bouclier-des-ameriques-qui-s-est-reuni-en-soutien-autour-de-donald-trump-20261230",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Frappes américaines à Cuba: qu’est-ce que le «Bouclier des Amériques», qui s’est réuni en soutien autour de Donald Trump ?",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
@@ -15691,7 +15719,7 @@
     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
+  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
  },
  {
   "id": 211,
@@ -16196,11 +16224,11 @@
   "edition": "matin",
   "publie_le": "2026-12-29T16:42:03+01:00",
   "rubrique": "Tech",
-  "score": 12,
+  "score": 16,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -16222,6 +16250,13 @@
     "media": "numerama",
     "nom": "Numerama",
     "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "Google’s Gemini AI code breach is being investigated by the FBI",
     "en_tete": true
    }
   ],
@@ -16255,7 +16290,8 @@
     "nom": "blog.google",
     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
  },
  {
   "id": 219,
@@ -16558,13 +16594,20 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Politique française",
-  "score": 23,
+  "score": 28,
   "couverture": {
-   "medias": 6,
-   "articles": 6,
-   "premieres_positions": 5
+   "medias": 7,
+   "articles": 8,
+   "premieres_positions": 7
   },
   "reprises": [
+   {
+    "url": "https://01net.com/actualites/defigure-par-0xruby-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dun-piratage.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "« Défiguré par 0xRuby » : les sites de l’Assemblée nationale et des élections législatives victimes d’un piratage",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
     "media": "france24",
@@ -16577,6 +16620,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Les sites de l'Assemblée nationale et des élections législatives piratés",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
     "en_tete": true
    },
    {
@@ -16639,7 +16689,7 @@
     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T12:49:18+01:00"
+  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
  },
  {
   "id": 225,
@@ -16703,11 +16753,11 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Géopolitique",
-  "score": 7,
+  "score": 8,
   "couverture": {
    "medias": 2,
-   "articles": 3,
-   "premieres_positions": 1
+   "articles": 4,
+   "premieres_positions": 2
   },
   "reprises": [
    {
@@ -16722,6 +16772,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Guerre en Ukraine : de nouvelles frappes mortelles à quelques heures de la trêve du Nouvel An.",
     "en_tete": true
    },
    {
@@ -16758,7 +16815,8 @@
     "nom": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
  },
  {
   "id": 227,
@@ -16869,6 +16927,118 @@
    {
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html"
+   }
+  ]
+ },
+ {
+  "id": 229,
+  "date": "2026-12-30",
+  "edition": "matin",
+  "publie_le": "2026-12-30T15:57:48+01:00",
+  "rubrique": "Écologie",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://rfi.fr/fr/environnement/20261230-l-union-europ%C3%A9enne-interdit-l-importation-de-produits-li%C3%A9s-%C3%A0-la-d%C3%A9forestation",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "L’Union européenne interdit l’importation de produits liés à la déforestation",
+    "en_tete": true
+   },
+   {
+    "url": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne",
+    "media": "vert",
+    "nom": "Vert",
+    "titre": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
+    "en_tete": true
+   }
+  ],
+  "titre": "L'Union européenne interdit l'importation de la déforestation",
+  "bref": "Le règlement européen sur la déforestation importée entre en vigueur dans l'Union européenne le 30 décembre 2026. Cette législation interdit l'importation de certains produits agricoles liés à la déforestation.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "À partir du 30 décembre 2026, il est interdit d'importer dans l'Union européenne des produits agricoles issus de la déforestation, selon le règlement européen entré en vigueur ce mercredi. Cette mesure est saluée par les organisations non gouvernementales environnementales comme une étape porteuse d'espoir, tandis qu'elle inquiète les producteurs et négociants agricoles mondiaux. Certains secteurs ont par ailleurs été exemptés de cette interdiction."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce règlement européen sur la déforestation importée avait été publié en 2023 et a subi deux reportages avant son application effective fin décembre 2026."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le règlement européen sur la déforestation importée entre en vigueur le 30 décembre 2026.",
+  "sources": [
+   {
+    "nom": "Vert",
+    "url": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/environnement/20261230-l-union-europ%C3%A9enne-interdit-l-importation-de-produits-li%C3%A9s-%C3%A0-la-d%C3%A9forestation"
+   }
+  ]
+ },
+ {
+  "id": 230,
+  "date": "2026-12-30",
+  "edition": "matin",
+  "publie_le": "2026-12-30T15:57:48+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-sur-cuba-de-nombreuses-incertitudes-sur-les-discussions-entre-washington-et-la-havane_8349917.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Après les frappes américaines sur Cuba, de nombreuses incertitudes sur les discussions entre Washington et La Havane",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes américaines sur Cuba et incertitudes diplomatiques",
+  "bref": "Les États-Unis ont mené des frappes contre une installation militaire à La Havane le 28 décembre 2026. Le président américain affirme mener des pourparlers avec des responsables cubains, tandis que les habitants craignent de nouvelles attaques.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le 28 décembre 2026, les États-Unis ont bombardé une installation militaire à La Havane, la capitale de Cuba. À la suite de cette attaque, le président des États-Unis a assuré être en pourparlers avec des responsables cubains, bien que les discussions apparaissent floues face à un régime qui ne semble pas prêt à négocier selon les informations disponibles."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Dans le quartier de La Havane touché par les bombardements, les habitants peinent à reprendre le cours de leur vie et à préparer les festivités du réveillon du Nouvel An. Un climat d'incertitude et la crainte de nouvelles attaques règnent parmi la population."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le 28 décembre 2026, les États-Unis ont frappé une installation militaire à La Havane, entraînant de fortes incertitudes sur de potentielles négociations.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-sur-cuba-de-nombreuses-incertitudes-sur-les-discussions-entre-washington-et-la-havane_8349917.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an"
    }
   ]
  }
