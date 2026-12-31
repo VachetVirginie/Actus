@@ -15528,7 +15528,7 @@
   "score": 22,
   "couverture": {
    "medias": 4,
-   "articles": 10,
+   "articles": 11,
    "premieres_positions": 10
   },
   "reprises": [
@@ -15573,6 +15573,13 @@
     "nom": "France 24",
     "titre": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+    "en_tete": false
    },
    {
     "url": "https://lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
@@ -15630,7 +15637,7 @@
     "url": "https://fr.euronews.com/2026/12/29/lukraine-et-la-russie-annoncent-un-nouvel-echange-de-700-prisonniers-cette-semaine"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
  },
  {
   "id": 210,
@@ -16132,13 +16139,20 @@
   "edition": "matin",
   "publie_le": "2026-12-29T16:42:03+01:00",
   "rubrique": "Géopolitique",
-  "score": 11,
+  "score": 12,
   "couverture": {
    "medias": 3,
-   "articles": 3,
-   "premieres_positions": 2
+   "articles": 5,
+   "premieres_positions": 3
   },
   "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "DIRECT. Frappes américaines à Cuba : le dissident Manuel Cuesta a été libéré",
+    "en_tete": false
+   },
    {
     "url": "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html",
     "media": "franceinfo",
@@ -16151,6 +16165,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Cuba : Manuel Cuesta, figure de la dissidence, arrêté après les bombardements américains, selon son organisation",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/31/cuba-l-opposant-manuel-cuesta-morua-arrete-apres-les-bombardements-americains-a-ete-libere_6826991_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Cuba : l’opposant Manuel Cuesta Morua, arrêté après les bombardements américains, a été libéré",
     "en_tete": true
    },
    {
@@ -16188,7 +16209,7 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/29/cuba-manuel-cuesta-figure-de-la-dissidence-arrete-apres-les-bombardements-americains-selon-son-organisation_6826262_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-29T23:38:31+01:00"
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
  },
  {
   "id": 217,
@@ -16725,18 +16746,39 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Politique française",
-  "score": 12,
+  "score": 22,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "medias": 5,
+   "articles": 9,
+   "premieres_positions": 7
   },
   "reprises": [
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Emmanuel Macron, des premiers adieux à l'heure des derniers vœux",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+    "en_tete": true
+   },
    {
     "url": "https://franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Les derniers vœux d'Emmanuel Macron aux Français",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
     "en_tete": true
    },
    {
@@ -16747,10 +16789,31 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
+    "en_tete": false
+   },
+   {
+    "url": "https://liberation.fr/politique/elections/voeux-2027-les-dernieres-volontes-demmanuel-macron-20261231_MUE3SYZU4RFWTJWAW5H4QPVKQ4",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Vœux 2027 : les dernières volontés d’Emmanuel Macron",
+    "en_tete": false
+   },
+   {
     "url": "https://liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ",
     "media": "liberation",
     "nom": "Libération",
     "titre": "Vœux du président : imaginons plutôt les «avœux» d’Emmanuel Macron",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: Emmanuel Macron à l'heure de ses derniers vœux en tant que président de la République",
     "en_tete": true
    }
   ],
@@ -16781,7 +16844,7 @@
     "url": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
  },
  {
   "id": 226,
@@ -16789,13 +16852,20 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Géopolitique",
-  "score": 18,
+  "score": 23,
   "couverture": {
-   "medias": 4,
-   "articles": 9,
-   "premieres_positions": 6
+   "medias": 5,
+   "articles": 14,
+   "premieres_positions": 8
   },
   "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/31/russie-ukraine-une-treve-negociee-par-washington-entre-en-vigueur-pour-le-nouvel-an",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Russie-Ukraine : une trêve négociée par Washington entre en vigueur pour le Nouvel An",
+    "en_tete": false
+   },
    {
     "url": "https://france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
     "media": "france24",
@@ -16825,6 +16895,27 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-l-ukraine-et-la-russie-apr%C3%A8s-des-frappes-meurtri%C3%A8res",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Début de la trêve du Nouvel An entre l'Ukraine et la Russie après des frappes meurtrières",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
+    "en_tete": true
+   },
+   {
     "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html",
     "media": "franceinfo",
     "nom": "France Info",
@@ -16843,6 +16934,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
     "en_tete": false
    },
    {
@@ -16887,7 +16985,7 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
  },
  {
   "id": 227,
@@ -17119,11 +17217,11 @@
   "edition": "soir",
   "publie_le": "2026-12-30T23:43:07+01:00",
   "rubrique": "Politique française",
-  "score": 20,
+  "score": 24,
   "couverture": {
-   "medias": 5,
-   "articles": 7,
-   "premieres_positions": 5
+   "medias": 6,
+   "articles": 8,
+   "premieres_positions": 6
   },
   "reprises": [
    {
@@ -17169,6 +17267,13 @@
     "en_tete": true
    },
    {
+    "url": "https://reporterre.net/Le-Conseil-constitutionnel-valide-une-meilleure-indemnisation-des-victimes-d-essais-nucleaires",
+    "media": "reporterre",
+    "nom": "Reporterre",
+    "titre": "Le Conseil constitutionnel valide une meilleure indemnisation des victimes d'essais nucléaires",
+    "en_tete": true
+   },
+   {
     "url": "https://rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
     "media": "rfi",
     "nom": "RFI",
@@ -17207,7 +17312,7 @@
     "url": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree?at_medium=display&at_campaign=149"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T23:43:07+01:00"
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
  },
  {
   "id": 232,
@@ -17215,11 +17320,11 @@
   "edition": "soir",
   "publie_le": "2026-12-30T23:43:07+01:00",
   "rubrique": "Politique française",
-  "score": 8,
+  "score": 12,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 2
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 3
   },
   "reprises": [
    {
@@ -17234,6 +17339,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
     "en_tete": true
    }
   ],
@@ -17263,7 +17375,8 @@
     "nom": "Le Monde",
     "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
  },
  {
   "id": 233,
@@ -17374,6 +17487,458 @@
    {
     "nom": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ },
+ {
+  "id": 235,
+  "date": "2026-12-31",
+  "edition": "matin",
+  "publie_le": "2026-12-31T16:11:01+01:00",
+  "rubrique": "Écologie",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+    "en_tete": false
+   }
+  ],
+  "titre": "Tempête Eric : 56 départements en vigilance orange",
+  "bref": "Cinquante-six départements français ont été placés en vigilance orange pour vent ou pluie-inondation en raison de la tempête Eric. Les premières intempéries devaient débuter au lever du jour à l'ouest du pays.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La tempête Eric a entraîné le placement de 56 départements en vigilance orange par Météo-France pour des risques de vent violent ou de pluie-inondation. Des rafales de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes étaient attendues, accompagnées de fortes vagues."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Météo-France est l'organisme officiel français en charge de la surveillance météorologique et de l'émission des cartes de vigilance. La vigilance orange correspond au niveau de danger modéré à élevé face à des phénomènes météorologiques dangereux."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les premières rafales étaient attendues au lever du jour à l'ouest du pays, suivies de pluies importantes sur le Sud-Ouest vers la mi-journée. Les articles ne précisent pas la date de fin de cet épisode météorologique."
+   }
+  ],
+  "retenir": "Cinquante-six départements ont été placés en vigilance orange pour le passage de la tempête Eric.",
+  "sources": [
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html"
+   },
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-%5Benvironnement%5D"
+   }
+  ]
+ },
+ {
+  "id": 236,
+  "date": "2026-12-31",
+  "edition": "matin",
+  "publie_le": "2026-12-31T16:11:01+01:00",
+  "rubrique": "Politique européenne",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 4,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/31/incendie-de-crans-montana-survivants-et-proches-des-victimes-se-preparent-au-premier-anniv",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Incendie de Crans-Montana : survivants et proches des victimes se recueillent un an après le drame",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-drame-de-crans-montana-des-survivants-toujours-hant%C3%A9s-par-cette-nuit",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Drame de Crans-Montana : des survivants toujours hantés par cette nuit",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "En Suisse, un an après le drame de Crans-Montana, des contrôles sécurité incendie renforcés",
+    "en_tete": true
+   }
+  ],
+  "titre": "Hommages à Crans-Montana, un an après l'incendie du bar Le Const",
+  "bref": "La station suisse de Crans-Montana rend hommage aux victimes de l'incendie du bar Le Constellation survenu le 1er janvier 2026. Ce drame avait causé la mort de 41 personnes et fait 115 blessés lors des célébrations du Nouvel An.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un an après l'incendie du bar Le Constellation à Crans-Montana en Suisse, qui a entraîné la mort de 41 personnes et fait 115 blessés principalement parmi des adolescents et de jeunes adultes le 1er janvier 2026, des rassemblements de recueillement sont organisés. Les familles endeuillées, les proches et les habitants se réunissent pour un hommage jeudi soir, suivi d'une cérémonie officielle vendredi."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ce drame a totalement remis en question la gestion de la sécurité incendie dans les établissements recevant du public, conduisant à un renforcement des contrôles en la matière dans le pays."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Quarante et une personnes sont mortes et 115 ont été blessées dans l'incendie du bar Le Constellation à Crans-Montana le 1er janvier 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/31/incendie-de-crans-montana-survivants-et-proches-des-victimes-se-preparent-au-premier-anniv"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
+ },
+ {
+  "id": 237,
+  "date": "2026-12-31",
+  "edition": "matin",
+  "publie_le": "2026-12-31T16:11:01+01:00",
+  "rubrique": "Politique européenne",
+  "score": 15,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "En direct : l'Ukraine dénonce des frappes de drones russes à Kharkiv pendant la trêve, un enfant tué",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, guerre en Ukraine : un enfant mort à Kharkiv à la suite de frappes de drones russes ; la Russie accuse Kiev d’avoir violé la trêve du Nouvel An en menant plusieurs centaines d’attaques",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - En Ukraine, deux frappes de drones russes à Kharkiv pendant la trêve",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes de drones russes à Kharkiv et accusations croisées de trêve",
+  "bref": "Une trêve de quarante-huit heures entre la Russie et l'Ukraine a été émaillée de frappes de drones à Kharkiv ayant causé la mort d'un enfant. Moscou et Kiev se rejettent mutuellement la responsabilité de violations de ce cessez-le-feu négocié sous médiation américaine.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une trêve de quarante-huit heures entre la Russie et l'Ukraine est entrée en vigueur le mercredi soir pour le Nouvel An. Pendant ce cessez-le-feu, deux frappes de drones russes ont touché la ville de Kharkiv, dans le nord-est de l'Ukraine, entraînant la mort d'un enfant. La Russie accuse l'Ukraine d'avoir violé la trêve à de nombreuses reprises en recensant quatre cent vingt violations impliquant des drones et de l'artillerie. En parallèle, les deux pays ont procédé à un nouvel échange de prisonniers de guerre le jeudi 31 décembre 2026."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette trêve constitue le deuxième des trois cessez-le-feu négociés sous l'égide des États-Unis pour les fêtes de fin d'année dans le cadre du conflit armé opposant la Russie à l'Ukraine."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite des événements ni les prochaines échéances au-delà de cette trêve de quarante-huit heures."
+   }
+  ],
+  "retenir": "Un échange de prisonniers de guerre a eu lieu entre la Russie et l'Ukraine le jeudi 31 décembre 2026.",
+  "sources": [
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html"
+   }
+  ],
+  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
+ },
+ {
+  "id": 238,
+  "date": "2026-12-31",
+  "edition": "matin",
+  "publie_le": "2026-12-31T16:11:01+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+    "media": "aljazeera",
+    "nom": "Al Jazeera",
+    "titre": "Dozens killed after avalanche buries village in Kashmir",
+    "en_tete": true
+   },
+   {
+    "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+    "en_tete": false
+   }
+  ],
+  "titre": "Avalanche au Cachemire : au moins 31 à 65 morts selon les sources",
+  "bref": "Une avalanche massive a enseveli le village de Gund Gul Sheikh, situé dans la vallée de Gurez au Cachemire administré par l'Inde. Le bilan humain provisoire fait état d'au moins 31 à 65 morts, tandis que de nombreuses personnes sont portées disparues.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Une avalanche a enseveli le village isolé de Gund Gul Sheikh, dans la vallée de Gurez au Cachemire administré par l'Inde. Les services de secours ont retiré 28 corps selon The Guardian, tandis que d'autres bilans font état d'au moins 31 morts (selon BBC News) ou d'au moins 65 morts et des dizaines de disparus (selon Al Jazeera et The Guardian). L'accès au village était coupé depuis une semaine en raison d'intempéries."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le drame survient au milieu de la pire tempête hivernale depuis des décennies et des chutes de neige parmi les plus importantes enregistrées dans la région en un demi-siècle."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les opérations de recherche et de sauvetage se poursuivent dans cette vallée reculée pour tenter de retrouver les personnes portées disparues."
+   }
+  ],
+  "retenir": "Une avalanche a enseveli le village de Gund Gul Sheikh au Cachemire le 31 décembre 2026, faisant au moins 31 à 65 morts selon les bilans médiatiques.",
+  "sources": [
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nom": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+   },
+   {
+    "nom": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+   }
+  ]
+ },
+ {
+  "id": 239,
+  "date": "2026-12-31",
+  "edition": "matin",
+  "publie_le": "2026-12-31T16:11:01+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/geopolitique-plus-enclin-a-passer-a-l-action-trump-envisage-de-nouvelles-frappes-contre-l-iran_299016",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "“Plus enclin à passer à l’action”, Trump envisage de nouvelles frappes contre l’Iran",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
+    "en_tete": true
+   }
+  ],
+  "titre": "Donald Trump envisage de nouvelles frappes contre l'Iran en 2026",
+  "bref": "Le président américain Donald Trump envisage de nouvelles frappes contre l'Iran en raison de l'impasse diplomatique et des attaques dans le détroit d'Ormuz. De son côté, le chef de la diplomatie iranienne Abbas Araghchi a affirmé que son pays était prêt à une reprise du conflit.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Selon plusieurs médias, le président américain Donald Trump envisage de mener de nouvelles frappes contre l'Iran. Cette perspective intervient alors qu'il avait assuré fin décembre ne pas avoir l'intention de reprendre la guerre après avoir rencontré Gadi Eisenkot. Le chef de la diplomatie iranienne, Abbas Araghchi, a déclaré que son pays était prêt à une reprise de la guerre avec les États-Unis."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Ces développements surviennent dans un contexte marqué par l'impasse des négociations diplomatiques et par la poursuite des attaques iraniennes dans le détroit d'Ormuz. Auparavant, le président américain avait écarté la perspective de bombardements contre Téhéran, tandis que Benyamin Nétanyahou, alors Premier ministre israélien, plaidait pour une nouvelle offensive."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le président américain Donald Trump envisage de nouvelles frappes contre l'Iran face à l'impasse diplomatique et aux attaques dans le détroit d'Ormuz, selon des informations de presse de décembre 2026.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias"
+   },
+   {
+    "nom": "Courrier international",
+    "url": "https://www.courrierinternational.com/article/geopolitique-plus-enclin-a-passer-a-l-action-trump-envisage-de-nouvelles-frappes-contre-l-iran_299016"
+   }
+  ]
+ },
+ {
+  "id": 240,
+  "date": "2026-12-31",
+  "edition": "matin",
+  "publie_le": "2026-12-31T16:11:01+01:00",
+  "rubrique": "Tech",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://bbc.co.uk/news/articles/cr622xg3x9z9o?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Trump signs legislation to ban Chinese cars from US market",
+    "en_tete": true
+   },
+   {
+    "url": "https://theverge.com/news/1063637/death-bets-prediction-market-law",
+    "media": "verge",
+    "nom": "The Verge",
+    "titre": "Trump signs ban on prediction market gambling involving war and death",
+    "en_tete": true
+   }
+  ],
+  "titre": "Interdiction des marchés de prédiction et des voitures chinoises",
+  "bref": "Le président des États-Unis Donald Trump a signé une législation élargissant les interdictions concernant les paris sur les marchés de prédiction liés à la guerre et à la mort, ainsi qu'une mesure visant à interdire les voitures chinoises sur le marché américain.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président américain Donald Trump a signé une loi élargissant les interdictions sur les contrats proposés par les marchés de prédiction enregistrés auprès de la Commodity Futures Trading Commission, tels que Kalshi et Polymarket, pour interdire les paris impliquant la guerre et la mort. Il a également signé une mesure interdisant les voitures chinoises sur le marché américain en raison de préoccupations liées à la sécurité nationale et à l'emploi."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Commodity Futures Trading Commission disposait déjà du pouvoir de bloquer des paris déterminés comme étant contraires à l'intérêt public. La mesure concernant l'industrie automobile constitue l'une des plus importantes actions menées par Washington dans ce secteur depuis des décennies."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Donald Trump a signé fin décembre 2026 une législation interdisant les marchés de prédiction sur la guerre et la mort ainsi que les voitures chinoises aux États-Unis.",
+  "sources": [
+   {
+    "nom": "The Verge",
+    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+   },
+   {
+    "nom": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ },
+ {
+  "id": 241,
+  "date": "2026-12-31",
+  "edition": "matin",
+  "publie_le": "2026-12-31T16:11:01+01:00",
+  "rubrique": "Tech",
+  "score": 6,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 0
+  },
+  "reprises": [
+   {
+    "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma",
+    "media": "next",
+    "nom": "Next.ink",
+    "titre": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+    "en_tete": false
+   },
+   {
+    "url": "https://numerama.com/tech/2410873-8-millions-dutilisateurs-en-plus-la-loi-fait-pour-firefox-ce-que-firefox-ne-pouvait-plus-faire-seul.html",
+    "media": "numerama",
+    "nom": "Numerama",
+    "titre": "8 millions d’utilisateurs en plus : la loi fait pour Firefox ce que Firefox ne pouvait plus faire seul",
+    "en_tete": false
+   }
+  ],
+  "titre": "Firefox gagne plus de 8 millions d'utilisateurs grâce au DMA",
+  "bref": "Le navigateur web Firefox de l'organisation Mozilla a gagné plus de huit millions d'utilisateurs supplémentaires en Europe. Cette augmentation est attribuée à l'instauration d'écrans de choix des navigateurs imposés par le règlement européen sur les marchés numériques, connu sous le sigle DMA.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Selon Anthony Enzor-DeMeo, directeur général (CEO) de l'organisation Mozilla, le navigateur Firefox a enregistré un gain de plus de huit millions d'utilisateurs grâce aux écrans de choix du navigateur rendus obligatoires en Europe. Aux États-Unis, en l'absence de réglementation similaire, la part de marché du navigateur stagne à 3 %."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le Digital Markets Act (DMA) est une réglementation européenne qui impose notamment aux grandes entreprises technologiques de présenter aux internautes des écrans de choix pour les logiciels par défaut, tels que les navigateurs web, favorisant ainsi la concurrence sur le marché numérique."
+   },
+   {
+    "label": "La suite",
+    "texte": "L'éditeur Mozilla espère également tirer parti du mécontentement de certains utilisateurs face à l'intégration omniprésente de l'intelligence artificielle par les navigateurs concurrents. Les articles ne précisent pas d'autres échéances ou décisions."
+   }
+  ],
+  "retenir": "Plus de 8 millions d'utilisateurs supplémentaires ont été gagnés par Firefox en Europe grâce au règlement européen sur les marchés numériques (DMA).",
+  "sources": [
+   {
+    "nom": "Numerama",
+    "url": "https://www.numerama.com/tech/2410873-8-millions-dutilisateurs-en-plus-la-loi-fait-pour-firefox-ce-que-firefox-ne-pouvait-plus-faire-seul.html"
+   },
+   {
+    "nom": "Next.ink",
+    "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/"
    }
   ]
  }
