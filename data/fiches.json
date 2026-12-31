@@ -16643,13 +16643,20 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Politique française",
-  "score": 28,
+  "score": 29,
   "couverture": {
    "medias": 7,
-   "articles": 8,
-   "premieres_positions": 7
+   "articles": 10,
+   "premieres_positions": 8
   },
   "reprises": [
+   {
+    "url": "https://01net.com/actualites/cyberattaque-chez-monoprix-les-donnees-personnelles-des-clients-potentiellement-derobees.html",
+    "media": "01net",
+    "nom": "01net",
+    "titre": "Cyberattaque chez Monoprix : les données personnelles des clients potentiellement dérobées",
+    "en_tete": false
+   },
    {
     "url": "https://01net.com/actualites/defigure-par-0xruby-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dun-piratage.html",
     "media": "01net",
@@ -16683,6 +16690,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
     "en_tete": true
    },
    {
@@ -16738,7 +16752,7 @@
     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
    }
   ],
-  "couverture_actualisee_le": "2026-12-30T15:57:48+01:00"
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 225,
@@ -16746,18 +16760,46 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Politique française",
-  "score": 22,
+  "score": 35,
   "couverture": {
-   "medias": 5,
-   "articles": 9,
-   "premieres_positions": 7
+   "medias": 7,
+   "articles": 16,
+   "premieres_positions": 14
   },
   "reprises": [
+   {
+    "url": "https://20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president?at_campaign=149&at_medium=display",
+    "media": "20minutes",
+    "nom": "20 Minutes",
+    "titre": "Vœux d’Emmanuel Macron : Que faut-il retenir de la dernière allocution du président ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Présidentielle à venir, bilan de ses mandats : ce qu'il faut retenir des derniers vœux de Macron",
+    "en_tete": true
+   },
    {
     "url": "https://franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Emmanuel Macron, des premiers adieux à l'heure des derniers vœux",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
     "en_tete": true
    },
    {
@@ -16789,11 +16831,25 @@
     "en_tete": true
    },
    {
+    "url": "https://lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
+    "en_tete": true
+   },
+   {
     "url": "https://lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/video/2026/12/31/video-v-ux-d-emmanuel-macron-les-principaux-extraits-de-son-allocution_6827017_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "VIDÉO | Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
+    "en_tete": true
    },
    {
     "url": "https://liberation.fr/politique/elections/voeux-2027-les-dernieres-volontes-demmanuel-macron-20261231_MUE3SYZU4RFWTJWAW5H4QPVKQ4",
@@ -16807,6 +16863,13 @@
     "media": "liberation",
     "nom": "Libération",
     "titre": "Vœux du président : imaginons plutôt les «avœux» d’Emmanuel Macron",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
     "en_tete": true
    },
    {
@@ -16844,7 +16907,7 @@
     "url": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/"
    }
   ],
-  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 226,
@@ -16852,13 +16915,27 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Géopolitique",
-  "score": 23,
+  "score": 25,
   "couverture": {
    "medias": 5,
-   "articles": 14,
-   "premieres_positions": 8
+   "articles": 19,
+   "premieres_positions": 10
   },
   "reprises": [
+   {
+    "url": "https://fr.euronews.com/2026/12/30/russie-ukraine-700-prisonniers-echanges-de-chaque-cote-avant-la-treve",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Russie-Ukraine : 350 prisonniers de chaque camp échangés mercredi",
+    "en_tete": false
+   },
+   {
+    "url": "https://fr.euronews.com/2026/12/31/guerre-en-ukraine-echange-de-350-prisonniers-sur-fond-de-treve-fragile",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Guerre en Ukraine : échange de 350 prisonniers sur fond de trêve fragile",
+    "en_tete": true
+   },
    {
     "url": "https://fr.euronews.com/2026/12/31/russie-ukraine-une-treve-negociee-par-washington-entre-en-vigueur-pour-le-nouvel-an",
     "media": "euronews",
@@ -16881,6 +16958,13 @@
     "en_tete": false
    },
    {
+    "url": "https://france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+    "en_tete": true
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
     "media": "france24",
     "nom": "France 24",
@@ -16895,6 +16979,13 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
+    "en_tete": false
+   },
+   {
     "url": "https://france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
     "media": "france24",
     "nom": "France 24",
@@ -16907,6 +16998,13 @@
     "nom": "France 24",
     "titre": "Début de la trêve du Nouvel An entre l'Ukraine et la Russie après des frappes meurtrières",
     "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+    "en_tete": false
    },
    {
     "url": "https://france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie",
@@ -16985,7 +17083,7 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an"
    }
   ],
-  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 227,
@@ -17217,11 +17315,11 @@
   "edition": "soir",
   "publie_le": "2026-12-30T23:43:07+01:00",
   "rubrique": "Politique française",
-  "score": 24,
+  "score": 25,
   "couverture": {
    "medias": 6,
-   "articles": 8,
-   "premieres_positions": 6
+   "articles": 9,
+   "premieres_positions": 7
   },
   "reprises": [
    {
@@ -17279,6 +17377,13 @@
     "nom": "RFI",
     "titre": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/france/20261231-france-le-conseil-constitutionnel-valide-l-%C3%A9largissement-de-l-indemnisation-des-victimes-des-essais-nucl%C3%A9aires",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "France: le Conseil constitutionnel valide l'élargissement de l'indemnisation des victimes des essais nucléaires",
+    "en_tete": true
    }
   ],
   "titre": "Conseil constitutionnel : budget 2027 validé et taxe lapin censurée",
@@ -17312,7 +17417,7 @@
     "url": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree?at_medium=display&at_campaign=149"
    }
   ],
-  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 232,
@@ -17320,13 +17425,20 @@
   "edition": "soir",
   "publie_le": "2026-12-30T23:43:07+01:00",
   "rubrique": "Politique française",
-  "score": 12,
+  "score": 13,
   "couverture": {
    "medias": 3,
-   "articles": 3,
-   "premieres_positions": 3
+   "articles": 4,
+   "premieres_positions": 4
   },
   "reprises": [
+   {
+    "url": "https://franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/ma-mission-est-terminee-pourquoi-la-ministre-sabrina-roubache-a-rendu-sa-demission_8351411.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Ma mission est terminée\" : pourquoi la ministre Sabrina Roubache a rendu sa démission ?",
+    "en_tete": true
+   },
    {
     "url": "https://franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html",
     "media": "franceinfo",
@@ -17376,7 +17488,7 @@
     "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 233,
@@ -17496,13 +17608,20 @@
   "edition": "matin",
   "publie_le": "2026-12-31T16:11:01+01:00",
   "rubrique": "Écologie",
-  "score": 6,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
-   "premieres_positions": 0
+   "medias": 3,
+   "articles": 6,
+   "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-prete-a-s-abattre-sur-la-france-63-departements-en-vigilance-orange-pluie-et-inondations_8351801.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La tempête Éric prête à s'abattre sur la France, 63 départements en vigilance orange pluie et inondations",
+    "en_tete": true
+   },
    {
     "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html",
     "media": "franceinfo",
@@ -17511,10 +17630,31 @@
     "en_tete": false
    },
    {
+    "url": "https://lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/planete/article/2026/12/31/tempete-eric-56-departements-places-en-vigilance-orange-vendredi-le-trafic-ferroviaire-fortement-perturbe_6826617_3245.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+    "en_tete": false
+   },
+   {
+    "url": "https://reporterre.net/Trains-supprimes-des-vents-jusqu-a-130-km-h-56-departements-en-vigilance-orange-en-raison",
+    "media": "reporterre",
+    "nom": "Reporterre",
+    "titre": "Trains supprimés, des vents jusqu'à 130 km/h : 56 départements en vigilance orange en raison de la tempête Éric",
     "en_tete": false
    }
   ],
@@ -17544,7 +17684,8 @@
     "nom": "France Info",
     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-%5Benvironnement%5D"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 236,
@@ -17627,18 +17768,32 @@
   "edition": "matin",
   "publie_le": "2026-12-31T16:11:01+01:00",
   "rubrique": "Politique européenne",
-  "score": 15,
+  "score": 17,
   "couverture": {
    "medias": 4,
-   "articles": 4,
-   "premieres_positions": 3
+   "articles": 8,
+   "premieres_positions": 5
   },
   "reprises": [
+   {
+    "url": "https://france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+    "en_tete": true
+   },
    {
     "url": "https://france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
     "media": "france24",
     "nom": "France 24",
     "titre": "En direct : l'Ukraine dénonce des frappes de drones russes à Kharkiv pendant la trêve, un enfant tué",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
     "en_tete": false
    },
    {
@@ -17649,10 +17804,24 @@
     "en_tete": true
    },
    {
+    "url": "https://franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
+    "en_tete": false
+   },
+   {
     "url": "https://lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "EN DIRECT, guerre en Ukraine : un enfant mort à Kharkiv à la suite de frappes de drones russes ; la Russie accuse Kiev d’avoir violé la trêve du Nouvel An en menant plusieurs centaines d’attaques",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
     "en_tete": true
    },
    {
@@ -17694,7 +17863,7 @@
     "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2026-12-31T16:11:01+01:00"
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 238,
@@ -17702,10 +17871,10 @@
   "edition": "matin",
   "publie_le": "2026-12-31T16:11:01+01:00",
   "rubrique": "Géopolitique",
-  "score": 11,
+  "score": 17,
   "couverture": {
-   "medias": 3,
-   "articles": 3,
+   "medias": 5,
+   "articles": 5,
    "premieres_positions": 2
   },
   "reprises": [
@@ -17724,10 +17893,24 @@
     "en_tete": true
    },
    {
+    "url": "https://france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+    "en_tete": false
+   },
+   {
     "url": "https://theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
     "media": "guardian",
     "nom": "The Guardian",
     "titre": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
     "en_tete": false
    }
   ],
@@ -17761,7 +17944,8 @@
     "nom": "Al Jazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 239,
@@ -17836,19 +18020,33 @@
   "edition": "matin",
   "publie_le": "2026-12-31T16:11:01+01:00",
   "rubrique": "Tech",
-  "score": 8,
+  "score": 11,
   "couverture": {
-   "medias": 2,
-   "articles": 2,
+   "medias": 3,
+   "articles": 4,
    "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_campaign=rss&at_medium=RSS",
+    "media": "feeds.bbci.co.uk",
+    "nom": "BBC News",
+    "titre": "Why has the US banned Chinese cars?",
+    "en_tete": false
+   },
    {
     "url": "https://bbc.co.uk/news/articles/cr622xg3x9z9o?at_campaign=rss&at_medium=RSS",
     "media": "feeds.bbci.co.uk",
     "nom": "BBC News",
     "titre": "Trump signs legislation to ban Chinese cars from US market",
     "en_tete": true
+   },
+   {
+    "url": "https://theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+    "media": "guardian",
+    "nom": "The Guardian",
+    "titre": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "en_tete": false
    },
    {
     "url": "https://theverge.com/news/1063637/death-bets-prediction-market-law",
@@ -17884,7 +18082,8 @@
     "nom": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2026-12-31T23:34:10+01:00"
  },
  {
   "id": 241,
@@ -17939,6 +18138,129 @@
    {
     "nom": "Next.ink",
     "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/"
+   }
+  ]
+ },
+ {
+  "id": 242,
+  "date": "2026-12-31",
+  "edition": "soir",
+  "publie_le": "2026-12-31T23:34:10+01:00",
+  "rubrique": "Politique européenne",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261231-russie-finlande-pourquoi-poutine-pr%C3%A9sente-t-il-ses-excuses-apr%C3%A8s-l-incident-du-missile",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Russie-Finlande: pourquoi Poutine présente-t-il ses «excuses» après l’incident du missile?",
+    "en_tete": true
+   }
+  ],
+  "titre": "Missile russe abattu en Finlande : Poutine présente ses excuses",
+  "bref": "Le président russe Vladimir Poutine a présenté ses excuses au président finlandais Alexander Stubb après qu'un missile de croisière russe a pénétré l'espace aérien de la Finlande avant d'être abattu par l'armée. Cet échange téléphonique est intervenu cinq jours après l'incident, la Russie invoquant un dysfonctionnement technique.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un missile de croisière russe chargé d'explosifs est entré dans l'espace aérien de la Finlande avant d'être abattu par l'armée finlandaise. Cinq jours après cet événement, le président russe Vladimir Poutine a téléphoné à son homologue finlandais Alexander Stubb pour reconnaître la responsabilité de la Russie et invoquer un dysfonctionnement technique. Selon Helsinki, le chef de l'État russe a présenté ses excuses."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cet incident aérien intervient dans un contexte de tensions entre la Russie et les pays occidentaux. Le premier ministre de la Pologne, Donald Tusk, a suggéré que cette attitude du président russe visant à ménager la Finlande tout en démentant l'origine russe d'un drone écrasé en Pologne constituait une tentative de diviser les membres de l'Alliance atlantique (l'Organisation du traité de l'Atlantique Nord, OTAN)."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite qui sera donnée à cet incident."
+   }
+  ],
+  "retenir": "Le président russe Vladimir Poutine a présenté ses excuses au président finlandais Alexander Stubb après l'intrusion d'un missile russe dans l'espace aérien finlandais.",
+  "sources": [
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261231-russie-finlande-pourquoi-poutine-pr%C3%A9sente-t-il-ses-excuses-apr%C3%A8s-l-incident-du-missile"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html"
+   }
+  ]
+ },
+ {
+  "id": 243,
+  "date": "2026-12-31",
+  "edition": "soir",
+  "publie_le": "2026-12-31T23:34:10+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/video/video-tour-du-monde-des-traditions-les-plus-insolites-du-nouvel-an_299057",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Tour du monde des traditions les plus insolites du Nouvel An",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Les célébrations du Nouvel An 2027 à travers le monde",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-jt/france-2/20-heures/nouvel-an-2027-tour-du-monde-des-premieres-celebrations_8351795.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Nouvel An 2027 : tour du monde des premières célébrations",
+    "en_tete": true
+   }
+  ],
+  "titre": "Célébrations du Nouvel An 2027 à travers le monde",
+  "bref": "Le monde célèbre le passage à la nouvelle année 2027 à travers divers feux d'artifice et traditions à l'échelle internationale. Les festivités débutent dans l'océan Pacifique avant de progresser au fil des fuseaux horaires.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Un million de personnes se sont rassemblées au pied de l'Opéra de Sydney, en Australie, pour assister à un feu d'artifice. Des célébrations et des traditions variées, telles que des spectacles de drones ou des parades, ont également été organisées dans d'autres régions comme la Chine, Hong Kong, le Pérou et la Roumanie."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Les célébrations du Nouvel An marquent le passage à l'année 2027, qui correspond notamment à l'année de la Chèvre en Chine. Ces événements se déroulent à travers le monde selon les différents fuseaux horaires."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Un million de personnes se sont réunies à Sydney pour le passage à l'année 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/nouvel-an-2027-tour-du-monde-des-premieres-celebrations_8351795.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde"
+   },
+   {
+    "nom": "Courrier international",
+    "url": "https://www.courrierinternational.com/video/video-tour-du-monde-des-traditions-les-plus-insolites-du-nouvel-an_299057"
    }
   ]
  }
