@@ -16760,11 +16760,11 @@
   "edition": "matin",
   "publie_le": "2026-12-30T12:49:18+01:00",
   "rubrique": "Politique française",
-  "score": 37,
+  "score": 40,
   "couverture": {
    "medias": 7,
-   "articles": 19,
-   "premieres_positions": 16
+   "articles": 22,
+   "premieres_positions": 19
   },
   "reprises": [
    {
@@ -16787,6 +16787,13 @@
     "nom": "France 24",
     "titre": "Présidentielle à venir, bilan de ses mandats : ce qu'il faut retenir des derniers vœux de Macron",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/elections/dans-les-coulisses-des-derniers-v-ux-d-emmanuel-macron-on-off-episode-15_8352635.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Dans les coulisses des derniers vœux d'Emmanuel Macron : \"On/Off, épisode 15\"",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html",
@@ -16814,6 +16821,13 @@
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron/les-derniers-v-ux-d-emmanuel-macron-font-reagir-la-classe-politique_8352734.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
     "en_tete": true
    },
    {
@@ -16857,6 +16871,13 @@
     "nom": "Le Monde",
     "titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
     "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/politique/video/2026/12/31/video-v-ux-d-emmanuel-macron-les-principaux-extraits-de-son-allocution_6827017_823448.html",
@@ -16928,7 +16949,7 @@
     "url": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/"
    }
   ],
-  "couverture_actualisee_le": "2027-01-01T16:41:40+01:00"
+  "couverture_actualisee_le": "2027-01-01T23:38:26+01:00"
  },
  {
   "id": 226,
@@ -17735,11 +17756,11 @@
   "edition": "matin",
   "publie_le": "2026-12-31T16:11:01+01:00",
   "rubrique": "Politique européenne",
-  "score": 21,
+  "score": 22,
   "couverture": {
    "medias": 5,
-   "articles": 9,
-   "premieres_positions": 6
+   "articles": 10,
+   "premieres_positions": 7
   },
   "reprises": [
    {
@@ -17754,6 +17775,13 @@
     "media": "euronews",
     "nom": "Euronews",
     "titre": "Incendie de Crans-Montana : survivants et proches des victimes se recueillent un an après le drame",
+    "en_tete": true
+   },
+   {
+    "url": "https://fr.euronews.com/2027/01/01/lun-an-apres-le-drame-de-crans-montana-la-suisse-promet-justice-aux-victimes",
+    "media": "euronews",
+    "nom": "Euronews",
+    "titre": "Un an après le drame de Crans-Montana, la Suisse promet justice aux victimes",
     "en_tete": true
    },
    {
@@ -17837,7 +17865,7 @@
     "url": "https://fr.euronews.com/2026/12/31/incendie-de-crans-montana-survivants-et-proches-des-victimes-se-preparent-au-premier-anniv"
    }
   ],
-  "couverture_actualisee_le": "2027-01-01T16:41:40+01:00"
+  "couverture_actualisee_le": "2027-01-01T23:38:26+01:00"
  },
  {
   "id": 237,
@@ -17848,7 +17876,7 @@
   "score": 22,
   "couverture": {
    "medias": 5,
-   "articles": 13,
+   "articles": 14,
    "premieres_positions": 7
   },
   "reprises": [
@@ -17871,6 +17899,13 @@
     "media": "france24",
     "nom": "France 24",
     "titre": "En direct : l'Ukraine dénonce des frappes de drones russes à Kharkiv pendant la trêve, un enfant tué",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L'Ukraine et la Russie s'accusent mutuellement de centaines de violations de la trêve",
     "en_tete": false
    },
    {
@@ -17975,7 +18010,7 @@
     "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2027-01-01T16:41:40+01:00"
+  "couverture_actualisee_le": "2027-01-01T23:38:26+01:00"
  },
  {
   "id": 238,
@@ -18382,19 +18417,40 @@
   "edition": "matin",
   "publie_le": "2027-01-01T16:41:40+01:00",
   "rubrique": "Écologie",
-  "score": 7,
+  "score": 8,
   "couverture": {
    "medias": 2,
-   "articles": 2,
-   "premieres_positions": 1
+   "articles": 5,
+   "premieres_positions": 2
   },
   "reprises": [
+   {
+    "url": "https://franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone",
+    "en_tete": false
+   },
    {
     "url": "https://franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html",
     "media": "franceinfo",
     "nom": "France Info",
     "titre": "DIRECT. Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/replay-jt/france-2/20-heures/tempete-eric-au-moins-deux-blesses-et-550-000-foyers-prives-d-electricite_8352833.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Tempête Éric : au moins deux blessés et 550 000 foyers privés d'électricité",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+    "en_tete": true
    },
    {
     "url": "https://lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
@@ -18430,7 +18486,8 @@
     "nom": "France Info",
     "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-%5Benvironnement%5D"
    }
-  ]
+  ],
+  "couverture_actualisee_le": "2027-01-01T23:38:26+01:00"
  },
  {
   "id": 245,
@@ -18763,6 +18820,129 @@
    {
     "nom": "France 24",
     "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine"
+   }
+  ]
+ },
+ {
+  "id": 250,
+  "date": "2027-01-01",
+  "edition": "soir",
+  "publie_le": "2027-01-01T23:38:26+01:00",
+  "rubrique": "Géopolitique",
+  "score": 10,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/israel/l-entree-d-israel-au-conseil-d-administration-de-l-unicef-est-extremement-choquante-et-indecente-alerte-medecins-sans-frontieres_8352485.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "L'entrée d'Israël au conseil d'administration de l'Unicef est \"extrêmement choquante\" et \"indécente\", alerte Médecins sans frontières",
+    "en_tete": false
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20270101-l-entr%C3%A9e-d-isra%C3%ABl-au-conseil-d-administration-de-l-unicef-est-inacceptable-fustige-m%C3%A9decins-sans-fronti%C3%A8res",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "L'entrée d'Israël au Conseil d'administration de l'Unicef est «inacceptable», fustige Médecins sans frontières",
+    "en_tete": false
+   }
+  ],
+  "titre": "Israël intègre le conseil d'administration de l'Unicef",
+  "bref": "Israël fait son entrée au conseil d'administration de l'Unicef à compter du 1er janvier 2027 pour une durée d'un an. Cette désignation suscite de vives critiques de la part d'organisations non gouvernementales en raison des opérations militaires israéliennes dans la bande de Gaza.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Israël intègre le conseil d'administration de l'Unicef (le Fonds des Nations unies pour l'enfance) le 1er janvier 2027 pour un mandat d'un an. Cette élection provoque des réactions indignées d'organisations humanitaires, notamment de Médecins sans frontières (MSF), dont la présidente française Isabelle Defourny qualifie cette position d'« indécente » et « extrêmement choquante »."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'Unicef est une agence onusienne chargée de la protection de l'enfance dans le monde. Cette nomination intervient alors que les opérations militaires de l'armée israélienne dans la bande de Gaza ont entraîné la mort de plus de 21 000 enfants selon Médecins sans frontières, ou de plus de 22 050 enfants selon Le Monde, depuis le 7 octobre."
+   },
+   {
+    "label": "La suite",
+    "texte": "La participation d'Israël au conseil d'administration de l'Unicef est actée pour une durée d'un an à compter du 1er janvier 2027. Les articles ne précisent pas d'autres suites ou décisions à venir."
+   }
+  ],
+  "retenir": "Israël siège au conseil d'administration de l'Unicef pour une durée d'un an à partir du 1er janvier 2027, une décision qualifiée de choquante par Médecins sans frontières.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/israel/l-entree-d-israel-au-conseil-d-administration-de-l-unicef-est-extremement-choquante-et-indecente-alerte-medecins-sans-frontieres_8352485.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-entr%C3%A9e-d-isra%C3%ABl-au-conseil-d-administration-de-l-unicef-est-inacceptable-fustige-m%C3%A9decins-sans-fronti%C3%A8res"
+   }
+  ]
+ },
+ {
+  "id": 251,
+  "date": "2027-01-01",
+  "edition": "soir",
+  "publie_le": "2027-01-01T23:38:26+01:00",
+  "rubrique": "Géopolitique",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+    "en_tete": true
+   }
+  ],
+  "titre": "Retrait du personnel diplomatique britannique en Iran",
+  "bref": "Le gouvernement britannique a annoncé le retrait de son personnel diplomatique présent en Iran. Cette décision intervient alors que des médias rapportent des projets de frappes américaines.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le ministère des Affaires étrangères britannique a annoncé le retrait de son personnel diplomatique en Iran, qualifiant cette mesure de précaution. Cette annonce a été faite le vendredi 1er janvier 2027 par les médias."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Plusieurs médias américains ont rapporté le mercredi 30 décembre 2026 que le président des États-Unis, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le Royaume-Uni a annoncé le retrait de son personnel diplomatique en Iran le vendredi 1er janvier 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
    }
   ]
  }
