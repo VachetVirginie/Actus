@@ -19180,7 +19180,7 @@
   "score": 19,
   "couverture": {
    "medias": 4,
-   "articles": 14,
+   "articles": 15,
    "premieres_positions": 7
   },
   "reprises": [
@@ -19232,6 +19232,13 @@
     "nom": "France Info",
     "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
     "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "DIRECT. Guerre au Moyen-Orient : le site nucléaire d'enrichissement de Natanz, dans le centre de l'Iran, visé par de nouvelles frappes",
+    "en_tete": false
    },
    {
     "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html",
@@ -19310,7 +19317,7 @@
     "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
    }
   ],
-  "couverture_actualisee_le": "2027-01-02T12:39:51+01:00"
+  "couverture_actualisee_le": "2027-01-02T12:44:34+01:00"
  },
  {
   "id": 256,
