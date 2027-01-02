@@ -19374,5 +19374,95 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran"
    }
   ]
+ },
+ {
+  "id": 257,
+  "date": "2027-01-02",
+  "edition": "matin",
+  "publie_le": "2027-01-02T12:55:40+01:00",
+  "rubrique": "Tech",
+  "score": 4,
+  "couverture": {
+   "medias": 1,
+   "articles": 1,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frenchbreaches.com/alertes/seop-suez-cyberattaque-distributeur-eau-ouest-parisien-myed7usqn2zsg53z",
+    "media": "frenchbreaches",
+    "nom": "FrenchBreaches",
+    "titre": "SEOP (via SUEZ)",
+    "en_tete": true
+   }
+  ],
+  "titre": "Cyberattaque contre SUEZ : alerte de la SEOP en Île-de-France",
+  "bref": "La Société des Eaux de l’Ouest Parisien, filiale du groupe français de gestion de l’eau SUEZ, a informé ses abonnés d'une cyberattaque. Cet incident s'inscrit dans le cadre d'une attaque informatique plus large touchant l'entreprise SUEZ.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "La Société des Eaux de l’Ouest Parisien a adressé une alerte à ses clients pour les informer qu'elle était touchée par une cyberattaque, alors que l'incident généralisé frappe la société SUEZ en Île-de-France."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "La Société des Eaux de l’Ouest Parisien (SEOP) est une filiale du géant français de la gestion de l’eau SUEZ, confronté à une cyberattaque dont l'ampleur se révèle progressivement."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "La Société des Eaux de l’Ouest Parisien a alerté ses clients le 2 janvier 2027 à la suite d'une cyberattaque touchant SUEZ.",
+  "sources": [
+   {
+    "nom": "FrenchBreaches",
+    "url": "https://frenchbreaches.com/alertes/seop-suez-cyberattaque-distributeur-eau-ouest-parisien-myed7usqn2zsg53z"
+   }
+  ]
+ },
+ {
+  "id": 258,
+  "date": "2027-01-02",
+  "edition": "matin",
+  "publie_le": "2027-01-02T12:55:40+01:00",
+  "rubrique": "Tech",
+  "score": 4,
+  "couverture": {
+   "medias": 1,
+   "articles": 1,
+   "premieres_positions": 1
+  },
+  "reprises": [
+   {
+    "url": "https://frenchbreaches.com/alertes/meilisearch-piratage-cyberattaque-cles-acces-cloud-mye7zbeaml8loeb1",
+    "media": "frenchbreaches",
+    "nom": "FrenchBreaches",
+    "titre": "Meilisearch",
+    "en_tete": true
+   }
+  ],
+  "titre": "Cyberattaque et vol de clés cloud pour Meilisearch",
+  "bref": "L'entreprise française Meilisearch a été victime d'une cyberattaque le soir du Nouvel An, entraînant le vol de clés d'accès à son service cloud. Cette société propose des solutions permettant aux entreprises d'intégrer un moteur de recherche à leurs sites internet.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "L'entreprise française du numérique Meilisearch a subi une cyberattaque le soir du Nouvel An, datée du 1er janvier 2027 selon les informations disponibles, au cours de laquelle des clés d'accès à son service cloud ont été dérobées."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Meilisearch est une entreprise qui fournit des outils permettant aux sociétés d'intégrer un moteur de recherche au sein de leurs sites internet."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Le vol de clés d'accès au service cloud de l'entreprise Meilisearch lors d'une cyberattaque survenue le soir du Nouvel An 2027.",
+  "sources": [
+   {
+    "nom": "FrenchBreaches",
+    "url": "https://frenchbreaches.com/alertes/meilisearch-piratage-cyberattaque-cles-acces-cloud-mye7zbeaml8loeb1"
+   }
+  ]
  }
 ]
