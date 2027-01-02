@@ -1,7 +1,7 @@
 name: Journal quotidien
 on:
   schedule:
-    - cron: '0 8,18 * * *'
+    - cron: "7,37 * * * *"
       timezone: Europe/Paris
   workflow_dispatch:
     inputs:
