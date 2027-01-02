@@ -29,8 +29,9 @@
   "https://www.01net.com/actualites/feed/",
   "https://www.zdnet.fr/feeds/rss/actualites/",
   "https://feeds.arstechnica.com/arstechnica/index",
-  "https://feeds.bbci.co.uk/news/technology/rss."https://frenchbreaches.com/feed.xml",
-"https://itsocial.fr/feed/",
+  "https://feeds.bbci.co.uk/news/technology/rss", 
+  "https://frenchbreaches.com/feed.xml",
+  "https://itsocial.fr/feed/",
  ],
  "Écologie": [
   "https://www.lemonde.fr/planete/rss_full.xml",
