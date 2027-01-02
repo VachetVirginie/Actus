@@ -25,6 +25,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PER_RUBRIQUE = 3
 RUBRIQUES = ("Politique française", "Géopolitique", "Tech", "Écologie", "Politique européenne")
 TITLE_MAX = 70
+MEDIA_MAJEUR = 4  # Un sujet aussi repris passe même au-delà de PER_RUBRIQUE.
+SPECIALISTES = {"frenchbreaches", "itsocial"}  # Publiables avec un seul média.
+MAX_SPECIALISTES = 2  # Par passage.
+SUITE_APRES_HEURES = 12
 MAX_BYTES = 5_000_000
 STOPWORDS = set("""avec pour dans cette cela ceux elles leurs nous vous mais plus moins entre après avant selon comme aussi dont sans sous sur les des une aux est sont être était ont qui que quoi quand quel quelle quels quelles tout tous toutes fait faits avoir peut deux trois très lors vers depuis alors encore the and with from that this have has been were will into over after before their they says said about than more also what when where which your our its not for are was how why news world france french nouveau nouvelle nouvelles new latest politique international says dire dit être fait faire contre parmi parce ainsi aujourd hui""".split())
 LOG = logging.getLogger("journal")
@@ -117,6 +121,8 @@ MEDIA = {
     "politico.eu": ("politico", "Politico Europe"), "euronews.com": ("euronews", "Euronews"),
     "frandroid.com": ("frandroid", "Frandroid"), "01net.com": ("01net", "01net"),
     "zdnet.fr": ("zdnet", "ZDNet"), "arstechnica.com": ("arstechnica", "Ars Technica"),
+    "frenchbreaches.com": ("frenchbreaches", "FrenchBreaches"),
+    "itsocial.fr": ("itsocial", "IT Social"),
     "theverge.com": ("verge", "The Verge"), "hnrss.org": ("hn", "Hacker News"),
 }
 
@@ -138,7 +144,7 @@ def fetch_articles(url: str, now: datetime) -> list[Article]:
         if len(body) > MAX_BYTES:
             raise ValueError("flux trop volumineux")
         feed = feedparser.parse(body)
-        if feed.bozo or not feed.entries:
+        if not feed.entries:
             LOG.warning("Flux ignoré (%s) : mal formé ou vide", url)
             return []
         media, source = media_identity(url, feed.feed.get("title", ""))
@@ -203,9 +209,24 @@ def is_news_article(article: Article, rubrique: str) -> bool:
     return True
 
 
+def is_specialist(group):
+    return any(a.media in SPECIALISTES for a in group.articles)
+
+
+def is_follow_up(group, fiche, now):
+    """Nouvelle vague d'articles, très reprise, sur un sujet publié depuis un moment."""
+    if group.sources_count < MEDIA_MAJEUR or not fiche.get("publie_le"):
+        return False
+    known = {canonical_url(s["url"]) for s in fiche["sources"] + fiche.get("reprises", [])}
+    if known & {canonical_url(a.lien) for a in group.articles}:
+        return False
+    age = now - datetime.fromisoformat(fiche["publie_le"])
+    return age >= timedelta(hours=SUITE_APRES_HEURES)
+
+
 def select_groups(articles, rubrique, limit=PER_RUBRIQUE):
     groups = cluster([a for a in articles if is_news_article(a, rubrique)])
-    selected = [group for group in groups if group.sources_count >= MIN_MEDIA]
+    selected = [group for group in groups if group.sources_count >= MIN_MEDIA or is_specialist(group)]
     if limit is not None:
         selected = selected[:limit]
     LOG.info("%s : %d groupes ; %d éligibles avec au moins %d médias distincts", rubrique, len(groups), len(selected), MIN_MEDIA)
@@ -216,7 +237,7 @@ def coverage_text(fiche):
     coverage = fiche.get("couverture")
     if coverage:
         count = int(coverage["medias"])
-        label = f"{count} médias"
+        label = f"{count} média" + ("s" if count > 1 else "")
     else:
         count = len(fiche["sources"])
         label = ("au moins " if count == 3 else "") + f"{count} médias"
@@ -437,7 +458,7 @@ def date_html(day):
 def page(title, header, body, home="index.html", export_script=""):
     brand = f'<a class="brand" href="{home}"><span class="brand-symbol">{MONOGRAM}</span><span><span class="wordmark">L’Essentiel</span><span class="brand-caption">Le journal quotidien</span></span><span class="sr-only"> — accueil</span></a>'
     masthead = f'<div class="masthead">{brand}<nav aria-label="Navigation principale"><a href="{home}#une">À la une</a><a href="{home}#archives">Archives</a><a href="#methode">Notre méthode</a></nav><span class="edition-date">Cinq regards sur le monde<br>8 h &amp; 18 h · Heure de Paris</span></div>'
-    footer = '<footer id="methode"><div class="site-footer"><div><p class="footer-brand">L’Essentiel. Le recul en plus.</p><p>France · Europe · Géopolitique · Écologie · Tech</p></div><div class="footer-note"><p>Une mémoire de notre époque. Les sujets sont repris par au moins deux médias et classés par couverture observée. Les fiches sont rédigées automatiquement à partir des sources citées : consultez les articles pour leurs nuances et mises à jour.</p><p class="footer-end">Des faits. Du contexte. Des sources.</p></div></div></footer>'
+    footer = '<footer id="methode"><div class="site-footer"><div><p class="footer-brand">L’Essentiel. Le recul en plus.</p><p>France · Europe · Géopolitique · Écologie · Tech</p></div><div class="footer-note"><p>Une mémoire de notre époque. Les sujets sont repris par au moins deux médias, sauf quelques alertes spécialisées, et classés par couverture observée. Les fiches sont rédigées automatiquement à partir des sources citées : consultez les articles pour leurs nuances et mises à jour.</p><p class="footer-end">Des faits. Du contexte. Des sources.</p></div></div></footer>'
     return f'''<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="theme-color" content="#075b50"><title>{esc(title)}</title><style>{CSS}{EXPORT_CSS if export_script else ""}</style></head>
 <body><a class="skip" href="#contenu">Aller au contenu</a><div class="shell"><header>{masthead}{header}</header><main id="contenu" tabindex="-1">{body}</main>{footer}</div>{export_script}</body></html>\n'''
@@ -607,6 +628,7 @@ def run(root=ROOT, render_only=False):
     original = json.dumps(fiches, ensure_ascii=False, sort_keys=True)
     now = datetime.now(timezone.utc)
     fatal = False
+    specialists = 0
     # Les rubriques spécialisées priment quand un même événement traverse plusieurs flux.
     preferred = ("Écologie", "Politique européenne", "Politique française", "Géopolitique", "Tech")
     ordered_rubriques = sorted(feeds, key=lambda r: preferred.index(r) if r in preferred else len(preferred))
@@ -616,11 +638,15 @@ def run(root=ROOT, render_only=False):
         collected += len(articles)
         for rank, group in enumerate(select_groups(articles, rubrique, limit=None)):
             previous = find_existing(group, fiches, today)
-            if previous:
+            if previous and not is_follow_up(group, previous, now):
                 updates += update_coverage(previous, group, instant)
                 continue
             # Ne pas remplir le journal avec la longue traîne après retrait des doublons.
-            if rank >= PER_RUBRIQUE:
+            solo = group.sources_count < MIN_MEDIA
+            if solo:
+                if specialists >= MAX_SPECIALISTES:
+                    continue
+            elif rank >= PER_RUBRIQUE and group.sources_count < MEDIA_MAJEUR:
                 continue
             try:
                 if client is None:
@@ -651,6 +677,7 @@ def run(root=ROOT, render_only=False):
                     identities.add(article.media)
                 if len(sources) == 3:
                     break
+            specialists += solo
             fiches.append({"id": next_id, "date": today, "edition": edition, "publie_le": instant,
                            "rubrique": rubrique, "score": group.score,
                            "couverture": {"medias": group.sources_count, "articles": len(group.articles),
