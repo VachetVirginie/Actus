@@ -17873,11 +17873,11 @@
   "edition": "matin",
   "publie_le": "2026-12-31T16:11:01+01:00",
   "rubrique": "Politique européenne",
-  "score": 22,
+  "score": 23,
   "couverture": {
    "medias": 5,
-   "articles": 14,
-   "premieres_positions": 7
+   "articles": 15,
+   "premieres_positions": 8
   },
   "reprises": [
    {
@@ -17977,6 +17977,13 @@
     "nom": "RFI",
     "titre": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
     "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
+    "en_tete": true
    }
   ],
   "titre": "Frappes de drones russes à Kharkiv et accusations croisées de trêve",
@@ -18010,7 +18017,7 @@
     "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html"
    }
   ],
-  "couverture_actualisee_le": "2027-01-01T23:38:26+01:00"
+  "couverture_actualisee_le": "2027-01-02T12:23:34+01:00"
  },
  {
   "id": 238,
@@ -18417,11 +18424,11 @@
   "edition": "matin",
   "publie_le": "2027-01-01T16:41:40+01:00",
   "rubrique": "Écologie",
-  "score": 8,
+  "score": 10,
   "couverture": {
    "medias": 2,
-   "articles": 5,
-   "premieres_positions": 2
+   "articles": 7,
+   "premieres_positions": 4
   },
   "reprises": [
    {
@@ -18437,6 +18444,13 @@
     "nom": "France Info",
     "titre": "DIRECT. Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis",
     "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "DIRECT. Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
+    "en_tete": true
    },
    {
     "url": "https://franceinfo.fr/replay-jt/france-2/20-heures/tempete-eric-au-moins-deux-blesses-et-550-000-foyers-prives-d-electricite_8352833.html",
@@ -18457,6 +18471,13 @@
     "media": "lemonde",
     "nom": "Le Monde",
     "titre": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; suivez l’avancée de la tempête du Finistère aux Bouches-du-Rhône",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
     "en_tete": true
    }
   ],
@@ -18487,7 +18508,7 @@
     "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-%5Benvironnement%5D"
    }
   ],
-  "couverture_actualisee_le": "2027-01-01T23:38:26+01:00"
+  "couverture_actualisee_le": "2027-01-02T12:23:34+01:00"
  },
  {
   "id": 245,
@@ -18945,5 +18966,294 @@
     "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
    }
   ]
+ },
+ {
+  "id": 252,
+  "date": "2027-01-02",
+  "edition": "matin",
+  "publie_le": "2027-01-02T12:23:34+01:00",
+  "rubrique": "Politique française",
+  "score": 8,
+  "couverture": {
+   "medias": 2,
+   "articles": 2,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+    "en_tete": true
+   },
+   {
+    "url": "https://liberation.fr/politique/je-ne-soutiens-absolument-pas-lannee-2026-de-ce-president-la-veuve-de-michel-delpech-remontee-contre-macron-apres-lutilisation-dune-chanson-20270101_5NCZPU66ABHGLFXZ23OPFWX5KI",
+    "media": "liberation",
+    "nom": "Libération",
+    "titre": "«Je ne soutiens absolument pas l’année 2026 de ce président» : la veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson",
+    "en_tete": true
+   }
+  ],
+  "titre": "Polémique autour de l'usage de la chanson Le Chasseur par l'Élysée",
+  "bref": "Geneviève Delpech, veuve du chanteur Michel Delpech, a publiquement protesté contre l'utilisation de la chanson Le Chasseur dans la vidéo de rétrospective de l'année 2026 publiée par l'Élysée. Elle affirme ne pas avoir été consultée et conteste tout soutien à la politique du président Emmanuel Macron.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président de la République française, Emmanuel Macron, a publié sur les réseaux sociaux une vidéo rétrospective de l'année 2026 utilisant un extrait de la chanson Le Chasseur, interprétée par le chanteur Michel Delpech, décédé en 2016. Geneviève Delpech, veuve de l'artiste, a exprimé son indignation sur le réseau social Instagram, déclarant qu'elle n'avait pas été consultée et qu'elle ne soutenait pas le bilan de l'année 2026 du président."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "L'institution présidentielle française utilise régulièrement des formats audiovisuels diffusés sur les réseaux sociaux pour présenter ses vœux ou dresser le bilan de l'année écoulée. Michel Delpech était un chanteur français populaire connu pour plusieurs succès des années 1960 et 1970."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas les suites qui seront données à cette contestation."
+   }
+  ],
+  "retenir": "Geneviève Delpech a protesté le 31 décembre 2026 contre l'utilisation non autorisée de la chanson de son défunt mari dans la vidéo rétrospective d'Emmanuel Macron.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "nom": "Libération",
+    "url": "https://www.liberation.fr/politique/je-ne-soutiens-absolument-pas-lannee-2026-de-ce-president-la-veuve-de-michel-delpech-remontee-contre-macron-apres-lutilisation-dune-chanson-20270101_5NCZPU66ABHGLFXZ23OPFWX5KI/"
+   }
+  ]
+ },
+ {
+  "id": 253,
+  "date": "2027-01-02",
+  "edition": "matin",
+  "publie_le": "2027-01-02T12:23:34+01:00",
+  "rubrique": "Géopolitique",
+  "score": 14,
+  "couverture": {
+   "medias": 4,
+   "articles": 4,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/moyen-orient-les-etats-unis-et-israel-lancent-une-attaque-conjointe-contre-l-iran-ravivant-une-guerre-couteuse_299247",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Les États-Unis et Israël lancent une attaque conjointe contre l’Iran, “ravivant une guerre coûteuse”",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/moyen-orient/20270102-gbu-43-mere-toutes-bombes-utilisee-trump-frapper-iran",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "GBU-43/B : qu'est-ce que la \"mère de toutes les bombes\" utilisée en Iran ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+    "media": "lemonde",
+    "nom": "Le Monde",
+    "titre": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+    "en_tete": false
+   }
+  ],
+  "titre": "Frappes d'Israël et des États-Unis et recours à la GBU-43 en Iran",
+  "bref": "Le 2 janvier 2027, les États-Unis et Israël ont mené une vaste offensive militaire conjointe contre l'Iran, impliquant des missiles, des frappes aériennes, des drones et l'arme non nucléaire GBU-43. En réponse, l'Iran a effectué des tirs de missiles visant l'État hébreu ainsi que plusieurs pays abritant des bases américaines.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Le président américain Donald Trump a revendiqué le 2 janvier 2027 une attaque combinée d'une ampleur inédite contre l'Iran. L'arme GBU-43/B, également appelée « mère de toutes les bombes », a été employée lors de ces opérations militaires. L'Iran a riposté par des tirs de missiles en direction d'Israël et des Émirats arabes unis, du Koweït, de Bahreïn et de l'Arabie saoudite."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette offensive intervient après des mois de tensions et d'échecs diplomatiques. La GBU-43 est une bombe non nucléaire de l'arsenal américain pesant près de dix tonnes, développée au début des années 2000, dont la seule utilisation précédente remontait à 2017 en Afghanistan contre le groupe État islamique."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite de ces opérations militaires."
+   }
+  ],
+  "retenir": "Le 2 janvier 2027, les États-Unis et Israël ont lancé des bombardements conjoints contre l'Iran, accompagnés de l'utilisation de la bombe GBU-43 par l'armée américaine.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/moyen-orient/20270102-gbu-43-mere-toutes-bombes-utilisee-trump-frapper-iran"
+   }
+  ]
+ },
+ {
+  "id": 254,
+  "date": "2027-01-02",
+  "edition": "matin",
+  "publie_le": "2027-01-02T12:23:34+01:00",
+  "rubrique": "Géopolitique",
+  "score": 11,
+  "couverture": {
+   "medias": 3,
+   "articles": 3,
+   "premieres_positions": 2
+  },
+  "reprises": [
+   {
+    "url": "https://courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062_1",
+    "media": "courrierinternational",
+    "nom": "Courrier international",
+    "titre": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
+    "en_tete": true
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+    "en_tete": false
+   },
+   {
+    "url": "https://lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
+    "media": "lefigaro",
+    "nom": "Le Figaro",
+    "titre": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+    "en_tete": true
+   }
+  ],
+  "titre": "Reprise des bombardements de Donald Trump contre l'Iran",
+  "bref": "Le président américain Donald Trump a ordonné des bombardements contre l'Iran, menés avec Israël dans la nuit du 1er au 2 janvier 2027. Cette offensive survient à la veille du passage du Congrès américain sous le contrôle d'une majorité démocrate.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Donald Trump a justifié cette reprise des hostilités en invoquant un acte de légitime défense. Il accuse le régime iranien de préparer des attentats contre sa personne et des membres du Congrès, ainsi que de développer des armes chimiques et nucléaires, des accusations non vérifiées de manière indépendante. Cette attaque a été menée conjointement avec Israël dans la nuit du 1er au 2 janvier 2027."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Cette action militaire intervient moins de quarante-huit heures avant que le Congrès des États-Unis ne passe sous le contrôle d'une majorité démocrate à la suite des élections de novembre. Cette nouvelle majorité doit prendre ses fonctions le 3 janvier 2027 pour contrôler à la fois la Chambre des représentants et le Sénat."
+   },
+   {
+    "label": "La suite",
+    "texte": "La nouvelle majorité démocrate compte utiliser l'arme de la résolution contraignante pour empêcher le président d'attaquer de nouveau Cuba et pour mettre fin à la guerre au Moyen-Orient. Leurs intentions incluent de stopper Donald Trump dès leur prise de contrôle du Congrès le 3 janvier 2027."
+   }
+  ],
+  "retenir": "Le Congrès américain passe sous contrôle démocrate le 3 janvier 2027, avec la volonté d'utiliser des résolutions contraignantes pour mettre fin aux actions militaires de Donald Trump.",
+  "sources": [
+   {
+    "nom": "Le Figaro",
+    "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
+   },
+   {
+    "nom": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s"
+   },
+   {
+    "nom": "Courrier international",
+    "url": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062_1"
+   }
+  ]
+ },
+ {
+  "id": 255,
+  "date": "2027-01-02",
+  "edition": "matin",
+  "publie_le": "2027-01-02T12:23:34+01:00",
+  "rubrique": "Géopolitique",
+  "score": 12,
+  "couverture": {
+   "medias": 3,
+   "articles": 7,
+   "premieres_positions": 3
+  },
+  "reprises": [
+   {
+    "url": "https://france24.com/fr/moyen-orient/20270102-les-%C3%A9tats-unis-et-isra%C3%ABl-frappent-%C3%A0-nouveau-l-iran-t%C3%A9h%C3%A9ran-riposte",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "Les États-Unis et Israël frappent à nouveau l'Iran, Téhéran riposte",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20270102-l-iran-massivement-bombard%C3%A9-par-les-%C3%A9tats-unis-et-isra%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L'Iran massivement bombardé par les États-Unis et Israël",
+    "en_tete": false
+   },
+   {
+    "url": "https://france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-apr%C3%A8s-une-nouvelle-offensive-des-%C3%A9tats-unis-et-d-isra%C3%ABl",
+    "media": "france24",
+    "nom": "France 24",
+    "titre": "L’Iran riposte après une nouvelle offensive des États-Unis et d’Israël",
+    "en_tete": false
+   },
+   {
+    "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+    "en_tete": true
+   },
+   {
+    "url": "https://franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html",
+    "media": "franceinfo",
+    "nom": "France Info",
+    "titre": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+    "en_tete": false
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "DIRECT - Frappes en Iran: Israël confirme avoir visé le guide suprême Mojtaba Khamenei et cherche à savoir s'il est mort",
+    "en_tete": true
+   },
+   {
+    "url": "https://rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
+    "media": "rfi",
+    "nom": "RFI",
+    "titre": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël»",
+    "en_tete": true
+   }
+  ],
+  "titre": "Frappes massives des États-Unis et d'Israël en Iran",
+  "bref": "Les États-Unis et Israël ont mené des frappes conjointes contre des centaines de sites en Iran dans la nuit du vendredi 1er au samedi 2 janvier 2027, provoquant des dizaines de morts et de blessés. Ces bombardements ont notamment visé le guide suprême iranien Mojtaba Khamenei, tandis que Téhéran a riposté par des tirs de missiles et de drones vers des pays voisins et Israël.",
+  "points": [
+   {
+    "label": "Les faits",
+    "texte": "Dans la nuit du vendredi 1er au samedi 2 janvier 2027, des frappes massives coordonnées entre les États-Unis et Israël ont touché des centaines de sites à travers l'Iran, provoquant des explosions dans des villes comme Téhéran, Machhad et Ispahan et faisant des dizaines de morts et de blessés. Israël a confirmé avoir spécifiquement visé le guide suprême iranien Mojtaba Khamenei pour chercher à savoir s'il est mort. En réaction, la République islamique a lancé des missiles et des drones en direction de l'État hébreu et de plusieurs pays du Golfe."
+   },
+   {
+    "label": "Le contexte",
+    "texte": "Le président américain Donald Trump a accusé le régime iranien d'avoir préparé une vaste campagne meurtrière de complots et d'assassinats."
+   },
+   {
+    "label": "La suite",
+    "texte": "Les articles ne précisent pas la suite."
+   }
+  ],
+  "retenir": "Des frappes massives menées par les États-Unis et Israël contre l'Iran ont fait des dizaines de morts et de blessés dans la nuit du 1er au 2 janvier 2027.",
+  "sources": [
+   {
+    "nom": "France Info",
+    "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-%5Bmonde%5D"
+   },
+   {
+    "nom": "RFI",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
+   }
+  ],
+  "couverture_actualisee_le": "2027-01-02T12:23:34+01:00"
  }
 ]
